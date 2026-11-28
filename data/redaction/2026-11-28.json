@@ -221,7 +221,7 @@
   },
   {
     "sujet_id": "ae2db2903d43",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Les missions paranormales et flippantes de GTA VI",
@@ -272,11 +272,16 @@
       "message_id": 404,
       "envoye_le": "2026-11-28T17:12:45+00:00"
     },
-    "decide_le": "2026-11-28T18:38:25+00:00"
+    "decide_le": "2026-11-28T18:38:25+00:00",
+    "instagram": {
+      "media_id": "18480446593112729",
+      "lien": "https://www.instagram.com/reel/DgS6uKgsacq/",
+      "publie_le": "2026-11-28T18:39:25+00:00"
+    }
   },
   {
     "sujet_id": "379d39aa4b56",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Les boîtes de nuit de GTA VI redéfinissent l'immersion",
@@ -328,6 +333,7 @@
     "telegram": {
       "message_id": 406,
       "envoye_le": "2026-11-28T17:12:47+00:00"
-    }
+    },
+    "decide_le": "2026-11-28T18:38:36+00:00"
   }
 ]
