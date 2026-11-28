@@ -338,7 +338,7 @@
   },
   {
     "sujet_id": "79ce014e23aa",
-    "statut": "a_valider",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La jeune generation va façonner Persona 6",
@@ -394,6 +394,12 @@
     "telegram": {
       "message_id": 412,
       "envoye_le": "2026-11-28T18:48:48+00:00"
+    },
+    "decide_le": "2026-11-28T20:43:45+00:00",
+    "instagram": {
+      "media_id": "18130533664931543",
+      "lien": "https://www.instagram.com/reel/DgTJCyJgQTI/",
+      "publie_le": "2026-11-28T20:44:32+00:00"
     }
   }
 ]
