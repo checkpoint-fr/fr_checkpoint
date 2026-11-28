@@ -164,7 +164,7 @@
   },
   {
     "sujet_id": "b98b1218efcc",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Meme chez Rockstar, ils ont cru que GTA VI ne sortirait jamais",
@@ -216,7 +216,8 @@
     "telegram": {
       "message_id": 402,
       "envoye_le": "2026-11-28T17:12:43+00:00"
-    }
+    },
+    "decide_le": "2026-11-28T18:38:21+00:00"
   },
   {
     "sujet_id": "ae2db2903d43",
