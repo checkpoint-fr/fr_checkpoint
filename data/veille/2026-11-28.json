@@ -1,5 +1,93 @@
 [
   {
+    "id": "0cb319e593a99f75",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "10 Games With Permadeath That Are 10/10 Masterpieces",
+    "lien": "https://www.polygon.com/best-games-with-permadeath/",
+    "resume": "Games with a permadeath mechanic can be punishing, but they find interesting ways to make up for it. Here are some of the best ones around.",
+    "publie_le": "2026-11-28T18:31:46+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "a32789235cfb34e5",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
+    "lien": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+    "resume": "Try it while you can.",
+    "publie_le": "2026-11-28T18:29:10+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "60de437773c72b94",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Shrek 5 Teaser Officially Reveals New Look, and Fans Are Divided",
+    "lien": "https://www.polygon.com/shrek-5-teaser-animation-fans-divided/",
+    "resume": "The latest Shrek 5 teaser has revealed more characters, but not everyone is happy with the redesign.",
+    "publie_le": "2026-11-28T18:10:07+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "057c3e8d3a3fcb09",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+    "lien": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+    "resume": "Hello Games has confirmed that its procedurally generated space sim, No Man's Sky , is getting a major visual upgrade on PS5 as it swaps its existing upscaling for Sony's new Quick Spectral Super Resolution (QSSR) tech. Read more",
+    "publie_le": "2026-11-28T18:02:30+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "1821e9cc8c1dea66",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Fire Emblem: Fortune’s Weave’s Fan-Favorite Hero Is Definitely a Secret Vampire",
+    "lien": "https://www.polygon.com/fire-emblem-fortunes-weave-dietrich-vampire/",
+    "resume": "Dietrich’s got long hair, is universally considered to be sexy, and talks about blood a lot. What more evidence do you need?",
+    "publie_le": "2026-11-28T18:01:18+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "f5b6dd912b3a84fc",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Every GTA game that never came to PC, ranked",
+    "lien": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
+    "resume": "4K 120fps port of GTA 2 for Game Boy Color when?",
+    "publie_le": "2026-11-28T18:00:00+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "7f6c48c11c1dceae",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
+    "lien": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
+    "resume": "Warframe continues to be a game that whenever I hear it's getting a new anything I just think, \"wow, that thing's still going!\" Not in a \"why would anyone play this\" kind of way, in a just simply being pleased to see an occasionally striking game retain and even successfully grow an audience in this age where everything else is dying a horrific death way. And today I am once again thinking, \"wow,…",
+    "publie_le": "2026-11-28T17:47:50+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "53b2e20cc8d7e229",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
+    "lien": "https://www.polygon.com/persona-6-next-generation-of-devs/",
+    "resume": "Kazuhisa Wada hopes future generations of developers can give Persona 6 and other titles 'their own spin and their own flavor'",
+    "publie_le": "2026-11-28T17:21:43+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
     "id": "aced2c673eef2dfd",
     "source": "Polygon",
     "type": "presse",
@@ -11,6 +99,17 @@
     "collecte_le": "2026-11-28T17:02:52+00:00"
   },
   {
+    "id": "12583a39a4bf676f",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
+    "lien": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
+    "resume": "After 4 hours in Blackrock Depths, I'm not sure anymore.",
+    "publie_le": "2026-11-28T17:00:00+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
     "id": "97784d37532a38d3",
     "source": "Rock Paper Shotgun",
     "type": "presse",
@@ -20,6 +119,17 @@
     "resume": "It's been a little over a year since Hollow Knight: Silksong launched after an eon of comments on Nintendo Directs asking \"SILKSONG???\", and now yesterday brought us the news that its first expansion, Sea of Sorrow, is due out next month . And it's free? Well ain't that lovely! Truth be told, however, I was actually a little more interested in everything that preceded the Sea of Sorrow trailer in…",
     "publie_le": "2026-11-28T16:52:10+00:00",
     "collecte_le": "2026-11-28T17:02:52+00:00"
+  },
+  {
+    "id": "39f19773d07331f0",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Le Coup du Cartel GTA 6 : Comment réussir parfaitement la dernière mission du chapitre 3",
+    "lien": "https://www.jeuxvideo.com/news/2117605/le-coup-du-cartel-gta-6-comment-reussir-parfaitement-la-derniere-mission-du-chapitre-3.htm",
+    "resume": "Découvrez comment finir la mission du Coup du Cartel, la dernière mission du chapitre 3 de GTA VI. Une mission avec un timer, dans laquelle vous allez devoir jouer correctement afin de vous faire un max d'argent au moment du braquage.",
+    "publie_le": "2026-11-28T16:48:08+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
   },
   {
     "id": "c5e165d17e563de3",
@@ -42,6 +152,28 @@
     "resume": "Captain Price will \"probably\" pop up in the upcoming Call of Duty film. Read more",
     "publie_le": "2026-11-28T16:33:40+00:00",
     "collecte_le": "2026-11-28T17:02:52+00:00"
+  },
+  {
+    "id": "b22897534327a6c3",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Don’t Snooze on These Sleeping Pokémon Plushies, Now 50% Off for Black Friday Weekend",
+    "lien": "https://www.ign.com/articles/sleeping-pokemon-plushies-deal-black-friday-2026",
+    "resume": "Gotta catch some Zzzs!",
+    "publie_le": "2026-11-28T16:17:00+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
+  },
+  {
+    "id": "e836a6c5e42521d8",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Vous avez aimé réparer des maisons dans GTA 6 ? Voici 5 jeux où vous pouvez le faire à plein temps !",
+    "lien": "https://www.jeuxvideo.com/news/2116885/vous-avez-aime-reparer-des-maisons-dans-gta-6-voici-5-jeux-ou-vous-pouvez-le-faire-a-plein-temps.htm",
+    "resume": "Au début de GTA 6, retaper la maison de Jason à Key Lento a surpris par son côté satisfaisant. Si vous regrettez d'avoir rangé la boîte à outils, voici 5 jeux qui transforment la rénovation en métier à plein temps !",
+    "publie_le": "2026-11-28T16:15:07+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
   },
   {
     "id": "f78f5f55f9db4578",
@@ -75,6 +207,17 @@
     "resume": "I'm obsessed with Leonida's nightlife.",
     "publie_le": "2026-11-28T16:00:00+00:00",
     "collecte_le": "2026-11-28T17:02:52+00:00"
+  },
+  {
+    "id": "fecc3cdd2fe5484d",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Un Coup Bien Monté GTA 6 : Quel choix faire pendant la scène de Jason ?",
+    "lien": "https://www.jeuxvideo.com/news/2117600/un-coup-bien-monte-gta-6-quel-choix-faire-pendant-la-scene-de-jason.htm",
+    "resume": "Découvrez quel choix faire pendant la mission Un Coup Bien Monté dans le chapitre 3 de GTA VI. Jason devra participer au tournage d'un film, mais en fonction de ce qu'il décide de faire, cela aura un impact dans sa relation avec Lucia.",
+    "publie_le": "2026-11-28T15:57:07+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
   },
   {
     "id": "9f77b9c1e38bb1de",
@@ -119,6 +262,17 @@
     "resume": "From Persona 3 saving Atlus to empowering younger developers, Wada-san tells us his story of coming up through the ranks and leading the Persona series.",
     "publie_le": "2026-11-28T15:18:40+00:00",
     "collecte_le": "2026-11-28T17:02:52+00:00"
+  },
+  {
+    "id": "d3d60f38ee816f3f",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Past, Present, and Future of Persona with P-Studio Head Kazuhisa Wada | IGN30 Interview",
+    "lien": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-kazuhisa-wada-ign30-interview",
+    "resume": "From Persona 3 saving Atlus to empowering younger developers, Wada-san tells us his story of coming up through the ranks and leading the Persona series.",
+    "publie_le": "2026-11-28T15:18:40+00:00",
+    "collecte_le": "2026-11-28T18:45:54+00:00"
   },
   {
     "id": "805013056e7c8b1b",

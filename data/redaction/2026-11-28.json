@@ -335,5 +335,65 @@
       "envoye_le": "2026-11-28T17:12:47+00:00"
     },
     "decide_le": "2026-11-28T18:38:36+00:00"
+  },
+  {
+    "sujet_id": "79ce014e23aa",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La jeune generation va façonner Persona 6",
+    "sous_titre": "Le studio veut laisser plus de place aux nouveaux talents pour insuffler une saveur inedite.",
+    "points": [
+      {
+        "titre": "Une vision d'equipe",
+        "texte": "Le developpement etant devenu plus lourd, le studio veut que toute l'equipe partage la vision future de la franchise et donne son avis."
+      },
+      {
+        "titre": "Transmettre l'identite",
+        "texte": "Kazuhisa Wada souhaite que les jeunes createurs puissent s'approprier l'identite de la serie pour y apporter leur propre touche."
+      },
+      {
+        "titre": "Les prochaines sorties",
+        "texte": "Avant l'arrivee de Persona 6 sur de nombreuses plateformes, le remake Persona 4 Revival sera le prochain jeu de la franchise a sortir."
+      }
+    ],
+    "a_retenir": "Persona 6 compte sur ses jeunes developpeurs pour reinventer l'avenir de la celebre franchise de RPG.",
+    "voix": {
+      "couverture": "Les jeunes developpeurs vont façonner l'avenir de Persona 6 !",
+      "points": [
+        "Le studio souhaite que toute l'equipe partage la vision du jeu et donne son avis.",
+        "Le but est de laisser la nouvelle generation apporter sa propre saveur a la franchise.",
+        "Le jeu sortira sur de nombreuses plateformes aux cotes de Persona 4 Revival."
+      ],
+      "retenir": "Une nouvelle vision pour renouveler l'une des series les plus populaires du RPG."
+    },
+    "prononciation": {
+      "Persona 6": "Persona Six",
+      "Persona 4 Revival": "Persona Four Rivaïval",
+      "P-Studio": "Pi-Stoudio"
+    },
+    "legende": "Le patron de P-Studio veut du sang neuf pour le developpement de Persona 6. Kazuhisa Wada souhaite confier une partie de la creation aux jeunes developpeurs de l'equipe afin de donner une saveur inedite a la celebre franchise de RPG d'Atlus. Une evolution necessaire face a des projets de plus en plus ambitieux, tout en preparant l'arrivee prochaine de Persona 4 Revival. Et toi, tu as hate de voir ce que donnera ce nouvel épisode ?\n\nSources : Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming #Persona6 #Atlus #PStudio #JRPG #PlayStation #Xbox #NintendoSwitch2",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/persona-6-next-generation-of-devs/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/the-past-present-and-future-of-persona-with-p-studio-head-kazuhisa-wada-ign30-interview"
+      }
+    ],
+    "score_tri": 1.84,
+    "creneau": "actu_soir",
+    "redige_le": "2026-11-28T18:45:59+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.2,
+    "voix_off": true,
+    "video": "data/videos/79ce014e23aa.mp4",
+    "telegram": {
+      "message_id": 412,
+      "envoye_le": "2026-11-28T18:48:48+00:00"
+    }
   }
 ]
