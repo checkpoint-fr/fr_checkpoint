@@ -170,7 +170,7 @@
   },
   {
     "sujet_id": "42568978ad85",
-    "statut": "a_valider",
+    "statut": "publie",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Une fuite dévoile des images du jeu Star Wars annulé par EA",
@@ -226,6 +226,12 @@
     "telegram": {
       "message_id": 429,
       "envoye_le": "2026-11-29T18:48:46+00:00"
+    },
+    "decide_le": "2026-11-29T21:31:02+00:00",
+    "instagram": {
+      "media_id": "18134950381893137",
+      "lien": "https://www.instagram.com/reel/DgVzVnksGAX/",
+      "publie_le": "2026-11-29T21:32:34+00:00"
     }
   }
 ]
