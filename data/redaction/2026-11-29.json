@@ -112,7 +112,7 @@
   },
   {
     "sujet_id": "5f6f81078879",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Lucia n'est pas la premiere femme jouable dans GTA",
@@ -160,6 +160,7 @@
     "telegram": {
       "message_id": 424,
       "envoye_le": "2026-11-29T17:11:50+00:00"
-    }
+    },
+    "decide_le": "2026-11-29T18:19:29+00:00"
   }
 ]
