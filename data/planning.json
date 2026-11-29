@@ -131,7 +131,11 @@
     }
   },
   "2026-11-29": {
-    "actu": {},
+    "actu": {
+      "recherche": "2026-11-29T09:38:46+00:00",
+      "publication": "aucun sujet",
+      "cloture": "aucun sujet"
+    },
     "gta6": {},
     "actu_soir": {}
   }
