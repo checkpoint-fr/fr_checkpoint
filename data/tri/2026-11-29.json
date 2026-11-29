@@ -171,5 +171,56 @@
     ],
     "propose_le": "2026-11-29T17:04:10+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "footage",
+      "leaked",
+      "orca",
+      "shows",
+      "star",
+      "wars"
+    ],
+    "titre": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+    "score": 1.66,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-11-29T15:32:00+00:00",
+    "mots_cles": [
+      "shows",
+      "orca",
+      "footage",
+      "wars",
+      "leaked",
+      "star"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Leaked footage reportedly shows Orca, EA's cancelled open-world Star Wars game",
+        "lien": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag",
+        "resume": "Footage that appears to show Orca, a cancelled open-world Star Wars game from EA, has surfaced online. Read more",
+        "publie_le": "2026-11-29T15:32:00+00:00"
+      },
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
+        "lien": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+        "resume": "Make sense?",
+        "publie_le": "2026-11-29T03:38:38+00:00"
+      }
+    ],
+    "propose_le": "2026-11-29T18:45:52+00:00",
+    "creneau": "actu_soir"
   }
 ]

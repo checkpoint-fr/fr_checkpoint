@@ -167,5 +167,65 @@
       "envoye_le": "2026-11-29T17:11:50+00:00"
     },
     "decide_le": "2026-11-29T18:19:29+00:00"
+  },
+  {
+    "sujet_id": "42568978ad85",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Une fuite dévoile des images du jeu Star Wars annulé par EA",
+    "sous_titre": "Un aperçu de trois minutes du projet Orca refait surface en ligne",
+    "points": [
+      {
+        "titre": "Un projet nommé Orca",
+        "texte": "Une vidéo de trois minutes montre un aperçu du jeu en monde ouvert développé par EA Vancouver, avec des modèles temporaires gris et blancs."
+      },
+      {
+        "titre": "Un historique compliqué",
+        "texte": "Le projet réutilisait des éléments de Ragtag, le jeu linéaire de Visceral Games également annulé, avant d'être lui-même abandonné par EA."
+      },
+      {
+        "titre": "Une série d'annulations",
+        "texte": "L'éditeur souhaitait un titre plus rapide pour le lancement des consoles de fin 2020, menant à l'annulation d'Orca puis d'un autre projet nommé Viking."
+      }
+    ],
+    "a_retenir": "Une fuite montre des images inédites du jeu Star Wars Orca, annulé par EA avant de voir le jour.",
+    "voix": {
+      "couverture": "Des images d'un jeu Star Wars annulé par EA viennent de fuiter.",
+      "points": [
+        "Une vidéo de trois minutes dévoile le projet Orca, un jeu en monde ouvert développé par EA Vancouver.",
+        "Le studio réutilisait des éléments d'un autre jeu annulé avant d'abandonner ce projet à son tour.",
+        "EA cherchait un titre plus rapide pour le lancement des consoles, annulant plusieurs jeux d'affilée."
+      ],
+      "retenir": "Ces images oubliées rappellent les nombreux projets annulés dans l'industrie du jeu vidéo."
+    },
+    "prononciation": {
+      "Orca": "Orka",
+      "Ragtag": "Ragtagué",
+      "Viking": "Vaiking"
+    },
+    "legende": "Des images inédites d'un jeu Star Wars annulé viennent de faire surface sur Internet. D'après une fuite partagée en ligne, on peut découvrir un aperçu de trois minutes du projet baptisé Orca, développé à l'époque par EA Vancouver. Ce titre devait proposer une aventure en monde ouvert axée sur un contrebandier, reprenant des éléments d'un précédent projet avorté du studio. Malheureusement, le jeu a fini par être abandonné par l'éditeur au profit de titres plus rapides pour le lancement des nouvelles consoles. Un témoignage rare du travail de développement qui n'aura jamais sa chance auprès des joueurs.\n\nEt toi, que penses-tu de tous ces projets annulés dans l'industrie ?\n\nSources : Eurogamer, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #StarWars #EA #EAVancouver #PlayStation5 #XboxSeriesX #PC #Action",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
+      }
+    ],
+    "score_tri": 1.66,
+    "creneau": "actu_soir",
+    "redige_le": "2026-11-29T18:45:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.2,
+    "voix_off": true,
+    "video": "data/videos/42568978ad85.mp4",
+    "telegram": {
+      "message_id": 429,
+      "envoye_le": "2026-11-29T18:48:46+00:00"
+    }
   }
 ]
