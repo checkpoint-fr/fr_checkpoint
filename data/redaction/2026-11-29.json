@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "dee323624c46",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Près de dix ans de travail pour incarner Lucia dans GTA VI",
@@ -54,7 +54,8 @@
     "telegram": {
       "message_id": 420,
       "envoye_le": "2026-11-29T17:11:46+00:00"
-    }
+    },
+    "decide_le": "2026-11-29T18:19:19+00:00"
   },
   {
     "sujet_id": "7a540f443c1f",
