@@ -362,7 +362,7 @@
   },
   {
     "sujet_id": "75015053129c",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Le retour gagnant de la stratégie en temps réel",
@@ -429,7 +429,8 @@
     "telegram": {
       "message_id": 451,
       "envoye_le": "2026-11-30T18:52:56+00:00"
-    }
+    },
+    "decide_le": "2026-11-30T19:13:12+00:00"
   },
   {
     "sujet_id": "5f1050ec2537",
