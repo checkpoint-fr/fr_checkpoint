@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "ef4bde65871a",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Personne ne force personne chez Bethesda",
@@ -62,7 +62,8 @@
     "telegram": {
       "message_id": 435,
       "envoye_le": "2026-11-30T09:36:18+00:00"
-    }
+    },
+    "decide_le": "2026-11-30T11:04:04+00:00"
   },
   {
     "sujet_id": "b9780625c252",
