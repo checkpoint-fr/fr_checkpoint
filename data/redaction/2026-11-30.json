@@ -243,7 +243,7 @@
   },
   {
     "sujet_id": "2785e903967e",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI frappe fort dans la musique",
@@ -295,7 +295,8 @@
     "telegram": {
       "message_id": 444,
       "envoye_le": "2026-11-30T17:28:34+00:00"
-    }
+    },
+    "decide_le": "2026-11-30T18:01:22+00:00"
   },
   {
     "sujet_id": "4d31b4e30918",
