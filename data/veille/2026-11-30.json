@@ -1,5 +1,335 @@
 [
   {
+    "id": "a881459594904eac",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Iron Man par EA : une annonce imminente aux Game Awards ?",
+    "lien": "https://www.journaldugeek.com/2026/11/30/iron-man-par-ea-une-annonce-imminente-aux-game-awards/",
+    "resume": "Iron Man va-t-il enfin sortir de l'ombre ? Quatre ans après son annonce, un insider promet un grand retour d'ici deux semaines, et les Game Awards tombent à pic.",
+    "publie_le": "2026-11-30T18:34:52+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "5fb9c81af91a7fd9",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 Mushroom Trip: Find the secret mission and get a permanent Stamina boost",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-mushroom-trip-secret-mission/",
+    "resume": "Learn how to complete the obstacle course, pull the lever and unlock the Stamina boost and secret tattoo.",
+    "publie_le": "2026-11-30T18:25:27+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "9557b094425ee326",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Bethesda boss insists \"Nobody's forcing anybody to build anything they don't want to build\" following mass layoffs and reported Avowed 2 shelving",
+    "lien": "https://www.eurogamer.net/bethesda-president-nobodys-forcing-anybody-obsidian-avowed-fallout",
+    "resume": "Following mass layoffs and significant restructuring across Xbox studios - which saw Obsidian Entertainment become part of Bethesda amid reports its Avowed sequel had been shelved in favour of a new Fallout game - Jill Braff, president of Bethesda parent company ZeniMax Media, has insisted, \"Nobody's forcing anybody to build anything they don't want to build.\" Read more",
+    "publie_le": "2026-11-30T18:24:50+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "be8d15d541cab013",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Best LEGO Sets of 2026",
+    "lien": "https://www.ign.com/articles/the-best-lego-sets-of-2026",
+    "resume": "",
+    "publie_le": "2026-11-30T18:13:49+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "12c6e0bc83f947e3",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Exclusive deal: Score a 5% discount on CCL gaming PCs, including systems with the RTX 5070, RTX 5080, and Ryzen 9800X3D",
+    "lien": "https://www.pcgamer.com/hardware/gaming-pcs/exclusive-deal-score-a-5-discount-on-ccl-gaming-pcs-including-systems-with-the-rtx-5070-rtx-5080-and-ryzen-9800x3d/",
+    "resume": "Gaming PCs from budget £650 picks to absolute gaming beasts await with our exclusive discount code",
+    "publie_le": "2026-11-30T18:07:07+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "120f20980fb91ef8",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Remember When Harry Potter Played the Boss of Rockstar Games and Rockstar Absolutely Hated It?",
+    "lien": "https://www.ign.com/articles/remember-when-harry-potter-played-the-boss-of-rockstar-games-and-rockstar-absolutely-hated-it",
+    "resume": "",
+    "publie_le": "2026-11-30T18:00:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "50b28970fec0c3e3",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Voltron: First Look at the Live-Action Movie With Henry Cavill and Sterling K. Brown",
+    "lien": "https://www.ign.com/articles/voltron-first-look-at-the-live-action-movie-with-henry-cavill-and-sterling-k-brown",
+    "resume": "Amazon MGM Studios has unveiled the first look at their upcoming live-action movie adaptation of Voltron. IGN will exclusively debut the first trailer for Voltron tomorrow, December 1, at 6am PT across all of our platforms.",
+    "publie_le": "2026-11-30T18:00:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "3763ec730b4e41b5",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Denis Villeneuve thinks Dune 3 will be \"challenging for the audience\" to work out which side they should be on",
+    "lien": "https://www.gamesradar.com/entertainment/sci-fi-movies/denis-villeneuve-thinks-dune-3-will-be-challenging-for-the-audience-because-you-are-a-little-bit-destabilised-to-know-who-are-the-good-guys-and-who-are-the-bad-guys/",
+    "resume": "Dune 3 will have you wondering whether you're on Paul Atreides's or Scytale's side",
+    "publie_le": "2026-11-30T18:00:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "cccfe3431f4dc1d6",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Hades creator: \"There's not been one year [that] was a bad year for games\" in 30 years",
+    "lien": "https://www.gamesradar.com/games/hades/quote-of-the-day-from-hades-creator-theres-not-been-one-year-that-was-a-bad-year-for-games-in-30-years/",
+    "resume": "Greg Kasavin believes in the strength of the industry",
+    "publie_le": "2026-11-30T18:00:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "2ec23e25fda77999",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "EA turn BioWare's website into a corporate tombstone, leading fans to independently archive 18 years worth of Mass Effect and Dragon Age blogs and news",
+    "lien": "https://www.rockpapershotgun.com/ea-turn-biowares-website-into-a-corporate-tombstone-leading-fans-to-independently-archive-18-years-worth-of-mass-effect-and-dragon-age-blogs-and-news",
+    "resume": "BioWare are gone , and not only that, but the storied RPG studio's website now redirects a statement on EA's site declaring that BioWare are gone. That means folks missing the Mass Effect and Dragon Age makers can't even reminisce by digging through years worth of announcements and blogs without the help of the Wayback Machine. Well, they couldn't, as a group of fans have now created an…",
+    "publie_le": "2026-11-30T18:00:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "d54383b67125db4c",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "I've spent hours wearing these earbuds each day for the last 2 years, and you can grab them for $50 off for Cyber Monday",
+    "lien": "https://www.pcgamer.com/hardware/earbuds-headphones/ive-spent-hours-wearing-these-earbuds-each-day-for-the-last-2-years-and-you-can-grab-them-for-usd50-off-for-cyber-monday/",
+    "resume": "Banish Bluetooth delay with a 2.4 GHz toggle.",
+    "publie_le": "2026-11-30T17:59:35+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "931383d1eb162e00",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Arc Raiders PvE returns as a permanent map condition in December, after 86% of surveyed players asked for it to stay",
+    "lien": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map",
+    "resume": "Embark Studios' famously PvPvE extraction shooter Arc Raiders is adding a permanent PvE map condition next month, after the vast majority of surveyed players asked for a less aggressive way to play the game. Read more",
+    "publie_le": "2026-11-30T17:59:30+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "a1277e93f3e07a1e",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Mass Effect Fans Officially Launch Effort to Save BioWare’s Legacy",
+    "lien": "https://www.polygon.com/mass-effect-bioware-blog-website-shutdown-fan-archive/",
+    "resume": "Fans restored BioWare’s official developer blog after Electronic Arts took the site down.",
+    "publie_le": "2026-11-30T17:57:37+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "65dfb672a382fa44",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Most Impressive Official LEGO Pokémon Set Ever Produced Is on Sale for Cyber Monday",
+    "lien": "https://www.ign.com/articles/lego-pokemon-venusaur-charizard-blastoise-deal-cyber-monday-sale-2026",
+    "resume": "Save 20% off LEGO Pokémon Venusaur, Charizard and Blastoise 72153.",
+    "publie_le": "2026-11-30T17:55:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "9b91ad0507767c3f",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The 5 best Cyber Monday Pokemon deals you need to catch before the sale ends",
+    "lien": "https://www.gamesradar.com/games/pokemon/the-4-best-cyber-monday-pokemon-deals-you-need-to-catch-before-the-sale-ends/",
+    "resume": "I've been tracking down the very best Cyber Monday Pokemon deals, all so you don't have to - here are my favorites from the sale.",
+    "publie_le": "2026-11-30T17:50:56+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "2f9305d6a9af1aec",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Fortnite Teases New Map, Free Skins, and Maybe Even Drake Ahead of 'Infinite' Reveal",
+    "lien": "https://www.ign.com/articles/fortnite-teases-new-map-free-skins-and-maybe-even-drake-ahead-of-infinite-reveal",
+    "resume": "Epic Games has shared first details for its Out of Time event and Fortnite Infinite reveals, teasing a new map, free skins, and maybe even Drake himself.",
+    "publie_le": "2026-11-30T17:46:03+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "456eecfd986e4e2b",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Best Cyber Monday Deals: The Last Big Sale of 2026",
+    "lien": "https://www.ign.com/articles/best-cyber-monday-sales-and-deals",
+    "resume": "Plenty of new deals we didn't see on Black Friday.",
+    "publie_le": "2026-11-30T17:45:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "59e74e1210005b4f",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
+    "lien": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
+    "resume": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game.",
+    "publie_le": "2026-11-30T17:41:04+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "0bacb33251cd4aaf",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Revealing Death Stranding's cut ending, Hideo Kojima says cut content \"is usually more interesting\"",
+    "lien": "https://www.gamesradar.com/games/open-world/hideo-kojima-reveals-a-cut-death-stranding-ending-and-says-the-stuff-we-scrapped-is-usually-more-interesting-but-things-were-scrapped-for-a-reason/",
+    "resume": "Kojima believes that \"making games is more fun than playing them\"",
+    "publie_le": "2026-11-30T17:40:14+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "268f262d49d1a345",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How to do the GTA 6 money glitch using stashes",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/",
+    "resume": "Here's how you can use a glitch in GTA 6 to make stashes much more valuable",
+    "publie_le": "2026-11-30T17:39:38+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "9047604be17ed9ea",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The fastest bikes in GTA 6 and how to get them",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
+    "resume": "The GTA 6 fastest bikes are the Principe Burnished Alvino, Principe Emilio's Lectro, and Nagasaki KD's SFB 1000",
+    "publie_le": "2026-11-30T17:37:25+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "6607158b7c455c3c",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Despite AI and layoffs, Hades 2 director is optimistic because people will always want great games",
+    "lien": "https://www.gamesradar.com/games/hades/despite-ai-and-rampant-layoffs-hades-2-director-is-optimistic-about-the-future-because-people-will-always-call-out-crappy-games-if-it-runs-poorly-if-its-bad-to-play-everybodys-just-going-to-say-that/",
+    "resume": "Players want good games, pure and simple",
+    "publie_le": "2026-11-30T17:32:47+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "c68e5789451ba83b",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Where to find a Grotti Itali in GTA 6",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-grotti-itali/",
+    "resume": "The GTA 6 Grotti Itali RSX is a flashy sports car you can boost one from one of these locations",
+    "publie_le": "2026-11-30T17:32:06+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "1dc60ba68dd29db8",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Warhammer 40,000: Dawn of War 4's campaign is a search for finesse in a strategy game of enveloping attrition",
+    "lien": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition",
+    "resume": "In his first impressions for Warhammer 40,000: Dawn of War 4 , our Julian fretted that the game is essentially about amassing a \"bolter-blob\". That is, a colossal combined-arms force that barges indiscriminately through all opposition, known in 4X circles as the \"doomstack\" and in the eternally unfunny Evans-Thirlwell household as \"select-allpocalypse\". Having played a review build for around 20…",
+    "publie_le": "2026-11-30T17:30:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "48c01b1a20dd8cde",
+    "source": "Xbox Wire",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "Season 2: Legacy Brings 20 Years of Gears to Gears of War: E-Day",
+    "lien": "https://news.xbox.com/en-us/2026/11/30/season-2-legacy-gears-of-war-e-day-xbox/",
+    "resume": "Twenty years ago, Gears of War introduced players to Marcus Fenix and Dominic Santiago on XBOX 360. What nobody could have predicted then was how many friendships would form in multiplayer, or how often “one more match” would quickly turn into a standing night with the same group of friends. Season 2: Legacy, which launches […] The post Season 2: Legacy Brings 20 Years of Gears to Gears of War:…",
+    "publie_le": "2026-11-30T17:30:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "7355461237912829",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Like a parody of himself, Hideo Kojima considered \"including diapers\" with the OD special edition",
+    "lien": "https://www.gamesradar.com/games/horror/like-a-parody-of-himself-hideo-kojima-considered-including-diapers-with-the-od-special-edition-because-not-just-number-one-but-number-two-as-well-will-come-out/",
+    "resume": "Kojima says \"I'm easily scared, too,\" so maybe he speaks from experience",
+    "publie_le": "2026-11-30T17:28:48+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "cc4bff47b647839a",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6's latest money-making scheme survived the patch, and I'm $1 million richer as a result",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/",
+    "resume": "I have to imagine it's first on the list for the next one",
+    "publie_le": "2026-11-30T17:26:25+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "769bc731ee9020a8",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "inZOI unveils new DLC: a glamorous, free-to-play answer to The Sims 4's own Get Famous expansion",
+    "lien": "https://www.gamesradar.com/games/simulation/inzoi-unveils-new-dlc-a-glamorous-free-to-play-answer-to-the-sims-4s-own-get-famous-expansion/",
+    "resume": "…with a dash of K-pop",
+    "publie_le": "2026-11-30T17:23:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "457dd20cadb70b27",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "With PvE permanent, Arc Raiders devs are \"considering\" adding \"raids or harder content\"",
+    "lien": "https://www.gamesradar.com/games/third-person-shooter/with-pve-permanent-arc-raiders-devs-are-considering-adding-raids-or-harder-content/",
+    "resume": "Arc Raiders raids, you say?",
+    "publie_le": "2026-11-30T17:20:12+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "6abf9654e12205c4",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Save 30% On the LEGO Gingerbread AT-AT Walker and Score the True Find: Gingerbread Darth Vader",
+    "lien": "https://www.ign.com/articles/lego-gingerbread-at-at-walker-deal-cyber-monday-sale-2026",
+    "resume": "Seasonal sets generally retire sooner than your standard LEGO set.",
+    "publie_le": "2026-11-30T17:20:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
     "id": "9ee6b0b63facf034",
     "source": "GamesRadar",
     "type": "presse",
@@ -9,6 +339,28 @@
     "resume": "The first trailer for Starfighter is here",
     "publie_le": "2026-11-30T17:14:21+00:00",
     "collecte_le": "2026-11-30T17:19:54+00:00"
+  },
+  {
+    "id": "ff0b524ede4fcb9a",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "PvE is finally coming back to Arc Raiders, but Embark still tries to manage expectations: 'We probably won't get everything right the first time'",
+    "lien": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/",
+    "resume": "You know what? I'll take it.",
+    "publie_le": "2026-11-30T17:14:20+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
+    "id": "08e2a59bc7f336a8",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Disney Debuts First Actual Star Wars Starfighter Trailer, Shows Matt Smith With a Computer Stapled to His Face",
+    "lien": "https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
+    "resume": "Star Wars: Starfighter is coming May 28, 2027, and Disney just dropped the second teaser, and the first one with actual footage from the upcoming movie.",
+    "publie_le": "2026-11-30T17:07:28+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
   },
   {
     "id": "f653f4c66c1dd351",
@@ -88,6 +440,17 @@
     "collecte_le": "2026-11-30T17:19:54+00:00"
   },
   {
+    "id": "0933c10ece9cf9a1",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Cyber Monday Xbox Deals That Are Actually Worth Buying Today",
+    "lien": "https://www.ign.com/articles/cyber-monday-xbox-deals-2026",
+    "resume": "These are the best Xbox Cyber Monday deals still available, including Resident Evil Requiem for $39.99, Assassin's Creed: Black Flag Resynced for $30, and wireless controllers from $42.99.",
+    "publie_le": "2026-11-30T16:48:26+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
+  },
+  {
     "id": "9871280ed16c2dd4",
     "source": "ActuGaming",
     "type": "presse",
@@ -108,6 +471,17 @@
     "resume": "That extends to film and in-person locations, too",
     "publie_le": "2026-11-30T16:44:24+00:00",
     "collecte_le": "2026-11-30T17:19:54+00:00"
+  },
+  {
+    "id": "40982e4c12773e77",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Cyber Monday Is Your Last Chance to Score the Lowest Prices Ever on Alienware OLED Gaming Monitors",
+    "lien": "https://www.ign.com/articles/alienware-gaming-monitor-deals-cyber-monday-sale-2026",
+    "resume": "Backed by a 3 year warranty that covers OLED burn-in.",
+    "publie_le": "2026-11-30T16:40:00+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
   },
   {
     "id": "a5c296f52455f816",
@@ -273,6 +647,17 @@
     "resume": "Lowest price ever.",
     "publie_le": "2026-11-30T16:20:00+00:00",
     "collecte_le": "2026-11-30T17:19:54+00:00"
+  },
+  {
+    "id": "b5500d1416b5c674",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA est plus fort que Pokémon et Call of Duty, mais cette légende du jeu vidéo le dépasse toujours",
+    "lien": "https://www.jeuxvideo.com/news/2117685/gta-est-plus-fort-que-pokemon-et-call-of-duty-mais-cette-legende-du-jeu-video-le-depasse-toujours.htm",
+    "resume": "Le lancement hors norme de GTA 6 vient de bouleverser le classement au sommet de l'industrie du jeu vidéo. En quelques jours seulement, la saga de Rockstar Games a bousculé un classement historique figé depuis des années. Pourtant, malgré ce raz-de-marée, un géant absolu du jeu vidéo conserve une avance...",
+    "publie_le": "2026-11-30T16:15:07+00:00",
+    "collecte_le": "2026-11-30T18:46:10+00:00"
   },
   {
     "id": "89ba4e11abec0bdc",

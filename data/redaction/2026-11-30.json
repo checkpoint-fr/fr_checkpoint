@@ -359,5 +359,196 @@
       "envoye_le": "2026-11-30T17:28:36+00:00"
     },
     "decide_le": "2026-11-30T18:01:13+00:00"
+  },
+  {
+    "sujet_id": "75015053129c",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Le retour gagnant de la stratégie en temps réel",
+    "sous_titre": "Que vaut Warhammer 40,000: Dawn of War 4 selon les premiers tests ? On fait le point",
+    "points": [
+      {
+        "titre": "Un retour aux sources assumé",
+        "texte": "Développé par KING Art Games, ce quatrième volet renoue avec les racines de la franchise en abandonnant les mécaniques RPG et MOBA des épisodes précédents."
+      },
+      {
+        "titre": "Quatre factions asymétriques",
+        "texte": "Le jeu propose une campagne dynamique et quatre factions aux mécaniques, unités et économies totalement distinctes pour des styles de jeu uniques."
+      },
+      {
+        "titre": "Une campagne intense mais perfectible",
+        "texte": "Malgré des batailles épiques et des options de personnalisation d'unités, la campagne pousse parfois à foncer dans le tas avec une seule grosse armée."
+      }
+    ],
+    "a_retenir": "Dawn of War 4 s'impose déjà comme l'un des meilleurs jeux de stratégie en temps réel de ces dernières années.",
+    "voix": {
+      "couverture": "Le jeu de stratégie Warhammer Dawn of War 4 marque un retour aux sources salué par la critique.",
+      "points": [
+        "Le studio délaisse les essais des épisodes précédents pour renouer avec la vraie stratégie en temps réel.",
+        "Quatre factions totalement différentes s affrontent à travers une campagne dynamique et des batailles intenses.",
+        "Malgré une tendance à regrouper ses unités en tas pour tout écraser, le jeu s impose comme une vraie réussite."
+      ],
+      "retenir": "Dawn of War 4 est tout simplement l un des meilleurs jeux de stratégie de ces dernières années."
+    },
+    "prononciation": {
+      "Warhammer Dawn of War 4": "War-hammer Done of War Kate",
+      "KING Art Games": "King Arte Gameuze"
+    },
+    "legende": "La stratégie en temps réel tient enfin sa grande résurrection avec Warhammer 40,000: Dawn of War 4.\n\nAprès des épisodes qui avaient divisé les fans, ce nouveau chapitre développé par KING Art Games revient aux fondamentaux de la saga. Avec quatre factions totalement asymétriques, une campagne généreuse et des affrontements d'envergure, la presse spécialisée salue unanimement un titre solide, stratégique et diablement efficace.\n\nEt toi, tu comptes replonger dans les batailles de cette licence mythique ?\n\nSources : Rock Paper Shotgun, JV, IGN, PC Gamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Warhammer40k #DawnOfWar4 #KingArtGames #PC #RTS #Strategie #Test",
+    "sources": [
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-campaign-is-a-search-for-finesse-in-a-strategy-game-of-enveloping-attrition"
+      },
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/test/2117777/warhammer-40-000-dawn-of-war-iv-est-capable-de-convaincre-tout-le-monde-les-fans-comme-les-profanes.htm"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/warhammer-40000-dawn-of-war-4-review"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/real-time-strategy/warhammer-40-000-dawn-of-war-4-review/"
+      }
+    ],
+    "score_tri": 5.11,
+    "creneau": "actu_soir",
+    "redige_le": "2026-11-30T18:46:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 32.8,
+    "voix_off": true,
+    "video": "data/videos/75015053129c.mp4",
+    "telegram": {
+      "message_id": 451,
+      "envoye_le": "2026-11-30T18:52:56+00:00"
+    }
+  },
+  {
+    "sujet_id": "5f1050ec2537",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Les fans sauvent l'histoire de BioWare après sa fermeture par EA",
+    "sous_titre": "Le site officiel du studio a disparu, mais la communauté a tout sauvegardé",
+    "points": [
+      {
+        "titre": "La fermeture du blog officiel",
+        "texte": "Electronic Arts a supprimé le blog de BioWare datant de 2008, qui regroupait des centaines d'articles sur les coulisses de Mass Effect et Dragon Age."
+      },
+      {
+        "titre": "La mobilisation des fans",
+        "texte": "Via le mouvement SaveMassEffect, des bénévoles ont créé une archive en ligne pour retrouver tous les articles et interviews du studio."
+      },
+      {
+        "titre": "Une colère toujours vive",
+        "texte": "La pétition pour sauver la franchise dépasse les trois cent trente mille signatures, tandis que la boutique officielle continue de vendre des produits dérivés."
+      }
+    ],
+    "a_retenir": "Face à la suppression du site de BioWare par EA, les fans ont restauré toute l'histoire du studio en ligne.",
+    "voix": {
+      "couverture": "Les fans sauvent l'histoire de BioWare après sa fermeture par EA !",
+      "points": [
+        "Electronic Arts a supprimé le blog officiel du studio, effaçant des années d'articles sur les jeux.",
+        "Des bénévoles ont créé une archive en ligne pour retrouver tout le contenu et les coulisses.",
+        "Une pétition dépasse les trois cent trente mille signatures pour sauver l'avenir de la licence."
+      ],
+      "retenir": "La communauté sauve in extremis la mémoire du studio face au silence de l'éditeur."
+    },
+    "prononciation": {
+      "BioWare": "Baïoouère",
+      "Mass Effect": "Masse Éfecte",
+      "Dragon Age": "Draguonne Édge"
+    },
+    "legende": "C'est un véritable coup dur pour l'histoire du jeu vidéo qui vient d'être évité de justesse. Après avoir fermé le studio BioWare, Electronic Arts a supprimé son blog officiel, effaçant des années d'articles, d'interviews et de secrets de fabrication sur les sagas Mass Effect et Dragon Age.\n\nHeureusement, la communauté ne s'est pas laissée faire. Grâce à une mobilisation massive, les fans ont recréé une archive complète pour sauver ce patrimoine numérique de l'oubli.\n\nEt toi, que penses-tu de cette belle réaction des joueurs ?\n\nSources : Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming #BioWare #MassEffect #DragonAge #ElectronicArts #RPG #PC #PlayStation #Xbox",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/mass-effect-bioware-blog-website-shutdown-fan-archive/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/bioware-blog-shut-down-fans-save"
+      }
+    ],
+    "score_tri": 1.91,
+    "creneau": "actu_soir",
+    "redige_le": "2026-11-30T18:46:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.3,
+    "voix_off": true,
+    "video": "data/videos/5f1050ec2537.mp4",
+    "telegram": {
+      "message_id": 453,
+      "envoye_le": "2026-11-30T18:53:23+00:00"
+    }
+  },
+  {
+    "sujet_id": "d4e110283843",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Arc Raiders accueille un mode PvE permanent",
+    "sous_titre": "Après le succès d'un test, Embark Studios ajoute la condition de carte Ceasefire le 8 décembre.",
+    "points": [
+      {
+        "titre": "Un mode réclamé par les joueurs",
+        "texte": "Suite à un sondage où quatre-vingt-six pour cent des joueurs ont voté pour, Embark Studios officialise l'arrivée d'un mode PvE permanent."
+      },
+      {
+        "titre": "Comment fonctionnera Ceasefire",
+        "texte": "Prévu pour le huit décembre, ce n'est pas un mode séparé mais une condition de carte en rotation, avec un équilibrage du loot ajusté à la baisse."
+      },
+      {
+        "titre": "Des défis plus corsés",
+        "texte": "Les ennemis robotiques seront plus coriaces et plus nombreux sur la carte, tandis que les développeurs envisagent de futurs raids."
+      }
+    ],
+    "a_retenir": "Le PvE débarque le huit décembre pour détendre les joueurs entre deux sessions PvPvE.",
+    "voix": {
+      "couverture": "Arc Raiders accueille enfin un mode PvE permanent",
+      "points": [
+        "Quatre-vingt-six pour cent des joueurs ont voté pour lors d'un test",
+        "Le mode Ceasefire arrive dès le huit décembre sur une carte en rotation",
+        "Le studio envisage même de nouveaux raids et des défis plus coriaces"
+      ],
+      "retenir": "Le PvE débarque le huit décembre pour détendre les joueurs."
+    },
+    "prononciation": {
+      "Arc Raiders": "Ark Rèïdeurze",
+      "Embark Studios": "Aimbarke Studioss",
+      "Ceasefire": "Sizz-faïeur"
+    },
+    "legende": "Grande nouvelle pour tous les fans du jeu d'Embark Studios ! Suite à un énorme plébiscite de la communauté lors d'un récent test, le studio a décidé d'écouter les retours en intégrant une option sans affrontements entre joueurs.\n\nBaptisée Ceasefire, cette nouveauté sera disponible dès le huit décembre sous forme de condition de carte en rotation. Le but est de proposer une expérience plus calme, avec tout de même des machines plus résistantes et un ajustement des récompenses pour compenser des extractions plus faciles.\n\nEt toi, tu vas en profiter pour souffler un peu ou tu restes sur le PvPvE classique ?\n\nSources : Eurogamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #ArcRaiders #EmbarkStudios #ExtractionShooter #PvE #JeuxDeTir #ActuGaming",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/arc-raiders-pve-returns-permanent-map"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/third-person-shooter/with-pve-permanent-arc-raiders-devs-are-considering-adding-raids-or-harder-content/"
+      }
+    ],
+    "score_tri": 1.91,
+    "creneau": "actu_soir",
+    "redige_le": "2026-11-30T18:46:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 22.8,
+    "voix_off": true,
+    "video": "data/videos/d4e110283843.mp4",
+    "telegram": {
+      "message_id": 455,
+      "envoye_le": "2026-11-30T18:53:36+00:00"
+    }
   }
 ]
