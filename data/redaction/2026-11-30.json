@@ -299,7 +299,7 @@
   },
   {
     "sujet_id": "4d31b4e30918",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI recoit deja une enorme mise a jour",
@@ -351,6 +351,7 @@
     "telegram": {
       "message_id": 446,
       "envoye_le": "2026-11-30T17:28:36+00:00"
-    }
+    },
+    "decide_le": "2026-11-30T18:01:13+00:00"
   }
 ]
