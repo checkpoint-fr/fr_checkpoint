@@ -243,7 +243,7 @@
   },
   {
     "sujet_id": "2785e903967e",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI frappe fort dans la musique",
@@ -296,7 +296,12 @@
       "message_id": 444,
       "envoye_le": "2026-11-30T17:28:34+00:00"
     },
-    "decide_le": "2026-11-30T18:01:22+00:00"
+    "decide_le": "2026-11-30T18:01:22+00:00",
+    "instagram": {
+      "media_id": "18121270172102440",
+      "lien": "https://www.instagram.com/reel/DgYDc-eBgIs/",
+      "publie_le": "2026-11-30T18:31:56+00:00"
+    }
   },
   {
     "sujet_id": "4d31b4e30918",
