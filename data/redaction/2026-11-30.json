@@ -434,7 +434,7 @@
   },
   {
     "sujet_id": "5f1050ec2537",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Les fans sauvent l'histoire de BioWare après sa fermeture par EA",
@@ -490,7 +490,8 @@
     "telegram": {
       "message_id": 453,
       "envoye_le": "2026-11-30T18:53:23+00:00"
-    }
+    },
+    "decide_le": "2026-11-30T19:13:30+00:00"
   },
   {
     "sujet_id": "d4e110283843",
