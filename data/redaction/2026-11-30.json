@@ -176,5 +176,180 @@
     "creneau": "actu",
     "redige_le": "2026-11-30T09:30:14+00:00",
     "alertes": []
+  },
+  {
+    "sujet_id": "78fe1e3cd057",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "RDR 2 bat tous ses records sur Steam grace a GTA VI",
+    "sous_titre": "Les joueurs PC se tournent en masse vers le chef-d'œuvre de Rockstar en attendant le portage",
+    "points": [
+      {
+        "titre": "Un record historique battu",
+        "texte": "Red Dead Redemption 2 a atteint un pic de 105 033 joueurs connectes en meme temps sur Steam, franchissant pour la premiere fois la barre des 100 000."
+      },
+      {
+        "titre": "L'effet GTA VI et soldes",
+        "texte": "Cette hausse a commence des la sortie de GTA VI et a ete amplifiee par les soldes Black Friday avec une reduction allant jusqu'a 80 %."
+      },
+      {
+        "titre": "Pas de version PC annoncee",
+        "texte": "Rockstar n'a toujours pas officialise de version PC pour GTA VI, poussant les joueurs sans console a se replier sur les aventures d'Arthur Morgan."
+      }
+    ],
+    "a_retenir": "En attendant GTA VI sur PC, les joueurs se replient massivement sur Red Dead Redemption 2 sur Steam.",
+    "voix": {
+      "couverture": "Red Dead Redemption 2 explose ses records sur Steam grace a GTA VI.",
+      "points": [
+        "Le jeu a atteint plus de cent cinq mille joueurs connectes en meme temps ce week-end.",
+        "Une hausse propulse par la sortie de GTA VI et de grosses soldes sur Steam.",
+        "Rockstar n'ayant rien annonce sur PC, les joueurs retrouvent Arthur Morgan."
+      ],
+      "retenir": "Une belle facon de patienter en attendant l'arrivee du jeu sur ordinateur."
+    },
+    "prononciation": {
+      "Red Dead Redemption 2": "Red Ded Redempchion Deu",
+      "Steam": "Stim"
+    },
+    "legende": "En attendant l'arrivee de GTA VI sur ordinateurs, la communutation PC s'est ruee sur Red Dead Redemption 2 sur Steam, propulsant le jeu de Rockstar a un niveau inedit. Avec plus de 105 000 joueurs connectes en meme temps ce week-end, le titre pulpe ses precedents records de frequentation enregistres sur la plateforme.\n\nCe pic de popularite s'explique en partie par les soldes Black Friday et ses fortes reductions, mais les donnees montrent que la tendance a la hausse a commence des le lancement de GTA VI sur consoles. Faute d'annonce officielle de la part du studio, les joueurs sans console profitent de cette alternative pour patienter.\n\nEt toi, tu y joues encore sur PC ?\n\nSources : VGC, Eurogamer, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #RedDeadRedemption2 #GTA6 #RockstarGames #Steam #PC #BlackFriday #Actualite",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/"
+      }
+    ],
+    "score_tri": 2.03,
+    "creneau": "gta6",
+    "redige_le": "2026-11-30T17:20:00+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.4,
+    "voix_off": true,
+    "video": "data/videos/78fe1e3cd057.mp4",
+    "telegram": {
+      "message_id": 442,
+      "envoye_le": "2026-11-30T17:28:32+00:00"
+    }
+  },
+  {
+    "sujet_id": "2785e903967e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "GTA VI frappe fort dans la musique",
+    "sous_titre": "L'album du jeu décroche une première historique au Billboard 200",
+    "points": [
+      {
+        "titre": "Un sommet historique",
+        "texte": "La bande originale de GTA VI devient le tout premier album de jeu vidéo à atteindre la première place du Billboard 200."
+      },
+      {
+        "titre": "Des chiffres massifs",
+        "texte": "L'album a totalisé cent soixante-cinq mille unités équivalentes aux États-Unis pour sa première semaine."
+      },
+      {
+        "titre": "Des artistes prestigieux",
+        "texte": "Il propose trente-quatre morceaux avec des artistes comme Lana Del Rey, SZA ou Travis Scott, et une édition Deluxe."
+      }
+    ],
+    "a_retenir": "La musique de GTA VI marque l'histoire en dominant les charts américains.",
+    "voix": {
+      "couverture": "GTA VI vient de marquer l'histoire de la musique.",
+      "points": [
+        "La bande originale du jeu décroche la première place du Billboard 200.",
+        "L'album réalise cent soixante-cinq mille ventes aux États-Unis en une semaine.",
+        "Trente-quatre morceaux sont proposés avec des artistes comme Lana Del Rey et SZA."
+      ],
+      "retenir": "Une première historique pour un jeu vidéo au sommet des charts."
+    },
+    "prononciation": {},
+    "legende": "La déferlante GTA VI continue bien au-delà de nos consoles ! L'album officiel du jeu vient de s'emparer de la première place du prestigieux classement Billboard 200 aux États-Unis. C'est tout simplement une première historique pour un jeu vidéo, qui pulvérise les records avec cent soixante-cinq mille ventes équivalentes dès sa première semaine.\n\nCe projet musical réunit des artistes incontournables comme Lana Del Rey, SZA ou Travis Scott à travers trente-quatre morceaux, suivis rapidement par une édition Deluxe de cinquant-sept pistes. Et ce n'est pas tout, puisque la partition originale composée par le duo français Justice sortira le onze décembre prochain.\n\nEt toi, tu as déjà écouté les morceaux de cet album en boucle ?\n\nSources : GamesRadar, VGC\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #Rockstar #PlayStation5 #XboxSeriesX #Billboard #Musique #JeuVideo",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-soundtrack-becomes-first-video-game-album-to-ever-top-billboard-200-adding-to-rockstars-growing-record-collection/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/"
+      }
+    ],
+    "score_tri": 1.91,
+    "creneau": "gta6",
+    "redige_le": "2026-11-30T17:20:00+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.9,
+    "voix_off": true,
+    "video": "data/videos/2785e903967e.mp4",
+    "telegram": {
+      "message_id": 444,
+      "envoye_le": "2026-11-30T17:28:34+00:00"
+    }
+  },
+  {
+    "sujet_id": "4d31b4e30918",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "GTA VI recoit deja une enorme mise a jour",
+    "sous_titre": "Rockstar deploie un patch massif avec plus d'une centaine de corrections sur consoles",
+    "points": [
+      {
+        "titre": "Un patch massif sur consoles",
+        "texte": "Cette mise a jour arrive onze jours apres la sortie. Elle pese 1,18 Go sur PS5 et 2,34 Go sur Xbox Series X et S."
+      },
+      {
+        "titre": "Des bugs de progression corriges",
+        "texte": "Le studio corrige plus d'une centaine de soucis, notamment des blocages dans les chapitres et des missions qui n'apparaissaient pas."
+      },
+      {
+        "titre": "La meteo et le GPS repares",
+        "texte": "Le patch regle aussi les problemes de meteo figee, de son desynchronise, et le GPS annonce enfin les bons itineraires."
+      }
+    ],
+    "a_retenir": "Rockstar corrige les bugs bloquants et ameliore l'experience de jeu sur consoles.",
+    "voix": {
+      "couverture": "GTA VI recoit deja une enorme mise a jour sur consoles",
+      "points": [
+        "Le patch pese un virgule dix-huit giga sur PlayStation cinq et deux virgule trente-quatre giga sur Xbox Series.",
+        "Plus d'une centaine de correctifs reglent enfin les blocages de progression dans l'histoire.",
+        "La meteo, le son et le GPS profitent aussi de grosses corrections."
+      ],
+      "retenir": "Rockstar corrige le tir rapidement pour ameliorer l'aventure de jeu."
+    },
+    "prononciation": {},
+    "legende": "Onze jours seulement apres sa sortie, GTA VI a droit a sa plus grosse mise a jour de correctifs. Rockstar ne perd pas de temps et propose deja un patch massif comprenant plus d'une centaine d'ajustements sur PlayStation 5 et Xbox Series.\n\nAu programme de cette mise a jour : la resolution de nombreux bugs de progression dans l'histoire, des missions qui manquaient a l'appel, des soucis de meteo et de fausses erreurs de sauvegarde. Les deploiements se font par vagues sur PlayStation 5 tandis que le fichier est deja dispo partout sur Xbox.\n\nEt toi, tu as rencontre des bugs sur GTA VI ?\n\nSources : Journal du Geek, Gameblog\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #PS5 #XboxSeries #ActualiteGaming #JeuxVideo",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/11/30/gta-6-recoit-deja-un-nouveau-patch-et-celui-la-est-enorme-avec-plus-dune-centaine-de-changements/"
+      },
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/gta-6-maj-30-11-2026-727808?utm_source=RSS"
+      }
+    ],
+    "score_tri": 1.89,
+    "creneau": "gta6",
+    "redige_le": "2026-11-30T17:20:00+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.9,
+    "voix_off": true,
+    "video": "data/videos/4d31b4e30918.mp4",
+    "telegram": {
+      "message_id": 446,
+      "envoye_le": "2026-11-30T17:28:36+00:00"
+    }
   }
 ]
