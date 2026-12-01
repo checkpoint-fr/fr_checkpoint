@@ -716,7 +716,7 @@
   },
   {
     "sujet_id": "0b52be6c8ec6",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La date de sortie et une mauvaise nouvelle pour Kirby and the World Beyond",
@@ -778,7 +778,12 @@
       "message_id": 491,
       "envoye_le": "2026-12-01T18:51:29+00:00"
     },
-    "decide_le": "2026-12-01T19:17:09+00:00"
+    "decide_le": "2026-12-01T19:17:09+00:00",
+    "instagram": {
+      "media_id": "18137627995793724",
+      "lien": "https://www.instagram.com/reel/DgayffyiTbw/",
+      "publie_le": "2026-12-01T20:01:23+00:00"
+    }
   },
   {
     "sujet_id": "1a73a12c922b",
