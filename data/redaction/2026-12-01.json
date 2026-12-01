@@ -187,7 +187,7 @@
   },
   {
     "sujet_id": "1357a17be833",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Vote pour ton jeu de novembre",
@@ -240,7 +240,7 @@
   },
   {
     "sujet_id": "09cdeddb2a80",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Rockstar corrige les bugs de GTA VI mais les joueurs en trouvent d'autres",
@@ -299,7 +299,7 @@
   },
   {
     "sujet_id": "809b2d0ef8b2",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "4 étoiles de recherche pour rien dans GTA VI",
@@ -393,7 +393,7 @@
   },
   {
     "sujet_id": "55a309acccf6",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Une ambiance Silent Hill cachee dans GTA VI",
@@ -452,7 +452,7 @@
   },
   {
     "sujet_id": "0fd52ba26d98",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Le portage PC non officiel de GTA VI bloque a cause d'une IA",
@@ -542,7 +542,7 @@
   },
   {
     "sujet_id": "099e67414923",
-    "statut": "publie",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les baskets PlayStation et le maillot de Miami dans GTA VI",
@@ -602,7 +602,7 @@
   },
   {
     "sujet_id": "863ef6e1a8c2",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Tout savoir sur la mission Heurts de départ dans GTA VI",
