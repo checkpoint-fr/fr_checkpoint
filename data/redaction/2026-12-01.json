@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "0c2379750ca1",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le film Street Fighter arrive en version numerique",
@@ -55,7 +55,8 @@
     "telegram": {
       "message_id": 460,
       "envoye_le": "2026-12-01T10:05:28+00:00"
-    }
+    },
+    "decide_le": "2026-12-01T11:18:31+00:00"
   },
   {
     "sujet_id": "abf603701214",
