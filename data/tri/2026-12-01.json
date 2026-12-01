@@ -663,5 +663,200 @@
     ],
     "propose_le": "2026-12-01T17:16:52+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "chronicles",
+      "dream",
+      "eclipse",
+      "quantic",
+      "spellcasters",
+      "star",
+      "wars"
+    ],
+    "titre": "Quantic Dream : l'équipe de Star Wars Eclipse aussi touchée par les licenciements",
+    "score": 3.11,
+    "nb_sources": 3,
+    "sources": [
+      "ActuGaming",
+      "Gamekult",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-01T16:42:00+00:00",
+    "mots_cles": [
+      "spellcasters",
+      "chronicles",
+      "eclipse",
+      "quantic",
+      "dream",
+      "wars",
+      "star"
+    ],
+    "articles": [
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Quantic Dream : l'équipe de Star Wars Eclipse aussi touchée par les licenciements",
+        "lien": "https://www.gamekult.com/actualite/quantic-dream-l-equipe-de-star-wars-eclipse-aussi-touchee-par-les-licenciements-3050873286.html",
+        "resume": "Alors qu'on la pensait épargnée par le plan social de Quantic Dream, qui visait à se séparer de tous les développeurs de Spellcasters Chronicles, on apprend que l'équipe de l'arlésienne Star Wars Eclipse a aussi perdu des plumes. Et ce alors que l'équipe en question tirait encore la sonnette d'alarme il y a quelques mois.",
+        "publie_le": "2026-12-01T16:42:00+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Quantic Dream : La restructuration causée par Spellcasters Chronicles touche aussi des personnes ayant travaillé sur Star Wars Eclipse",
+        "lien": "https://www.actugaming.net/quantic-dream-la-restructuration-causee-par-spellcasters-chronicles-touche-aussi-des-personnes-ayant-travaille-sur-star-wars-eclipse-838114/",
+        "resume": "ActuGaming.net Quantic Dream : La restructuration causée par Spellcasters Chronicles touche aussi des personnes ayant travaillé sur Star Wars Eclipse Juste avant l’été, Quantic Dream annonçait une grande restructuration qui faisait suite à l’échec de […] L'article Quantic Dream : La restructuration causée par Spellcasters Chronicles touche aussi des personnes ayant travaillé sur Star Wars Eclipse…",
+        "publie_le": "2026-12-01T15:52:17+00:00"
+      },
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars Eclipse team hit by Quantic Dream's ongoing layoffs, following the closure of Spellcasters Chronicles",
+        "lien": "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dreams-ongoing-layoffs-following-the-closure-of-spellcasters-chronicles",
+        "resume": "Back in June, Quantic Dream announced that development of the free-to-play MOBA Spellcasters Chronicles would come to an end - just months after its early access release - with this decision prospectively affecting around 115 jobs within the company. At the time, the STJV union called for a strike and put out a statement outlining that Quantic Dream had \"imposed illegal deadlines\", \"wasted half…",
+        "publie_le": "2026-12-01T10:40:10+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T18:46:10+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "beyond",
+      "card",
+      "con",
+      "joy",
+      "key",
+      "kirby",
+      "world"
+    ],
+    "titre": "Une date de sortie pour Kirby and the World Beyond, qui arrivera en mars avec des Joy-Con roses et une game-key card",
+    "score": 2.8,
+    "nb_sources": 3,
+    "sources": [
+      "ActuGaming",
+      "GamesRadar",
+      "VGC"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-01T14:55:48+00:00",
+    "mots_cles": [
+      "key",
+      "card",
+      "con",
+      "joy",
+      "kirby",
+      "beyond",
+      "world"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Kirby and the World Beyond release date set for March, and will be on a Game Key Card",
+        "lien": "https://www.gamesradar.com/games/kirby/kirby-and-the-world-beyond-release-date-set-for-march-will-be-the-first-fully-nintendo-published-title-on-a-game-key-card/",
+        "resume": "I wouldn't be too worried about Nintendo abandoning physical games just yet, though",
+        "publie_le": "2026-12-01T14:55:48+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Une date de sortie pour Kirby and the World Beyond, qui arrivera en mars avec des Joy-Con roses et une game-key card",
+        "lien": "https://www.actugaming.net/date-sortie-kirby-and-the-world-beyond-838095/",
+        "resume": "ActuGaming.net Une date de sortie pour Kirby and the World Beyond, qui arrivera en mars avec des Joy-Con roses et une game-key card Avec Kirby and the World Beyond, Nintendo veut offrir une aventure XXL pour son petit […] L'article Une date de sortie pour Kirby and the World Beyond, qui arrivera en mars avec des Joy-Con roses et une game-key card est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-01T14:51:04+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Kirby and the World Beyond release date and special Joy-Con controllers confirmed by Nintendo",
+        "lien": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/",
+        "resume": "The 3D Kirby platformer will be released in March",
+        "publie_le": "2026-12-01T14:04:32+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T18:46:10+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "93",
+      "batman",
+      "caine",
+      "christopher",
+      "died",
+      "dies",
+      "michael",
+      "nolan",
+      "star",
+      "trilogy"
+    ],
+    "titre": "Michael Caine, star of Christopher Nolan's Batman trilogy, dies at 93",
+    "score": 2.8,
+    "nb_sources": 3,
+    "sources": [
+      "GamesRadar",
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-01T17:33:00+00:00",
+    "mots_cles": [
+      "nolan",
+      "died",
+      "christopher",
+      "dies",
+      "batman",
+      "michael",
+      "caine",
+      "93"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Michael Caine, star of Christopher Nolan's Batman trilogy, dies at 93",
+        "lien": "https://www.gamesradar.com/entertainment/dc-movies/michael-caine-star-of-christopher-nolans-batman-trilogy-the-muppet-christmas-carol-and-get-carter-dies-at-93/",
+        "resume": "Rest in peace to my favorite Alfred Pennyworth and Ebenezer Scrooge",
+        "publie_le": "2026-12-01T17:33:00+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Michael Caine Dies at 93, Officially Ending a Legendary Film Career",
+        "lien": "https://www.polygon.com/michael-caine-dead-age-movies/",
+        "resume": "British actor Michael Caine, star of The Italian Job, Christopher Nolan's Batman trilogy, and Sleuth, has died at the age of 93.",
+        "publie_le": "2026-12-01T17:16:22+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Hollywood Legend Michael Caine Dies Aged 93",
+        "lien": "https://www.ign.com/articles/hollywood-legend-michael-caine-dies-aged-93",
+        "resume": "Hollywood legend Michael Caine has died aged 93, his family has announced.",
+        "publie_le": "2026-12-01T17:02:47+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T18:46:10+00:00",
+    "creneau": "actu_soir"
   }
 ]

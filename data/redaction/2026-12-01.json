@@ -640,5 +640,182 @@
       "message_id": 484,
       "envoye_le": "2026-12-01T17:20:40+00:00"
     }
+  },
+  {
+    "sujet_id": "21fa43b7e23a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Star Wars Eclipse touche par les licenciements chez Quantic Dream",
+    "sous_titre": "Malgré les promesses du studio, l equipe du jeu subit de plein fouet le plan social.",
+    "points": [
+      {
+        "titre": "Un plan social massif",
+        "texte": "Quantic Dream supprime cent quinze postes suite a l echec de Spellcasters Chronicles."
+      },
+      {
+        "titre": "Des promesses non tenues",
+        "texte": "Le studio affirmait que le developpement de Star Wars Eclipse ne serait pas touche."
+      },
+      {
+        "titre": "Des departs deja effectifs",
+        "texte": "Florent Ducasse, superviseur principal des effets visuels, a annonce la fin de sa mission."
+      }
+    ],
+    "a_retenir": "Le futur de Star Wars Eclipse semble de plus en plus incertain malgre les annonces.",
+    "voix": {
+      "couverture": "L equipe de Star Wars Eclipse est touchee par les licenciements chez Quantic Dream.",
+      "points": [
+        "Le studio supprime cent quinze postes suite a l echec de Spellcasters Chronicles.",
+        "La direction assurait pourtant que le jeu Star Wars ne serait pas impacte.",
+        "Le superviseur des effets visuels confirme son depart apres cinq ans de mission."
+      ],
+      "retenir": "Le developpement de Star Wars Eclipse traverse une zone de turbulence bien sombre."
+    },
+    "prononciation": {},
+    "legende": "Sale temps pour Quantic Dream et l equipe de Star Wars Eclipse. Alors que le studio parisien jurait que le developpement du jeu ne serait pas impacte par son plan social, la realite est bien differente.\n\nSuite a l annulation de Spellcasters Chronicles, environ cent quinze postes sont sur la sellette. Plusieurs developpeurs ayant travaille sur le projet Star Wars Eclipse sont finalement touches, a l image du superviseur des effets visuels Florent Ducasse.\n\nEntre retards accumulés et suppressions de postes en cascade, la production de ce jeu attendu depuis des annees traverse une periode très compliquée.\n\nEt toi, tu y crois encore a ce jeu ?\n\nSources : Gamekult, ActuGaming, Rock Paper Shotgun\n\n#checkpointfr #jeuxvideo #gaming #StarWarsEclipse #QuanticDream #PC #ActionAventure",
+    "sources": [
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/quantic-dream-l-equipe-de-star-wars-eclipse-aussi-touchee-par-les-licenciements-3050873286.html"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/quantic-dream-la-restructuration-causee-par-spellcasters-chronicles-touche-aussi-des-personnes-ayant-travaille-sur-star-wars-eclipse-838114/"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/star-wars-eclipse-team-hit-by-quantic-dreams-ongoing-layoffs-following-the-closure-of-spellcasters-chronicles"
+      }
+    ],
+    "score_tri": 3.11,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-01T18:46:10+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.3,
+    "voix_off": true,
+    "video": "data/videos/21fa43b7e23a.mp4",
+    "telegram": {
+      "message_id": 489,
+      "envoye_le": "2026-12-01T18:51:27+00:00"
+    }
+  },
+  {
+    "sujet_id": "0b52be6c8ec6",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La date de sortie et une mauvaise nouvelle pour Kirby and the World Beyond",
+    "sous_titre": "Nintendo a dévoilé la date du prochain jeu de sa boule rose sur Switch 2",
+    "points": [
+      {
+        "titre": "Une sortie en mars",
+        "texte": "Nintendo a officialisé la sortie de Kirby and the World Beyond pour le 4 mars 2027 en exclusivité sur Switch 2, au prix de 69,99 €."
+      },
+      {
+        "titre": "Une cartouche sans le jeu complet",
+        "texte": "Le titre sortira au format game-key card, ce qui signifie qu'un téléchargement supplémentaire sera indispensable pour y jouer."
+      },
+      {
+        "titre": "Des manettes collector",
+        "texte": "De nouveaux Joy-Con roses ornés d'étoiles et à l'effigie du personnage seront commercialisés le même jour."
+      }
+    ],
+    "a_retenir": "Kirby arrive sur Switch 2 en mars avec un monde ouvert et une game-key card",
+    "voix": {
+      "couverture": "La date de sortie de Kirby and the World Beyond est enfin officielle sur Switch 2.",
+      "points": [
+        "Le jeu sortira le quatre mars deux mille vingt sept au prix de soixante-neuf euros quatre-vingt-dix-neuf.",
+        "Mauvaise nouvelle pour le format physique, le titre utilisera une game-key card qui demandera un téléchargement.",
+        "Des manettes Joy-Con collector roses et customisées sortiront en même temps que le jeu."
+      ],
+      "retenir": "Une aventure XXL en monde ouvert t'attend dès le mois de mars."
+    },
+    "prononciation": {
+      "Kirby and the World Beyond": "Keurbi enne ze Weurld Beyonnd",
+      "Game-Key Card": "Guème-Ki Carde"
+    },
+    "legende": "La boule rose la plus célèbre du jeu vidéo s'apprête à faire son grand retour sur la nouvelle console de Nintendo. Dans une toute nouvelle bande-annonce, l'éditeur a enfin levé le voile sur la date de sortie de cette aventure en monde ouvert, pensée comme une expérience XXL pour les fans. Malheureusement, cette annonce s'accompagne d'un choix qui risque de faire réagir les amateurs de formats physiques, puisque le jeu reposera sur une game-key card nécessitant un téléchargement. Des manettes collector roses aux couleurs de la licence accompagneront également le lancement. Et toi, que penses-tu de l'utilisation de ces cartes pour les jeux Nintendo ?\n\nSources : GamesRadar, ActuGaming, VGC\n\n#checkpointfr #jeuxvideo #gaming #Kirby #Nintendo #HALLaboratory #Switch2 #Plateforme #Aventure",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/kirby/kirby-and-the-world-beyond-release-date-set-for-march-will-be-the-first-fully-nintendo-published-title-on-a-game-key-card/"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/date-sortie-kirby-and-the-world-beyond-838095/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/"
+      }
+    ],
+    "score_tri": 2.8,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-01T18:46:10+00:00",
+    "alertes": [
+      "accroche : 74/70 car."
+    ],
+    "defauts_voix": [],
+    "duree": 27.6,
+    "voix_off": true,
+    "video": "data/videos/0b52be6c8ec6.mp4",
+    "telegram": {
+      "message_id": 491,
+      "envoye_le": "2026-12-01T18:51:29+00:00"
+    }
+  },
+  {
+    "sujet_id": "1a73a12c922b",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Disparition de l'acteur Michael Caine a l'age de 93 ans",
+    "sous_titre": "L'icone du cinema et de la trilogie Batman s'est eteinte chez elle",
+    "points": [
+      {
+        "titre": "Une carriere longue de sept decennies",
+        "texte": "L'acteur britannique a joue dans plus de cent cinquante films et a remporte deux Oscars au cours de sa vie."
+      },
+      {
+        "titre": "Un acteur emblematique pour les joueurs",
+        "texte": "Il restera celebre pour son role d'Alfred Pennyworth dans la trilogie Batman realisee par Christopher Nolan."
+      },
+      {
+        "titre": "Une retraite prise en 2023",
+        "texte": "Il avait arrete le cinema a l'age de quatre-vingt-dix ans, avec le film The Great Escaper comme ultime projet."
+      }
+    ],
+    "a_retenir": "Michael Caine laisse derriere lui une filmographie legendaire marquant des generations de spectateurs.",
+    "voix": {
+      "couverture": "L'icone du cinema Michael Caine est mort a l'age de quatre-vingt-treize ans.",
+      "points": [
+        "Il laisse derriere lui plus de sept decennies de carriere et cent cinquante films.",
+        "Les joueurs se souviennent de lui pour son role d'Alfred dans les films Batman de Christopher Nolan.",
+        "Il avait pris sa retraite en deux mille vingt-trois apres son tout dernier long-mettrage."
+      ],
+      "retenir": "Un grand nom du grand ecran s'en est alle."
+    },
+    "prononciation": {},
+    "legende": "Le monde du cinema est en deuil suite a l'annonce de la disparition de Michael Caine a l'age de quatre-vingt-treize ans. Sa famille a confirme qu'il s'est éteint paisiblement chez lui entoure de ses proches.\n\nRetire des plateaux depuis 2023 apres une immense carriere jalonnee de classiques et de recompenses, il restera dans le coeur des spectateurs pour ses roles inoubliables dans des oeuvres majeures.\n\nQuel film avec Michael Caine t'a le plus marque ?\n\nSources : GamesRadar, Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming #MichaelCaine #Batman #Cinema #ChristopherNolan #TheDarkKnight #Acteur",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/dc-movies/michael-caine-star-of-christopher-nolans-batman-trilogy-the-muppet-christmas-carol-and-get-carter-dies-at-93/"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/michael-caine-dead-age-movies/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/hollywood-legend-michael-caine-dies-aged-93"
+      }
+    ],
+    "score_tri": 2.8,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-01T18:46:10+00:00",
+    "alertes": []
   }
 ]
