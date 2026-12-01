@@ -392,7 +392,7 @@
   },
   {
     "sujet_id": "55a309acccf6",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Une ambiance Silent Hill cachee dans GTA VI",
@@ -446,7 +446,8 @@
     "telegram": {
       "message_id": 477,
       "envoye_le": "2026-12-01T17:16:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-01T19:14:52+00:00"
   },
   {
     "sujet_id": "0fd52ba26d98",
