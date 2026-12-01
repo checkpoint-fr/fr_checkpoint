@@ -125,7 +125,7 @@
   },
   {
     "sujet_id": "e042464e6d15",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Du changement à la tête de World of Warcraft",
@@ -178,6 +178,11 @@
       "message_id": 464,
       "envoye_le": "2026-12-01T10:05:31+00:00"
     },
-    "decide_le": "2026-12-01T11:18:43+00:00"
+    "decide_le": "2026-12-01T11:18:43+00:00",
+    "instagram": {
+      "media_id": "18099005441557443",
+      "lien": "https://www.instagram.com/reel/DgZ4FVXKMDc/",
+      "publie_le": "2026-12-01T11:31:00+00:00"
+    }
   }
 ]
