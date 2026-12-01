@@ -184,5 +184,461 @@
       "lien": "https://www.instagram.com/reel/DgZ4FVXKMDc/",
       "publie_le": "2026-12-01T11:31:00+00:00"
     }
+  },
+  {
+    "sujet_id": "1357a17be833",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Vote pour ton jeu de novembre",
+    "sous_titre": "Le PlayStation Blog lance les votes pour élire la meilleure nouveauté du mois dernier",
+    "points": [
+      {
+        "titre": "Le choix des joueurs",
+        "texte": "Le PlayStation Blog ouvre son sondage mensuel pour élire la meilleure sortie du mois dernier parmi une sélection de l'équipe éditoriale."
+      },
+      {
+        "titre": "Les règles des votes",
+        "texte": "Les jeux déjà sortis ne comptent pas, mais les remakes d'envergure comme Resident Evil 4 sont éligibles pour le titre."
+      },
+      {
+        "titre": "Comment participer",
+        "texte": "Tu peux dès maintenant voter pour ton jeu préféré et les résultats seront bientôt annoncés sur les réseaux sociaux."
+      }
+    ],
+    "a_retenir": "À toi de départager les meilleures sorties du mois dernier sur le blog officiel.",
+    "voix": {
+      "couverture": "Tu peux voter pour élire la meilleure nouveauté du mois dernier sur PlayStation",
+      "points": [
+        "Le PlayStation Blog lance son grand sondage mensuel pour désigner le jeu du mois",
+        "Les remakes d'envergure peuvent participer mais pas les simples re sorties",
+        "Les résultats seront bientôt annoncés sur les réseaux sociaux"
+      ],
+      "retenir": "Dis nous en commentaire quel jeu mérite de gagner selon toi"
+    },
+    "prononciation": {},
+    "legende": "C'est le moment de donner ton avis ! Le PlayStation Blog vient d'ouvrir les votes pour élire la meilleure nouveauté du mois de novembre. Entre les grosses sorties et les remakes, la compétition s'annonce serrée pour désigner le grand gagnant.\n\nLe principe est simple : tu choisis le jeu que tu recommanderais en premier à un pote. Les votes sont ouverts dès maintenant et le vainqueur sera annoncé très bientôt sur les réseaux sociaux.\n\nEt toi, quel est ton jeu préféré du mois dernier ?\n\nSources : PlayStation Blog\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #WarhammerSurvivors #PlayStation #PS5 #Sony #ResidentEvil4 #FinalFantasyVIIRemake #Actualite",
+    "sources": [
+      {
+        "nom": "PlayStation Blog",
+        "lien": "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/"
+      }
+    ],
+    "score_tri": 2.35,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:04:04+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.9,
+    "voix_off": true,
+    "video": "data/videos/1357a17be833.mp4",
+    "telegram": {
+      "message_id": 469,
+      "envoye_le": "2026-12-01T17:09:38+00:00"
+    }
+  },
+  {
+    "sujet_id": "09cdeddb2a80",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Rockstar corrige les bugs de GTA VI mais les joueurs en trouvent d'autres",
+    "sous_titre": "La dernière mise à jour supprime le mode première personne et le glitch à soixante images par seconde",
+    "points": [
+      {
+        "titre": "Fin du glitch de fluidité sur Xbox",
+        "texte": "Le patch zéro un point zéro zéro trois corrige un bug qui permettait de débloquer le taux d'images par seconde sur Xbox Series X et S."
+      },
+      {
+        "titre": "Une astuce en première personne bloquée",
+        "texte": "Rockstar a aussi retiré une manipulation avec le téléphone du jeu qui activait une vue à la première personne non officielle."
+      },
+      {
+        "titre": "Un nouveau bug découvert",
+        "texte": "Moins de vingt-quatre heures après le patch, la communauté a déjà trouvé une autre méthode pour forcer cette vue avec deux véhicules."
+      }
+    ],
+    "a_retenir": "Malgré les correctifs de Rockstar, les joueurs continuent de contourner les limites du jeu.",
+    "voix": {
+      "couverture": "Rockstar corrige les bugs de GTA VI mais la communauté en trouve déjà de nouveaux",
+      "points": [
+        "La dernière mise à jour supprime le glitch qui tentait d'offrir soixante images par seconde sur Xbox.",
+        "Le studio a aussi bloqué l'astuce du téléphone en jeu qui activait une vue à la première personne.",
+        "Mais en moins de vingt-quatre heures, les joueurs ont trouvé une autre méthode pour contourner ce correctif."
+      ],
+      "retenir": "Malgré les patchs, les joueurs continuent de repousser les limites du jeu."
+    },
+    "prononciation": {},
+    "legende": "La dernière mise à jour de GTA VI vient d'arriver et elle s'attaque aux failles trouvées par les joueurs depuis le lancement. Au programme : la fin du fameux glitch qui permettait de tenter les soixante images par seconde sur les consoles Xbox, ainsi que le blocage de l'astuce pour jouer en vue à la première personne via le téléphone en jeu.\n\nMais les joueurs ne luttent pas longtemps. Moins d'un jour après le déploiement du patch, une nouvelle manipulation complexe impliquant des véhicules personnels et des garages a déjà été découverte pour retrouver cette perspective non voulue par les développeurs. Rockstar veille au grain pour stabiliser son monde ouvert, mais la communauté a plus d'un tour dans son sac.\n\nEt toi, tu as déjà repéré des bugs bizarres en jouant ?\n\nSources : Eurogamer, IGN\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #XboxSeriesX #PS5 #ActionAventure",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch"
+      }
+    ],
+    "score_tri": 1.81,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:04:04+00:00",
+    "alertes": [
+      "accroche : 73/70 car."
+    ],
+    "defauts_voix": [],
+    "duree": 30.1,
+    "voix_off": true,
+    "video": "data/videos/09cdeddb2a80.mp4",
+    "telegram": {
+      "message_id": 472,
+      "envoye_le": "2026-12-01T17:10:40+00:00"
+    }
+  },
+  {
+    "sujet_id": "809b2d0ef8b2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "4 étoiles de recherche pour rien dans GTA VI",
+    "sous_titre": "Un joueur raconte comment il s’est fait traquer juste en entrant dans une Ammu‑Nation",
+    "points": [
+      {
+        "titre": "Un démarrage sans faute",
+        "texte": "En entrant dans une Ammu‑Nation à Vice City, le joueur a reçu immédiatement quatre étoiles sans avoir commis d’infraction."
+      },
+      {
+        "titre": "Des coups de poing inattendus",
+        "texte": "Pour échapper aux flics, il a dû assommer deux officiers, ce qui n’a fait qu’augmenter la prime."
+      },
+      {
+        "titre": "Se cacher dans les buissons",
+        "texte": "Il a trouvé refuge sous un arbuste, les hélicoptères ne voyant plus le signal, et a pu attendre que la chasse s’estompe."
+      },
+      {
+        "titre": "Pas d’eau, pas de plan B",
+        "texte": "Contrairement à la stratégie habituelle, aucune étendue d’eau n’était accessible, le joueur a dû rester à terre."
+      }
+    ],
+    "a_retenir": "Dans GTA VI, même une simple visite en magasin peut déclencher une chasse à l’homme.",
+    "voix": {
+      "couverture": "Quatre étoiles de recherche pour rien, c’est possible dans GTA VI",
+      "points": [
+        "En entrant dans une Ammu‑Nation à Vice City, il a tout de suite eu quatre étoiles.",
+        "Pour fuir, il a dû assommer deux policiers, ce qui a fait grimper la prime.",
+        "Il s’est caché sous un buisson, les hélicoptères ne le voyaient plus.",
+        "Sans rivière à proximité, il a dû rester à terre jusqu’à ce que la chasse s’arrête."
+      ],
+      "retenir": "Même un simple passage en magasin peut déclencher une chasse à l’homme."
+    },
+    "prononciation": {
+      "Vice City": "Vais City"
+    },
+    "legende": "Tu pensais que la police ne te remarquerait pas dans GTA VI ?\n\nUn joueur a partagé son expérience : en franchissant la porte d’une Ammu‑Nation à Vice City, il a instantanément reçu quatre étoiles de recherche, sans avoir commis le moindre délit. Pour tenter de s’en sortir, il a dû assommer deux policiers, ce qui n’a fait qu’alourdir la situation.\n\nIl s’est ensuite planqué sous un buisson, les hélicoptères ne le repérant plus, et a attendu que la chasse s’atténue, faute d’eau à proximité pour fuir.\n\nEt toi, quelle est la pire situation où tu t’es fait surprendre par les flics ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #ViceCity #OpenWorld #ActionAdventure #PS5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/i-got-4-wanted-stars-in-gta-6-for-doing-nothing-at-all-and-i-guess-choking-out-two-cops-didnt-help/"
+      }
+    ],
+    "score_tri": 1.0,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:04:04+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.2,
+    "voix_off": true,
+    "video": "data/videos/809b2d0ef8b2.mp4",
+    "telegram": {
+      "message_id": 474,
+      "envoye_le": "2026-12-01T17:10:42+00:00"
+    }
+  },
+  {
+    "sujet_id": "ec52c66a0e76",
+    "statut": "ecarte",
+    "motif": "réponse de l'IA incomplète",
+    "statut_info": "confirme",
+    "accroche": "Il termine un triathlon Ironman complet dans GTA VI",
+    "sous_titre": "Un joueur a poussé l'exploration de Leonida à un niveau totalement fou",
+    "points": [],
+    "a_retenir": "Un défi hors norme qui prouve l'immensité de la carte de GTA VI.",
+    "voix": {
+      "couverture": "Il termine un triathlon Ironman complet dans GTA VI",
+      "points": [
+        "Le joueur a recréé une course Ironman complète dans la région de Leonida.",
+        "Le personnage a nagé, fait du vélo et couru pendant plus de douze heures.",
+        "Un vrai exploit qui montre l'immensité de la carte du jeu."
+      ],
+      "retenir": "Une performance folle pour les fans de défis extrêmes."
+    },
+    "prononciation": {
+      "Ironman": "Aïronmane",
+      "Leonida": "Léonida"
+    },
+    "legende": "Terminer un triathlon complet dans un jeu vidéo, c'est le défi de fou qu'a relevé un joueur sur GTA VI. Dans la vraie vie, il est triathlète amateur et a décidé de recréer une course Ironman directement dans la région de Leonida.\n\nLe défi commence par une longue session de natation, suivie de kilomètres de vélo et d'une course à pied interminable. Au total, le personnage de Jason a bouclé l'épreuve en un peu plus de douze heures, un chrono digne d'un vrai athlète.\n\nIl regrette seulement le manque de supporters virtuels et le fait que les routes n'étaient pas bloquées pour l'occasion. Reste à savoir si d'autres joueurs tenteront de battre ce record dès la sortie.\n\nEt toi, tu serais capable de faire ça dans le jeu ?\n\nSources : PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #Leonida #Jason #PlayStation5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/"
+      }
+    ],
+    "score_tri": 1.0,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:10:48+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "55a309acccf6",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Une ambiance Silent Hill cachee dans GTA VI",
+    "sous_titre": "Deux evenements secrets referencent la celebre franchise d'horreur dans le jeu de Rockstar.",
+    "points": [
+      {
+        "titre": "L'hotel abandonne de Vice City",
+        "texte": "Rends-toi a l'hotel Marbelle au centre de Vice City pour decouvrir une premiere reference angoissante et debloquer une montre collector."
+      },
+      {
+        "titre": "Le code secret du coffre",
+        "texte": "A l'interieur de ce batiment abandonne, entre le code 955214 pour ouvrir le coffre verrouille et ramasser ta recompense."
+      },
+      {
+        "titre": "La route fantome du Mont Kalaga",
+        "texte": "Au nord, sur le Mont Kalaga, arpente la route jusqu'a voir un brouillard verdâtre, une silhouette et revivre une scene digne de Silent Hill."
+      }
+    ],
+    "a_retenir": "GTA VI cache des easter eggs terrifiants qui plongent Vice City dans une atmosphere sombre.",
+    "voix": {
+      "couverture": "Tu savais que GTA VI cache une ambiance digne de Silent Hill ?",
+      "points": [
+        "Visite l'hotel Marbelle abandonne au centre de Vice City pour decouvrir une premiere ambiance sombre.",
+        "Entre le code neuf cinq cinq deux un quatre dans le coffre pour recuperer une montre collector.",
+        "Au nord sur le Mont Kalaga, un brouillard verdâtre et une silhouette t'attendent sur une route hantee."
+      ],
+      "retenir": "Rockstar cache de veritables pures references horrifiques dans son jeu."
+    },
+    "prononciation": {
+      "Silent Hill": "Saïlente Hille",
+      "GTA VI": "GTA VI"
+    },
+    "legende": "Tu penses avoir fait le tour de Vice City ? Rockstar a glisse de superbes clins d'œil a la franchise Silent Hill dans son nouveau jeu. Entre un hotel abandonne et une route hantee par un epais brouillard, l'ambiance change radicalement.\n\nCes evenements secrets permettent meme de mettre la main sur des objets cultes comme une montre de collection. Le studio pousse le detail tres loin en integrant des bruits de radio et des scenes scriptees angoissantes.\n\nAs-tu deja trouve ces references horrifiques en explorant la map ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #SilentHill #ViceCity #PlayStation5 #XboxSeriesX #PC",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/01/gta-6-la-ville-se-transforme-en-silent-hill-avec-deux-evenements-permettant-de-gagner-une-montre-collector/"
+      }
+    ],
+    "score_tri": 0.96,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:10:48+00:00",
+    "alertes": [],
+    "defauts_voix": [
+      "4 mots sautés",
+      "blanc ou passage répété après « 955214 »"
+    ],
+    "duree": 30.2,
+    "voix_off": true,
+    "video": "data/videos/55a309acccf6.mp4",
+    "telegram": {
+      "message_id": 477,
+      "envoye_le": "2026-12-01T17:16:43+00:00"
+    }
+  },
+  {
+    "sujet_id": "0fd52ba26d98",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Le portage PC non officiel de GTA VI bloque a cause d'une IA",
+    "sous_titre": "Un developpeur a grille son quota d'entreprise sur l'outil Claude",
+    "points": [
+      {
+        "titre": "Le projet Foxhound en difficulte",
+        "texte": "Le projet Foxhound tente de faire tourner GTA VI sur Windows grace a des fichiers fournis. Il est actuellement classe deuxieme sur le site Portwatch avec une progression de soixante pour cent."
+      },
+      {
+        "titre": "Du code d'entreprise utilise sans accord",
+        "texte": "Le developpeur principal, nomme fatalgeck0, a utilise l'acces professionnel de son entreprise a l'outil Claude pour avancer sur ce projet non officiel lie a Rockstar."
+      },
+      {
+        "titre": "Quota explose et projet en pause",
+        "texte": "Apres avoir grille la limite hebdomadaire de sa societe, son acces a ete desactive. Le developpeur annonce faire une pause pour gerer la situation delicate dans laquelle il se trouve."
+      }
+    ],
+    "a_retenir": "Le portage officieux de GTA VI sur PC prend du plomb dans l'aile suite a une bourde informatique.",
+    "voix": {
+      "couverture": "Le portage PC non officiel de GTA VI bloque a cause d'une IA",
+      "points": [
+        "Le projet Foxhound tente de faire tourner le jeu sur Windows de maniere non officielle.",
+        "Le developpeur a utilise l'acces professionnel de son entreprise a l'outil Claude pour coder.",
+        "Il a grille toute la limite hebdomadaire et se retrouve bloque par sa societe."
+      ],
+      "retenir": "Le projet est en pause forcee suite a cette bourde professionnelle."
+    },
+    "prononciation": {
+      "Foxhound": "Fox-hound",
+      "fatalgeck0": "Fatal-gek"
+    },
+    "legende": "Le portage non officiel de GTA VI sur PC vient de prendre un gros coup d'arret. Le developpeur du projet Foxhound s'est fait bloquer son acces aux outils d'intelligence artificielle qu'il utilisait pour avancer.\n\nEn voulant aller plus vite, il a grille toute la limite hebdomadaire de son entreprise avec l'outil Claude. Un concours de circonstances qui risque de compromettre l'avenir de ce projet base sur des fichiers fuites.\n\nEt toi, tu penses que ce portage verra un jour le jour sur PC ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #Rockstar #PC #Windows #Portage #Developpement",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:10:48+00:00",
+    "alertes": [
+      "point 1 texte : 192/180 car.",
+      "point 3 texte : 183/180 car."
+    ],
+    "defauts_voix": [],
+    "duree": 26.6,
+    "voix_off": true,
+    "video": "data/videos/0fd52ba26d98.mp4",
+    "telegram": {
+      "message_id": 479,
+      "envoye_le": "2026-12-01T17:16:46+00:00"
+    }
+  },
+  {
+    "sujet_id": "c2f88036e76d",
+    "statut": "ecarte",
+    "motif": "réponse de l'IA incomplète",
+    "statut_info": "officiel",
+    "accroche": "Un diplome en game design arrive dans les ecoles en Angleterre",
+    "sous_titre": "La ministre de l'Education annonce une nouveaute pour preparer les jeunes a creer GTA 7",
+    "points": [],
+    "a_retenir": "Un nouveau diplome bientot propose aux eleves pour apprendre a concevoir des jeux video",
+    "voix": {
+      "couverture": "Les ecoles en Angleterre vont proposer un diplome dedie au game design.",
+      "points": [
+        "La ministre de l'Education a annonce une grande reforme des programmes scolaires.",
+        "Les eleves pourront choisir de nouvelles matieres comme la creation de jeux video.",
+        "L'idee est de preparer les jeunes a concevoir les futurs hits du jeu video."
+      ],
+      "retenir": "Une initiative surprenante pour former les futurs developpeurs des l'ecole."
+    },
+    "prononciation": {},
+    "legende": "Les ecoles en Angleterre s'appretent a integrer une toute nouvelle matiere dans leur programme officiel. La ministre de l'Education, Lucy Powell, a annonce l'arrivee prochaine d'un diplome de conception de jeux video pour les eleves. Cette decision s'inscrit dans le cadre d'une vaste refonte des cursus scolaires qui permettra aux jeunes d'acquerir des competences dans ce domaine des le plus jeune âge. D'apres la ministre, l'objectif est notamment de permettre aux eleves de se lancer dans la creation plutot que de simplement passer leur temps libre sur les jeux actuels. Ce nouveau cursus fera partie des choix proposes aux etudiants en plus d'autres nouveautes liees a l'intelligence artificielle ou encore a l'ingenierie. Et toi, tu aurais aime avoir des cours de creation de jeux a l'ecole ?\n\nSources : Rock Paper Shotgun\n\n#checkpointfr #jeuxvideo #gaming #game-design #developpement #angleterre #education #ecole #actualite",
+    "sources": [
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6"
+      }
+    ],
+    "score_tri": 0.9,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:16:53+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "099e67414923",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Les baskets PlayStation et le maillot de Miami dans GTA VI",
+    "sous_titre": "Rockstar cache des références incroyables dans les boutiques de Vice City",
+    "points": [
+      {
+        "titre": "Des baskets parodiant Nike et PlayStation",
+        "texte": "Tu peux acheter les sneakers Eris x JoyStation dans la boutique Eris située à la Sahara Arena, au centre de Vice City."
+      },
+      {
+        "titre": "Un maillot hommage aux Miami Heat",
+        "texte": "Toujours dans la même boutique, procure-toi le maillot de basket de Vice City inspiré de l'équipe de Miami."
+      },
+      {
+        "titre": "Une pièce ultra collector",
+        "texte": "Ce maillot fait référence au modèle collector vendu uniquement lors d'un match unique le dix-huit novembre pour la sortie du jeu."
+      }
+    ],
+    "a_retenir": "Jason et Lucia peuvent porter des tenues cultes directement inspirées du vrai monde dans Vice City",
+    "voix": {
+      "couverture": "Tu cherches les baskets PlayStation et le maillot de Miami dans GTA VI ?",
+      "points": [
+        "File à la Sahara Arena pour trouver les sneakers Eris x JoyStation dans la boutique Eris.",
+        "Dans ce même magasin, tu peux aussi choper le maillot de basket de Vice City.",
+        "Il s'inspire directement du modèle collector vendu lors de la soirée de lancement."
+      ],
+      "retenir": "De quoi habiller Jason et Lucia avec les meilleures références de Vice City."
+    },
+    "prononciation": {},
+    "legende": "Tu savais que tu pouvais habiller Jason et Lucia avec des tenues aussi stylées ? Rockstar a glissé plein de références dans les boutiques de Vice City pour personnaliser tes personnages comme de vraies fashion victims. Entre les baskets parodiant la collab Nike et PlayStation et le maillot de basket hommage à Miami, il y a de quoi faire.\n\nLes fans de mode virtuelle vont clairement adorer fouiller tous les rayons pour ne rien rater de ces clins d'œil cachés dans le jeu.\n\nDis-nous en commentaire quelle tenue tu vas acheter en premier pour ton personnage !\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #ViceCity #PlayStation #Nike #MiamiHeat",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/01/gta-6-ou-trouver-les-baskets-playstation-et-les-maillots-de-baskets-inspires-des-miami-heat/"
+      }
+    ],
+    "score_tri": 0.9,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:16:53+00:00",
+    "alertes": [
+      "point 1 titre : 41/40 car."
+    ],
+    "defauts_voix": [],
+    "duree": 26.3,
+    "voix_off": true,
+    "video": "data/videos/099e67414923.mp4",
+    "telegram": {
+      "message_id": 482,
+      "envoye_le": "2026-12-01T17:20:38+00:00"
+    }
+  },
+  {
+    "sujet_id": "863ef6e1a8c2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Tout savoir sur la mission Heurts de départ dans GTA VI",
+    "sous_titre": "Découvre le déroulement complet de cette mission mouvementée avec Jason et Lucia",
+    "points": [
+      {
+        "titre": "Le piège au Starlet Motel",
+        "texte": "Après la mission Self-Defense, la mafia vous retrouve au Starlet Motel pour récupérer la mallette noire."
+      },
+      {
+        "titre": "Un gunfight intense",
+        "texte": "Éliminez les ennemis avec le fusil à pompe avant de rejoindre Lucia dans la cuisine pour inverser les rôles."
+      },
+      {
+        "titre": "La fuite en moto",
+        "texte": "Semez la police et la mafia en tirant sur leurs véhicules avant de retrouver Jason en voiture."
+      }
+    ],
+    "a_retenir": "Cette mission marque un point de non-retour avant de quitter définitivement le motel pour Vice City.",
+    "voix": {
+      "couverture": "Comment réussir la mission Heurts de départ dans GTA VI ?",
+      "points": [
+        "La mafia vous retrouve au Starlet Motel pour récupérer la mallette noire.",
+        "Il faut éliminer les ennemis au fusil à pompe avant de contrôler Lucia.",
+        "Sermez la police en moto et rejoignez Jason pour fuir vers Vice City."
+      ],
+      "retenir": "Cette mission marque votre départ définitif pour Vice City."
+    },
+    "prononciation": {},
+    "legende": "Tu galères sur la mission Heurts de départ dans GTA VI ? On t'explique tout ce qui t'attend dans cette séquence sous haute tension avec Jason et Lucia. Entre affrontement armé au Starlet Motel et course-poursuite explosive en moto pour échapper à la mafia et aux forces de l'ordre, le voyage vers Vice City se mérite. Un passage obligé qui demande de bons réflexes pour survivre et s'en extraire vivant.\n\nPrêt à faire parler la poudre dans le jeu ?\n\nSources : ActuGaming\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #ViceCity #Jason #Lucia #Gaming",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/soluce-heurts-de-depart-gta-6-836481/"
+      }
+    ],
+    "score_tri": 0.87,
+    "creneau": "gta6",
+    "redige_le": "2026-12-01T17:16:53+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.2,
+    "voix_off": true,
+    "video": "data/videos/863ef6e1a8c2.mp4",
+    "telegram": {
+      "message_id": 484,
+      "envoye_le": "2026-12-01T17:20:40+00:00"
+    }
   }
 ]

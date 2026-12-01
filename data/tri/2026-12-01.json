@@ -165,5 +165,503 @@
     ],
     "propose_le": "2026-12-01T09:58:56+00:00",
     "creneau": "actu"
+  },
+  {
+    "signature": [
+      "6",
+      "best",
+      "big",
+      "breaking",
+      "choice",
+      "favorit",
+      "filled",
+      "gta",
+      "included",
+      "month",
+      "performances",
+      "record",
+      "releases",
+      "survivors",
+      "vote",
+      "warhammer",
+      "which"
+    ],
+    "titre": "Players’ Choice: Vote for November’s best new game",
+    "score": 2.35,
+    "nb_sources": 1,
+    "sources": [
+      "PlayStation Blog"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-01T16:00:21+00:00",
+    "mots_cles": [
+      "month",
+      "choice",
+      "performances",
+      "which",
+      "survivors",
+      "filled",
+      "warhammer",
+      "vote"
+    ],
+    "articles": [
+      {
+        "source": "PlayStation Blog",
+        "type": "officiel",
+        "langue": "en",
+        "titre": "Players’ Choice: Vote for November’s best new game",
+        "lien": "https://blog.playstation.com/2026/12/01/players-choice-vote-for-novembers-best-new-game-2/",
+        "resume": "Last month was filled with record breaking performances! Some big new releases included Grand Theft Auto VI and Warhammer Survivors. Which game was your favorite? How does it work? At the end of every month, PlayStation Blog will open a poll where you can vote for the best new game released that month. After the […]",
+        "publie_le": "2026-12-01T16:00:21+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:04:04+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "60fps",
+      "found",
+      "glitch",
+      "gta",
+      "patch",
+      "patched",
+      "rockstar"
+    ],
+    "titre": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+    "score": 1.81,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "IGN"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-01T15:18:20+00:00",
+    "mots_cles": [
+      "60fps",
+      "found",
+      "glitch",
+      "patch",
+      "patched",
+      "rockstar",
+      "6",
+      "gta"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+        "lien": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+        "resume": "Yesterday, Rockstar pushed out GTA 6's biggest update yet . The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S - but the most headline-catching fix related to a sneaky first-person mode players had managed to activate via using their in-game phones. Read more",
+        "publie_le": "2026-12-01T15:18:20+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Rockstar Kills GTA 6 Xbox 60fps Glitch With Latest Patch",
+        "lien": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
+        "resume": "Shortly after launch, GTA 6 players found a glitch that unlocks the game's framerate on Xbox Series X, but Rockstar has now patched it out of the game.",
+        "publie_le": "2026-11-30T17:41:04+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:04:04+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "4",
+      "6",
+      "choking",
+      "cops",
+      "didn",
+      "doing",
+      "gta",
+      "guess",
+      "help",
+      "nothing",
+      "running",
+      "stars",
+      "wanted"
+    ],
+    "titre": "I got 4 Wanted stars in GTA 6 for doing nothing at all, and I guess choking out two cops didn't help",
+    "score": 1.0,
+    "nb_sources": 1,
+    "sources": [
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-01T17:00:00+00:00",
+    "mots_cles": [
+      "running",
+      "help",
+      "guess",
+      "stars",
+      "cops",
+      "didn",
+      "choking",
+      "doing"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "I got 4 Wanted stars in GTA 6 for doing nothing at all, and I guess choking out two cops didn't help",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/i-got-4-wanted-stars-in-gta-6-for-doing-nothing-at-all-and-i-guess-choking-out-two-cops-didnt-help/",
+        "resume": "Running for nothing",
+        "publie_le": "2026-12-01T17:00:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:04:04+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "12",
+      "20",
+      "6",
+      "blocked",
+      "completed",
+      "few",
+      "finish",
+      "gta",
+      "hours",
+      "ironman",
+      "laments",
+      "least",
+      "probably",
+      "race",
+      "roads",
+      "someone",
+      "supporters",
+      "take",
+      "unrealistic",
+      "videogame",
+      "wouldn"
+    ],
+    "titre": "Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'",
+    "score": 1.0,
+    "nb_sources": 1,
+    "sources": [
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-01T17:08:42+00:00",
+    "mots_cles": [
+      "12",
+      "race",
+      "unrealistic",
+      "blocked",
+      "completed",
+      "videogame",
+      "take",
+      "supporters"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/",
+        "resume": "Unrealistic videogame—it'd take me at least 20 hours, and I still probably wouldn't finish.",
+        "publie_le": "2026-12-01T17:08:42+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:10:48+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "autres",
+      "belles",
+      "collector",
+      "deux",
+      "evenements",
+      "films",
+      "gagner",
+      "gta",
+      "hill",
+      "montre",
+      "nombreuses",
+      "permettant",
+      "propose",
+      "references",
+      "silent",
+      "transforme",
+      "ville"
+    ],
+    "titre": "GTA 6 – La ville se transforme en Silent Hill avec deux événements permettant de gagner une montre collector",
+    "score": 0.96,
+    "nb_sources": 1,
+    "sources": [
+      "Journal du Geek"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-01T16:32:13+00:00",
+    "mots_cles": [
+      "ville",
+      "transforme",
+      "permettant",
+      "nombreuses",
+      "silent",
+      "evenements",
+      "propose",
+      "montre"
+    ],
+    "articles": [
+      {
+        "source": "Journal du Geek",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "GTA 6 – La ville se transforme en Silent Hill avec deux événements permettant de gagner une montre collector",
+        "lien": "https://www.journaldugeek.com/2026/12/01/gta-6-la-ville-se-transforme-en-silent-hill-avec-deux-evenements-permettant-de-gagner-une-montre-collector/",
+        "resume": "En plus des nombreuses références aux films, GTA 6 propose aussi de très belles références à d'autres jeux, comme Silent Hill !",
+        "publie_le": "2026-12-01T16:32:13+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:10:48+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "admits",
+      "burned",
+      "company",
+      "dev",
+      "figure",
+      "gta",
+      "hits",
+      "limit",
+      "mess",
+      "port",
+      "says",
+      "snag",
+      "time",
+      "weekly"
+    ],
+    "titre": "GTA 6 PC port hits a snag after dev admits they've \"burned\" their company's weekly AI limit",
+    "score": 0.92,
+    "nb_sources": 1,
+    "sources": [
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-01T15:44:34+00:00",
+    "mots_cles": [
+      "burned",
+      "company",
+      "admits",
+      "dev",
+      "hits",
+      "port",
+      "snag",
+      "mess"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 PC port hits a snag after dev admits they've \"burned\" their company's weekly AI limit",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/",
+        "resume": "The dev says it's time to \"figure out the mess I'm in\"",
+        "publie_le": "2026-12-01T15:44:34+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:10:48+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "2028",
+      "6",
+      "7",
+      "announced",
+      "building",
+      "curriculum",
+      "design",
+      "education",
+      "england",
+      "gcse",
+      "gta",
+      "least",
+      "lucy",
+      "overhaul",
+      "part",
+      "people",
+      "playing",
+      "powell",
+      "rather",
+      "school",
+      "schools",
+      "secretary",
+      "several",
+      "started",
+      "upcoming",
+      "young"
+    ],
+    "titre": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\"",
+    "score": 0.9,
+    "nb_sources": 1,
+    "sources": [
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-01T15:28:30+00:00",
+    "mots_cles": [
+      "overhaul",
+      "upcoming",
+      "england",
+      "school",
+      "part",
+      "7",
+      "powell",
+      "2028"
+    ],
+    "articles": [
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "England's schools will get a game design GCSE from 2028, so \"young people can get started on building GTA 7, rather than just playing GTA 6\"",
+        "lien": "https://www.rockpapershotgun.com/england-schools-will-get-a-game-design-gcse-from-2028-so-young-people-can-get-started-on-building-gta-7-rather-than-just-playing-gta-6",
+        "resume": "As part of an upcoming overhaul to the school curriculum in England (and only England, at least), UK Education Secretary Lucy Powell has announced that several new subjects will be added to the GCSE lineup, including engineering and robotics, ceramics, agriculture, AI and, hence why you're reading this on RPS, game design. BTEC courses related to game design and esports have existed for some…",
+        "publie_le": "2026-12-01T15:28:30+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:16:52+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "acheter",
+      "ainsi",
+      "allez",
+      "basket",
+      "baskets",
+      "city",
+      "collaboration",
+      "gta",
+      "heat",
+      "inspirees",
+      "inspires",
+      "maillot",
+      "maillots",
+      "miami",
+      "nike",
+      "paire",
+      "pouvoir",
+      "trouver",
+      "vice"
+    ],
+    "titre": "GTA 6 : où trouver les baskets PlayStation et les maillots de baskets inspirés des Miami Heat ?",
+    "score": 0.9,
+    "nb_sources": 1,
+    "sources": [
+      "Journal du Geek"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-01T15:32:07+00:00",
+    "mots_cles": [
+      "vice",
+      "ainsi",
+      "city",
+      "inspires",
+      "pouvoir",
+      "nike",
+      "inspirees",
+      "collaboration"
+    ],
+    "articles": [
+      {
+        "source": "Journal du Geek",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "GTA 6 : où trouver les baskets PlayStation et les maillots de baskets inspirés des Miami Heat ?",
+        "lien": "https://www.journaldugeek.com/2026/12/01/gta-6-ou-trouver-les-baskets-playstation-et-les-maillots-de-baskets-inspires-des-miami-heat/",
+        "resume": "Vous allez pouvoir acheter une paire de basket inspirées de la collaboration Nike et PlayStation, ainsi que le maillot de Vice City !",
+        "publie_le": "2026-12-01T15:32:07+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:16:52+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "actugaming",
+      "article",
+      "defense",
+      "gta",
+      "mission",
+      "net",
+      "self"
+    ],
+    "titre": "Heurts de départ – GTA 6",
+    "score": 0.87,
+    "nb_sources": 1,
+    "sources": [
+      "ActuGaming"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-01T14:51:18+00:00",
+    "mots_cles": [
+      "defense",
+      "self",
+      "mission",
+      "article",
+      "actugaming",
+      "net",
+      "gta",
+      "6"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Heurts de départ – GTA 6",
+        "lien": "https://www.actugaming.net/soluce-heurts-de-depart-gta-6-836481/",
+        "resume": "ActuGaming.net Heurts de départ – GTA 6 Une fois la mission terminée avec Self-Defense, vous vous apprêtez à devoir enfin quitter le […] L'article Heurts de départ – GTA 6 est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-01T14:51:18+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Self-Defense – GTA 6",
+        "lien": "https://www.actugaming.net/soluce-self-defense-gta-6-836479/",
+        "resume": "ActuGaming.net Self-Defense – GTA 6 Les péripéties de Jason et Lucia continuent avec cette mission Self-Defense, où vous allez retrouver […] L'article Self-Defense – GTA 6 est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-01T14:14:16+00:00"
+      }
+    ],
+    "propose_le": "2026-12-01T17:16:52+00:00",
+    "creneau": "gta6"
   }
 ]
