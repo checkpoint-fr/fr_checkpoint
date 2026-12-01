@@ -540,7 +540,7 @@
   },
   {
     "sujet_id": "099e67414923",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les baskets PlayStation et le maillot de Miami dans GTA VI",
@@ -590,7 +590,8 @@
     "telegram": {
       "message_id": 482,
       "envoye_le": "2026-12-01T17:20:38+00:00"
-    }
+    },
+    "decide_le": "2026-12-01T19:14:31+00:00"
   },
   {
     "sujet_id": "863ef6e1a8c2",
