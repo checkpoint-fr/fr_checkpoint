@@ -125,7 +125,7 @@
   },
   {
     "sujet_id": "e042464e6d15",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Du changement à la tête de World of Warcraft",
@@ -177,6 +177,7 @@
     "telegram": {
       "message_id": 464,
       "envoye_le": "2026-12-01T10:05:31+00:00"
-    }
+    },
+    "decide_le": "2026-12-01T11:18:43+00:00"
   }
 ]
