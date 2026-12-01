@@ -60,7 +60,7 @@
   },
   {
     "sujet_id": "abf603701214",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Phantom Blade Zero : du contenu inédit officiellement confirmé",
@@ -120,7 +120,8 @@
     "telegram": {
       "message_id": 462,
       "envoye_le": "2026-12-01T10:05:29+00:00"
-    }
+    },
+    "decide_le": "2026-12-01T11:18:38+00:00"
   },
   {
     "sujet_id": "e042464e6d15",
