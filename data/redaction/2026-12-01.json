@@ -655,7 +655,7 @@
   },
   {
     "sujet_id": "21fa43b7e23a",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Star Wars Eclipse touche par les licenciements chez Quantic Dream",
@@ -711,7 +711,8 @@
     "telegram": {
       "message_id": 489,
       "envoye_le": "2026-12-01T18:51:27+00:00"
-    }
+    },
+    "decide_le": "2026-12-01T19:17:01+00:00"
   },
   {
     "sujet_id": "0b52be6c8ec6",
