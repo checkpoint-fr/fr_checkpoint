@@ -594,7 +594,7 @@
   },
   {
     "sujet_id": "863ef6e1a8c2",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Tout savoir sur la mission Heurts de départ dans GTA VI",
@@ -642,7 +642,8 @@
     "telegram": {
       "message_id": 484,
       "envoye_le": "2026-12-01T17:20:40+00:00"
-    }
+    },
+    "decide_le": "2026-12-01T19:14:09+00:00"
   },
   {
     "sujet_id": "21fa43b7e23a",
