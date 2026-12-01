@@ -1,0 +1,180 @@
+[
+  {
+    "sujet_id": "0c2379750ca1",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le film Street Fighter arrive en version numerique",
+    "sous_titre": "Sorti au cinema en 2026, le long-mettrage de Legendary et Paramount debute sa carriere a la maison.",
+    "points": [
+      {
+        "titre": "Disponible en numerique",
+        "texte": "Le film est propose en achat ou location sur les plates-formes VOD comme Prime Video, Apple TV et YouTube, a peine six semaines apres sa sortie en salles."
+      },
+      {
+        "titre": "Un box-office decevant",
+        "texte": "Le long-mettrage a amasse cent deux millions de dollars mondialement pour un budget de production estime a quatre-vingt-deux millions."
+      },
+      {
+        "titre": "Arrivee des editions physiques",
+        "texte": "Les versions DVD, Blu-ray et un boitier steelbook 4K sortiront le neuf fevrier deux mille vingt-sept avec des bonus inedits."
+      }
+    ],
+    "a_retenir": "Une suite semble compromise malgre des bonus dedies et une arrivee prochaine en edition physique.",
+    "voix": {
+      "couverture": "Le film Street Fighter debarque deja en numerique.",
+      "points": [
+        "Il est disponible en VOD six semaines apres sa sortie au cinema.",
+        "Le film a recolte cent deux millions de dollars pour un budget de quatre-vingt-deux millions.",
+        "Les versions physiques et le boitier steelbook arriveront en fevrier."
+      ],
+      "retenir": "Une suite semble incertaine malgre cette arrivee a la maison."
+    },
+    "prononciation": {
+      "Street Fighter": "Strit Faïtère"
+    },
+    "legende": "Le film live-action Street Fighter poursuit sa route sur les ecrans ! Apres un passage en salles juge mitigé, le long-mettrage quitte les cinemas pour s'installer directement chez toi en version numerique. Tu peux des a present le louer ou l'acheter sur les plateformes de video a la demande.\n\nCôté chiffres, le film signe par Legendary et Paramount a recolte un peu plus de cent millions de dollars au niveau mondial pour un budget de quatre-vingt-deux millions. Un score qui rend la mise en chantier d'une suite peu probable, d'autant que son concurrent direct s'en sort mieux commercialement.\n\nSi tu preferes le format physique, il faudra patienter jusqu'au neuf fevrier deux mille vingt-sept pour decouvrir les editions DVD, Blu-ray et le steelbook quatre-K, qui incluront des coulisses de tournage. \n\nEt toi, tu as vu le film au cinema ou tu preferes le decouvrir chez toi ?\n\nSources : IGN, Polygon\n\n#checkpointfr #jeuxvideo #gaming #StreetFighter #Capcom #Paramount #Legendary #Ryu #ChunLi #Cinema",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/how-to-watch-street-fighter-reboot-streaming"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/street-fighter-movie-streaming-release-date-december-2026/"
+      }
+    ],
+    "score_tri": 1.5,
+    "creneau": "actu",
+    "redige_le": "2026-12-01T09:58:57+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.9,
+    "voix_off": true,
+    "video": "data/videos/0c2379750ca1.mp4",
+    "telegram": {
+      "message_id": 460,
+      "envoye_le": "2026-12-01T10:05:28+00:00"
+    }
+  },
+  {
+    "sujet_id": "abf603701214",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Phantom Blade Zero : du contenu inédit officiellement confirmé",
+    "sous_titre": "S-Game prépare de nouvelles histoires après un carton monumental",
+    "points": [
+      {
+        "titre": "Des ventes stratosphériques",
+        "texte": "Le studio S-Game annonce que les ventes du premier mois ont largement dépassé les attentes initiales."
+      },
+      {
+        "titre": "Du contenu en préparation",
+        "texte": "Le directeur créatif Soulframe Liang confirme que du nouveau contenu de gameplay est déjà en développement."
+      },
+      {
+        "titre": "Un succès sur la durée",
+        "texte": "Le jeu dépasse encore cent mille joueurs par jour sur Steam, un mois après sa sortie."
+      }
+    ],
+    "a_retenir": "L'aventure ne fait que commencer pour cette nouvelle licence acclamée par les joueurs.",
+    "voix": {
+      "couverture": "Du nouveau contenu arrive officiellement pour Phantom Blade Zero",
+      "points": [
+        "Le studio annonce que les ventes du premier mois ont dépassé toutes les attentes",
+        "Le directeur créatif confirme que de nouvelles expériences de jeu sont en préparation",
+        "Le titre conserve plus de cent mille joueurs par jour un mois après sa sortie"
+      ],
+      "retenir": "L'aventure ne fait que commencer pour cette nouvelle licence à succès"
+    },
+    "prononciation": {
+      "Phantom Blade Zero": "Fantom Blaïde Zéro",
+      "S-Game": "Ess-Guéme",
+      "Soulframe Liang": "Soulfrèrme Liang"
+    },
+    "legende": "C'est une excellente nouvelle pour les fans de kung-fu et d'action ! Le studio S-Game vient d'annoncer officiellement que du contenu inédit est en route pour Phantom Blade Zero. Après un lancement canon et des ventes qui ont explosé les prévisions, les développeurs comptent bien prolonger l'expérience.\n\nAvec plus de cent mille joueurs quotidiens sur Steam encore aujourd'hui et des notes excellentes, le jeu s'impose comme une vraie réussite. Le directeur a confirmé que l'histoire et le gameplay vont continuer à s'enrichir dans les mois à venir.\n\nEt toi, tu fais partie de ceux qui ont terminé le jeu ?\n\nSources : Polygon, GamesRadar, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #PhantomBladeZero #SGame #PS5 #PC #ActionRPG #Steam",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/phantom-blade-zero-dlc-in-development/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/action-rpg/phantom-blade-zero-sales-far-exceeded-expectations-new-content-is-already-in-development/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/phantom-blade-zero-new-gameplay-content-stories"
+      }
+    ],
+    "score_tri": 1.38,
+    "creneau": "actu",
+    "redige_le": "2026-12-01T09:58:57+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.5,
+    "voix_off": true,
+    "video": "data/videos/abf603701214.mp4",
+    "telegram": {
+      "message_id": 462,
+      "envoye_le": "2026-12-01T10:05:29+00:00"
+    }
+  },
+  {
+    "sujet_id": "e042464e6d15",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Du changement à la tête de World of Warcraft",
+    "sous_titre": "Holly Longdale quitte son poste pour s'occuper des jeux cultes de Blizzard",
+    "points": [
+      {
+        "titre": "Un nouveau rôle pour Holly Longdale",
+        "texte": "L'ancienne productrice exécutive prend la tête d'une nouvelle équipe dédiée au développement de franchises et aux projets stratégiques."
+      },
+      {
+        "titre": "Ion Hazzikostas prend le relais",
+        "texte": "Le directeur de jeu de longue date devient le nouveau producteur exécutif de World of Warcraft et récupère les rênes du jeu."
+      },
+      {
+        "titre": "Faire vivre les jeux cultes",
+        "texte": "La nouvelle équipe s'occupera des jeux historiques comme StarCraft et Diablo, tout en cherchant à étendre ces univers vers de nouveaux médias."
+      }
+    ],
+    "a_retenir": "Blizzard réorganise ses équipes pour faire briller ses licences historiques et préparer l'avenir.",
+    "voix": {
+      "couverture": "Gros changement chez Blizzard pour World of Warcraft",
+      "points": [
+        "Holly Longdale quitte son poste pour diriger une nouvelle division stratégique.",
+        "Ion Hazzikostas devient le nouveau producteur exécutif du jeu.",
+        "Une équipe dédiée va s'occuper des jeux cultes comme StarCraft et Diablo."
+      ],
+      "retenir": "Blizzard veut faire rayonner ses univers au-delà du jeu vidéo."
+    },
+    "prononciation": {},
+    "legende": "Du mouvement en interne chez Blizzard. Holly Longdale laisse sa place de productrice exécutive sur World of Warcraft pour lancer une toute nouvelle division dédiée aux jeux cultes du studio. Elle aura pour mission de créer une équipe spécifique pour les licences historiques comme StarCraft et Diablo, tout en développant ces univers sur d'autres supports. C'est Ion Hazzikostas, directeur de jeu historique, qui reprend sa place à la tête du jeu.\n\nEt toi, tu attends quoi du retour de ces licences cultes ?\n\nSources : IGN, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #WorldofWarcraft #Blizzard #StarCraft #Diablo #MMORPG #PC",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/blizzard-announces-holly-longdale-to-lead-new-development-team-teasing-world-of-warcraft-expanding-universe"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/world-of-warcraft-boss-blizzard-legacy-games-starcraft-diablo"
+      }
+    ],
+    "score_tri": 1.13,
+    "creneau": "actu",
+    "redige_le": "2026-12-01T09:58:57+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 22.5,
+    "voix_off": true,
+    "video": "data/videos/e042464e6d15.mp4",
+    "telegram": {
+      "message_id": 464,
+      "envoye_le": "2026-12-01T10:05:31+00:00"
+    }
+  }
+]
