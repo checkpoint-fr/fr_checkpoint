@@ -122,7 +122,7 @@
   },
   {
     "sujet_id": "8f8c0f2b437e",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Valve annule le Steam Next Fest de février",
@@ -176,6 +176,7 @@
     "telegram": {
       "message_id": 503,
       "envoye_le": "2026-12-02T09:54:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-02T11:25:42+00:00"
   }
 ]
