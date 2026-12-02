@@ -58,7 +58,7 @@
   },
   {
     "sujet_id": "b2b793b00e5b",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "DMZ passe en PvE sur Modern Warfare 4",
@@ -117,7 +117,8 @@
     "telegram": {
       "message_id": 501,
       "envoye_le": "2026-12-02T09:54:41+00:00"
-    }
+    },
+    "decide_le": "2026-12-02T11:25:38+00:00"
   },
   {
     "sujet_id": "8f8c0f2b437e",
