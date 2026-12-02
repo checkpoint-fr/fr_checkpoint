@@ -303,7 +303,7 @@
   },
   {
     "sujet_id": "e164667eaf49",
-    "statut": "a_valider",
+    "statut": "publie",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Une boite sans disque pour un carton historique",
@@ -351,6 +351,12 @@
     "telegram": {
       "message_id": 512,
       "envoye_le": "2026-12-02T17:20:35+00:00"
+    },
+    "decide_le": "2026-12-02T18:58:45+00:00",
+    "instagram": {
+      "media_id": "18123293752953127",
+      "lien": "https://www.instagram.com/reel/DgdQNguKHlY/",
+      "publie_le": "2026-12-02T18:59:35+00:00"
     }
   },
   {
