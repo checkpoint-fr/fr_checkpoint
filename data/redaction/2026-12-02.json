@@ -250,7 +250,7 @@
   },
   {
     "sujet_id": "957008494d96",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "GTA VI peut aussi devenir un jeu de simulation de vie",
@@ -298,7 +298,8 @@
     "telegram": {
       "message_id": 510,
       "envoye_le": "2026-12-02T17:20:34+00:00"
-    }
+    },
+    "decide_le": "2026-12-02T18:58:39+00:00"
   },
   {
     "sujet_id": "e164667eaf49",
