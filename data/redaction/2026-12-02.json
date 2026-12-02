@@ -186,7 +186,7 @@
   },
   {
     "sujet_id": "f2249aa31886",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Dan Houser et Smilegate s'associent pour deux jeux en monde ouvert",
@@ -245,7 +245,8 @@
     "telegram": {
       "message_id": 508,
       "envoye_le": "2026-12-02T17:20:32+00:00"
-    }
+    },
+    "decide_le": "2026-12-02T18:58:24+00:00"
   },
   {
     "sujet_id": "957008494d96",
