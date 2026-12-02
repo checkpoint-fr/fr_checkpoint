@@ -183,5 +183,172 @@
       "envoye_le": "2026-12-02T09:54:43+00:00"
     },
     "decide_le": "2026-12-02T11:25:42+00:00"
+  },
+  {
+    "sujet_id": "f2249aa31886",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Dan Houser et Smilegate s'associent pour deux jeux en monde ouvert",
+    "sous_titre": "Le co-fondateur de Rockstar prépare du lourd avec sa société Absurd Ventures",
+    "points": [
+      {
+        "titre": "Un partenariat d'envergure",
+        "texte": "L'éditeur sud-coréen Smilegate financera et publiera deux jeux AAA en monde ouvert développés par la société Absurd Ventures de Dan Houser."
+      },
+      {
+        "titre": "L'Absurdaverse à l'honneur",
+        "texte": "Le deuxième projet est un jeu d'action-aventure satirique se déroulant dans l'Absurdaverse, avec des personnages atypiques et déjantés."
+      },
+      {
+        "titre": "Rendez-vous en 2027",
+        "texte": "Aucune image n'a encore été montrée, mais les premiers détails de ce projet mené par Bret Robbins sont attendus dès l'année prochaine."
+      }
+    ],
+    "a_retenir": "Dan Houser et Smilegate s'unissent pour donner vie à deux mondes ouverts majeurs.",
+    "voix": {
+      "couverture": "Le co-fondateur de Rockstar prépare deux jeux en monde ouvert avec Smilegate.",
+      "points": [
+        "L'éditeur sud-coréen financera deux jeux AAA développés par la société de Dan Houser.",
+        "Le second projet se déroulera dans l'Absurdaverse, un univers satirique et déjanté.",
+        "Les premiers détails de ce jeu d'action-aventure sont attendus dès l'année prochaine."
+      ],
+      "retenir": "Le grand retour de Dan Houser se précise avec ces deux mondes ouverts."
+    },
+    "prononciation": {
+      "Dan Houser": "Danne Haouzere",
+      "Smilegate": " Smaïlguète",
+      "Absurd Ventures": "Abseurd Ventchurez",
+      "Absurdaverse": "Abseurdaveurce",
+      "Bret Robbins": "Brète Robbinse",
+      "A Better Paradise": "E Bétère Paraïdaïse"
+    },
+    "legende": "Le co-fondateur de Rockstar avance ses pions avec sa nouvelle société Absurd Ventures. Alors que GTA VI fait parler de lui, Dan Houser s'associe à l'éditeur sud-coréen Smilegate pour financer deux jeux d'action-aventure en monde ouvert.\n\nAprès un premier projet de science-fiction nommé A Better Paradise, c'est au tour de l'univers satirique de l'Absurdaverse de passer entre les mains de l'éditeur. Dirigé par Bret Robbins avec des vétérans de l'industrie, le jeu promet des personnages déjantés et atypiques.\n\nIl faudra patienter jusqu'en 2027 pour découvrir de vraies images de ce projet ambitieux. Et toi, as-tu hâte de voir ce que prépare le co-créateur de GTA VI ?\n\nSources : Gamekult, ActuGaming\n\n#checkpointfr #jeuxvideo #gaming #DanHouser #AbsurdVentures #Smilegate #GTA6 #Absurdaverse #ABetterParadise #ActionAventure",
+    "sources": [
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/en-pleine-folie-gta-6-smilegate-financera-non-pas-un-mais-bien-deux-jeux-en-monde-ouvert-de-dan-houser-3050873301.html"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/dan-houser-ex-figure-emblematique-de-rockstar-devoilera-son-prochain-aaa-en-monde-ouvert-en-2027-avec-laide-de-smilegate-838345/"
+      }
+    ],
+    "score_tri": 2.0,
+    "creneau": "gta6",
+    "redige_le": "2026-12-02T17:16:10+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.6,
+    "voix_off": true,
+    "video": "data/videos/f2249aa31886.mp4",
+    "telegram": {
+      "message_id": 508,
+      "envoye_le": "2026-12-02T17:20:32+00:00"
+    }
+  },
+  {
+    "sujet_id": "957008494d96",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "GTA VI peut aussi devenir un jeu de simulation de vie",
+    "sous_titre": "Entre deux braquages, les joueurs trouvent des activités relaxantes à faire en couple",
+    "points": [
+      {
+        "titre": "Des activités variées",
+        "texte": "Entre deux braquages ou courses-poursuites, il est possible de faire du mini-golf, du drone ou de décorer son intérieur."
+      },
+      {
+        "titre": "Le mode couple",
+        "texte": "Faire des activités à deux avec Lucia ou Jason apporte une touche plus chaleureuse, même lors des phases de tir."
+      },
+      {
+        "titre": "Des touches secrètes",
+        "texte": "Des rumeurs évoquent même des quêtes insolites, comme l'île secrète des chiens en jet-ski en pleine mer."
+      }
+    ],
+    "a_retenir": "Entre chaos et détente, GTA VI cache de vrais moments de simulation de vie.",
+    "voix": {
+      "couverture": "Et si GTA VI devenait un jeu de simulation de vie cosy ?",
+      "points": [
+        "Entre deux braquages, tu peux profiter du mini-golf ou décorer ta chambre.",
+        "Jouer en couple avec Lucia adoucit un peu les missions les plus musclées.",
+        "Certains joueurs cherchent même des secrets insolites en pleine mer."
+      ],
+      "retenir": "Entre chaos et détente, GTA VI cache de vrais moments de calme."
+    },
+    "prononciation": {},
+    "legende": "Tu pensais que GTA VI se résumait uniquement aux braquages et aux fusillades ? Pas si sûr ! Entre deux courses-poursuites et la gestion de ta criminalité, le jeu propose aussi des activités plus posées. Décorer sa chambre, faire du mini-golf ou partager des moments en couple avec les personnages principaux permet de souffler un peu. Certains joueurs s'amusent même à chercher des secrets loufoques en pleine mer. Et toi, tu vas plutôt jouer les criminels ou chercher la détente dans GTA VI ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #ViceCity #RockstarGames #PlayStation #Xbox #OpenWorld",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-cozy-game/"
+      }
+    ],
+    "score_tri": 1.0,
+    "creneau": "gta6",
+    "redige_le": "2026-12-02T17:16:10+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.9,
+    "voix_off": true,
+    "video": "data/videos/957008494d96.mp4",
+    "telegram": {
+      "message_id": 510,
+      "envoye_le": "2026-12-02T17:20:34+00:00"
+    }
+  },
+  {
+    "sujet_id": "e164667eaf49",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Une boite sans disque pour un carton historique",
+    "sous_titre": "GTA VI cartonne en physique malgré l'absence de disque dans la boite",
+    "points": [
+      {
+        "titre": "Un carton de vente physique",
+        "texte": "GTA VI devient le jeu physique le plus vendu de l'année aux Etats-Unis en seulement une semaine sur le marché."
+      },
+      {
+        "titre": "Des records en Europe",
+        "texte": "Le titre dépasse un million d'exemplaires physiques vendus en France en trois jours et signe le plus gros lancement en Espagne."
+      },
+      {
+        "titre": "Un choix assumé des éditeurs",
+        "texte": "Selon un analyste, ce format avec un code et un poster est moins cher à produire et relance la vente en magasin."
+      }
+    ],
+    "a_retenir": "Une boite vide de disque mais pleine de succès pour Rockstar",
+    "voix": {
+      "couverture": "GTA VI cartonne en physique alors qu il n y a même pas de disque dans la boite",
+      "points": [
+        "Le jeu devient le titre physique le plus vendu de l année aux Etats-Unis en une semaine seulement",
+        "En France le titre dépasse le million d exemplaires physiques vendus en trois jours",
+        "Selon les experts ce format avec un code est moins cher et relance les ventes en magasin"
+      ],
+      "retenir": "Une boite vide mais un succès historique pour Rockstar"
+    },
+    "prononciation": {},
+    "legende": "Même sans disque à l'intérieur, la version physique de GTA VI fait un démarrage historique partout dans le monde. Aux Etats-Unis comme en Europe, les joueurs se sont arrachés cette fameuse boîte contenant seulement un code et un poster. D'après les analystes, ce format moins coûteux pourrait bien se multiplier à l'avenir pour relancer les ventes en magasin. Et toi, tu as acheté ta boîte pour la poser sur ton étagère ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #Rockstar #JeuxVideo #Actualite #Chiffres #Ventes #PlayStation #Xbox",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/"
+      }
+    ],
+    "score_tri": 0.96,
+    "creneau": "gta6",
+    "redige_le": "2026-12-02T17:16:10+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.5,
+    "voix_off": true,
+    "video": "data/videos/e164667eaf49.mp4",
+    "telegram": {
+      "message_id": 512,
+      "envoye_le": "2026-12-02T17:20:35+00:00"
+    }
   }
 ]

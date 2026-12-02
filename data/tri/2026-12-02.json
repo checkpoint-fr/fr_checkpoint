@@ -148,5 +148,163 @@
     ],
     "propose_le": "2026-12-02T09:47:52+00:00",
     "creneau": "actu"
+  },
+  {
+    "signature": [
+      "dan",
+      "houser",
+      "monde",
+      "ouvert",
+      "pendant",
+      "rockstar",
+      "smilegate"
+    ],
+    "titre": "En pleine folie GTA 6, Smilegate financera non pas un, mais bien deux jeux en monde ouvert de Dan Houser",
+    "score": 2.0,
+    "nb_sources": 2,
+    "sources": [
+      "ActuGaming",
+      "Gamekult"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-02T17:15:00+00:00",
+    "mots_cles": [
+      "ouvert",
+      "smilegate",
+      "dan",
+      "houser",
+      "pendant",
+      "monde",
+      "rockstar"
+    ],
+    "articles": [
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "En pleine folie GTA 6, Smilegate financera non pas un, mais bien deux jeux en monde ouvert de Dan Houser",
+        "lien": "https://www.gamekult.com/actualite/en-pleine-folie-gta-6-smilegate-financera-non-pas-un-mais-bien-deux-jeux-en-monde-ouvert-de-dan-houser-3050873301.html",
+        "resume": "Pendant que Sam Houser continue de vivre sa meilleure vie en tant que producteur et président de Rockstar Games, son frère Dan, producteur et scénariste qui a pris la poudre d'escampette en 2020, avance petit à petit sur ses deux projets de jeux en monde ouvert avec sa société Absurd Ventures. Et il se trouve que la société sud-coréenne Smilegate sera un acteur essentiel de ces deux productions.",
+        "publie_le": "2026-12-02T17:15:00+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Dan Houser, ex-figure emblématique de Rockstar, dévoilera son prochain AAA en monde ouvert en 2027 avec l’aide de Smilegate",
+        "lien": "https://www.actugaming.net/dan-houser-ex-figure-emblematique-de-rockstar-devoilera-son-prochain-aaa-en-monde-ouvert-en-2027-avec-laide-de-smilegate-838345/",
+        "resume": "ActuGaming.net Dan Houser, ex-figure emblématique de Rockstar, dévoilera son prochain AAA en monde ouvert en 2027 avec l’aide de Smilegate Pendant que Rockstar compte les milliards de billets verts qu’il récolte grâce à GTA 6, […] L'article Dan Houser, ex-figure emblématique de Rockstar, dévoilera son prochain AAA en monde ouvert en 2027 avec l’aide de Smilegate est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-02T16:16:17+00:00"
+      }
+    ],
+    "propose_le": "2026-12-02T17:16:10+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "bit",
+      "cozy",
+      "effort",
+      "experience",
+      "fans",
+      "gta",
+      "life",
+      "sim",
+      "sims",
+      "stardew",
+      "too",
+      "turns"
+    ],
+    "titre": "GTA 6 Is For Sims and Stardew Fans Too",
+    "score": 1.0,
+    "nb_sources": 1,
+    "sources": [
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-02T17:13:33+00:00",
+    "mots_cles": [
+      "stardew",
+      "cozy",
+      "sims",
+      "effort",
+      "sim",
+      "bit",
+      "experience",
+      "turns"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 Is For Sims and Stardew Fans Too",
+        "lien": "https://www.polygon.com/gta-6-cozy-game/",
+        "resume": "With a bit of effort, GTA 6 turns into a cozy life sim experience",
+        "publie_le": "2026-12-02T17:13:33+00:00"
+      }
+    ],
+    "propose_le": "2026-12-02T17:16:10+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "analyst",
+      "best",
+      "buying",
+      "didn",
+      "disc",
+      "enough",
+      "going",
+      "gta",
+      "mat",
+      "need",
+      "people",
+      "physical",
+      "piscatella",
+      "says",
+      "see",
+      "selling",
+      "year"
+    ],
+    "titre": "GTA 6 didn't need a disc to be the best-selling physical game of the year",
+    "score": 0.96,
+    "nb_sources": 1,
+    "sources": [
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-02T16:33:17+00:00",
+    "mots_cles": [
+      "physical",
+      "buying",
+      "need",
+      "see",
+      "piscatella",
+      "disc",
+      "analyst",
+      "going"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 didn't need a disc to be the best-selling physical game of the year",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/",
+        "resume": "\"Enough people are buying them so we're going to see more and more,\" analyst Mat Piscatella says",
+        "publie_le": "2026-12-02T16:33:17+00:00"
+      }
+    ],
+    "propose_le": "2026-12-02T17:16:10+00:00",
+    "creneau": "gta6"
   }
 ]
