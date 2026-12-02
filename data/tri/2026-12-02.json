@@ -306,5 +306,188 @@
     ],
     "propose_le": "2026-12-02T17:16:10+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "anime",
+      "confirms",
+      "netflix",
+      "piece",
+      "remake"
+    ],
+    "titre": "« J’ai l’impression de revenir au tout début » The One Piece, le remake de Netflix, tient sa date de sortie et nous en met plein les yeux",
+    "score": 3.2,
+    "nb_sources": 3,
+    "sources": [
+      "Gameblog",
+      "GamesRadar",
+      "Polygon"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-02T17:12:51+00:00",
+    "mots_cles": [
+      "confirms",
+      "anime",
+      "piece",
+      "netflix",
+      "remake"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Netflix’s One Piece Reboot Officially Confirms Release Date in New Trailer",
+        "lien": "https://www.polygon.com/one-piece-netflix-reboot-anime-wit-studio/",
+        "resume": "Netflix’s One Piece anime reboot finally got a release date alongside a new trailer.",
+        "publie_le": "2026-12-02T17:12:51+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "One Piece trailer shows off Netflix remake of beloved anime and confirms release date",
+        "lien": "https://www.gamesradar.com/entertainment/marvel-movies/the-one-piece-trailer-netflix-remake/",
+        "resume": "The One Piece remake trailer is here",
+        "publie_le": "2026-12-02T16:44:04+00:00"
+      },
+      {
+        "source": "Gameblog",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "« J’ai l’impression de revenir au tout début » The One Piece, le remake de Netflix, tient sa date de sortie et nous en met plein les yeux",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/the-one-piece-date-sortie-728124?utm_source=RSS",
+        "resume": "Netflix a dévoilé la date de sortie de The One Piece, son remake de l’anime. Une annonce qui s’accompagne d’une nouvelle vidéo montrant la nouvelle réalisation d’East Blue.",
+        "publie_le": "2026-12-02T15:30:14+00:00"
+      }
+    ],
+    "propose_le": "2026-12-02T18:46:03+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "2",
+      "capcom",
+      "hunter",
+      "monster",
+      "version",
+      "wilds"
+    ],
+    "titre": "Monster Hunter Wilds, notre avis sur la version Nintendo Switch 2",
+    "score": 3.0,
+    "nb_sources": 3,
+    "sources": [
+      "ActuGaming",
+      "Eurogamer",
+      "JV"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-02T16:05:30+00:00",
+    "mots_cles": [
+      "capcom",
+      "wilds",
+      "hunter",
+      "monster",
+      "version",
+      "2"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Monster Hunter Wilds, notre avis sur la version Nintendo Switch 2",
+        "lien": "https://www.actugaming.net/monster-hunter-wilds-switch-2-837280/",
+        "resume": "ActuGaming.net Monster Hunter Wilds, notre avis sur la version Nintendo Switch 2 La sortie de la Nintendo Switch 2 a peut-être fait sensation, notamment pour la parution […] L'article Monster Hunter Wilds, notre avis sur la version Nintendo Switch 2 est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-02T16:05:30+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "30 hours in, I think Switch 2 players are getting the best version of Monster Hunter Wilds",
+        "lien": "https://www.eurogamer.net/monster-hunter-wilds-switch-2-impressions",
+        "resume": "First thing's first, I know what you're thinking when you see that headline: I am not talking about performance here. Whatever arcane magic Capcom has worked on this port aside, I am fully aware that the little handheld console version of this divisive game is never going to live up to PS5 Pro or a really juicy PC. On Switch 2, Wilds runs at a mostly-stable 30fps in quality mode, and looks a damn…",
+        "publie_le": "2026-12-02T15:04:00+00:00"
+      },
+      {
+        "source": "JV",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Test Monster Hunter Wilds sur Switch 2",
+        "lien": "https://www.jeuxvideo.com/test/2113616/monster-hunter-wilds-est-il-un-bon-portage-sur-nintendo-switch-2.htm",
+        "resume": "Avant la sortie de son extension Ascendance, Monster Hunter Wilds s'offre un portage sur Nintendo Switch 2. Un mouvement inédit pour la franchise de Capcom : habituellement, ce genre d'épisodes principaux ne sortent que sur PC et consoles de salon. Dans le cas de Wilds, ce \"nouveau lancement\" est presque...",
+        "publie_le": "2026-12-02T15:00:10+00:00"
+      }
+    ],
+    "propose_le": "2026-12-02T18:46:03+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "debut",
+      "iron",
+      "man",
+      "marvel",
+      "reveal",
+      "teaser"
+    ],
+    "titre": "Marvel’s Iron Man Game Returns to the Spotlight in First Official Teaser",
+    "score": 2.71,
+    "nb_sources": 3,
+    "sources": [
+      "GamesRadar",
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-02T17:00:43+00:00",
+    "mots_cles": [
+      "reveal",
+      "iron",
+      "teaser",
+      "debut",
+      "marvel",
+      "man"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Marvel’s Iron Man Game Returns to the Spotlight in First Official Teaser",
+        "lien": "https://www.polygon.com/marvel-iron-man-game-ea-motive-first-teaser/",
+        "resume": "EA Motive's Iron Man game has resurfaced with its first official teaser. A full trailer will debut on Thursday.",
+        "publie_le": "2026-12-02T17:00:43+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "EA Sets Up Iron Man Game Reveal With Trailer Teaser, First Look Image",
+        "lien": "https://www.ign.com/articles/ea-sets-up-iron-man-game-reveal-with-trailer-teaser-first-look-image",
+        "resume": "EA has released the first teaser video for Marvel’s Iron Man and confirmed plans to release its debut trailer this week.",
+        "publie_le": "2026-12-02T16:49:00+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Marvel's Iron Man set for a re-reveal, 4 years after EA originally announced the game: \"For real this time\"",
+        "lien": "https://www.gamesradar.com/games/action/marvels-iron-man-set-for-a-re-reveal-4-years-after-ea-originally-announced-the-game-for-real-this-time/",
+        "resume": "We also get a peek at Tony Stark suiting up",
+        "publie_le": "2026-12-02T16:19:17+00:00"
+      }
+    ],
+    "propose_le": "2026-12-02T18:46:03+00:00",
+    "creneau": "actu_soir"
   }
 ]
