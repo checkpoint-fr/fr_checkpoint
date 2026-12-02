@@ -1,0 +1,179 @@
+[
+  {
+    "sujet_id": "117189f0d738",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le programme du Xbox Game Pass de décembre dévoilé",
+    "sous_titre": "Découvre tous les jeux qui t'attendent pour finir l'année en beauté sur ton abonnement",
+    "points": [
+      {
+        "titre": "Un programme complet pour les fêtes",
+        "texte": "Xbox dévoile d'un coup le planning de tout le mois de décembre puisque les sorties s'arrêteront pour les fêtes de fin d'année."
+      },
+      {
+        "titre": "Des nouveautés variées",
+        "texte": "De nombreux titres rejoignent le service, comme Doki Doki Literature Club Plus!, The Precinct, ou encore The Outer Worlds 2."
+      },
+      {
+        "titre": "Les 40 ans de Bethesda fêtés",
+        "texte": "Pour célébrer cet anniversaire, des contenus additionnels font leur entrée dans le catalogue, à l'image du DLC de Starfield."
+      }
+    ],
+    "a_retenir": "Fais le plein de nouveautés sur le Game Pass pour bien finir l'année avant les fêtes",
+    "voix": {
+      "couverture": "Le programme complet de décembre sur le Xbox Game Pass vient de tomber.",
+      "points": [
+        "Xbox dévoile tout le planning d'un coup pour les fêtes de fin d'année.",
+        "Tu pourras notamment découvrir Doki Doki Literature Club Plus et The Outer Worlds deux.",
+        "Les quarante ans de Bethesda sont aussi fêtés avec l'arrivée de nouveaux contenus."
+      ],
+      "retenir": "Fais le plein de jeux sur ton abonnement pour terminer l'année."
+    },
+    "prononciation": {},
+    "legende": "Le catalogue du Xbox Game Pass se met aux couleurs des fêtes de fin d'année avec une grosse salve de nouveautés pour tout le mois de décembre.\n\nPuisque les sorties s'arrêtent pour la fin d'année, Xbox a décidé de balancer le programme complet d'un seul coup. Au menu, tu retrouveras notamment des jeux comme Doki Doki Literature Club Plus!, The Precinct ou encore The Outer Worlds 2.\n\nC'est aussi l'occasion de célébrer les quarante ans de Bethesda avec l'arrivée de contenus additionnels, notamment pour Starfield. Pense bien à profiter des titres qui quittent le service d'ici le quinze décembre si tu n'as pas encore fini.\n\nEt toi, quel jeu tu vas lancer en premier sur ton abonnement ce mois-ci ?\n\nSources : ActuGaming, Xbox Wire\n\n#checkpointfr #jeuxvideo #gaming #XboxGamePass #Xbox #Starfield #TheOuterWorlds2 #Bethesda #PC #CloudGaming",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/xbox-game-pass-voici-les-nouveaux-jeux-de-decembre-avec-doki-doki-literature-club-plus-the-precinct-et-dautres-838141/"
+      },
+      {
+        "nom": "Xbox Wire",
+        "lien": "https://news.xbox.com/en-us/2026/12/01/xbox-game-pass-december-2026-wave-1/"
+      }
+    ],
+    "score_tri": 3.4,
+    "creneau": "actu",
+    "redige_le": "2026-12-02T09:47:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.7,
+    "voix_off": true,
+    "video": "data/videos/117189f0d738.mp4",
+    "telegram": {
+      "message_id": 499,
+      "envoye_le": "2026-12-02T09:54:39+00:00"
+    }
+  },
+  {
+    "sujet_id": "b2b793b00e5b",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "DMZ passe en PvE sur Modern Warfare 4",
+    "sous_titre": "Une mise à jour Saison 1 Reloaded ajoute le mode « Neutral », un lobby sans PvP dans la carte Hajin",
+    "points": [
+      {
+        "titre": "Mode Neutral activé",
+        "texte": "Le nouveau toggle désactive les combats entre joueurs sur Hajin, seuls les IA restent hostiles."
+      },
+      {
+        "titre": "Contested reste récompensé",
+        "texte": "Le mode PvP classique, rebaptisé Contested, offre +20 % d’XP, plus d’argent et du loot de meilleure qualité."
+      },
+      {
+        "titre": "X01 reste PvP",
+        "texte": "Le bâtiment X01, accessible depuis Hajin, conserve le combat joueur‑vers‑joueur même en mode Neutral."
+      },
+      {
+        "titre": "Premières réactions",
+        "texte": "Les joueurs saluent la possibilité de jouer en famille, mais certains craignent de perdre la tension du mode."
+      }
+    ],
+    "a_retenir": "DMZ propose enfin un mode solo, mais le cœur PvP reste intact sur X01",
+    "voix": {
+      "couverture": "DMZ passe en PvE sur Modern Warfare 4, enfin une option sans PvP",
+      "points": [
+        "Le mode Neutral désactive les tirs entre joueurs sur Hajin, seuls les ennemis IA restent actifs.",
+        "Le mode Contested, ancien PvP, donne 20 % d’XP bonus, plus d’argent et de loot de meilleure qualité.",
+        "Le bâtiment X01 reste en PvP, même si tu arrives depuis le lobby Neutral.",
+        "Les joueurs apprécient de jouer sans pression, mais certains craignent de perdre la tension du mode."
+      ],
+      "retenir": "DMZ propose enfin un mode solo, mais le cœur PvP reste intact sur X01"
+    },
+    "prononciation": {
+      "Modern Warfare": "Modèrn Warfèr"
+    },
+    "legende": "Une mise à jour arrive pour Modern Warfare 4 et change la donne dans DMZ. \n\nDésormais, tu peux choisir le lobby Neutral sur Hajin : aucune menace humaine, seulement des IA. Le mode Contested garde le PvP et te file des bonus d’XP, d’argent et de loot. \n\nLe bâtiment X01 reste purement PvP, même depuis Neutral. Et toi, quel mode vas‑tu tester en premier ?\n\nSources : Eurogamer, Polygon\n\n#checkpointfr #jeuxvideo #gaming #CallOfDuty #ModernWarfare4 #InfinityWard #DMZ #PS5 #XboxSeriesX #PC",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/call-of-duty-modern-warfare-4-dmz-pve-rules-season-1-reloaded"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/modern-warfare-4-dmz-pve-mode-update/"
+      }
+    ],
+    "score_tri": 1.98,
+    "creneau": "actu",
+    "redige_le": "2026-12-02T09:47:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 35.5,
+    "voix_off": true,
+    "video": "data/videos/b2b793b00e5b.mp4",
+    "telegram": {
+      "message_id": 501,
+      "envoye_le": "2026-12-02T09:54:41+00:00"
+    }
+  },
+  {
+    "sujet_id": "8f8c0f2b437e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Valve annule le Steam Next Fest de février",
+    "sous_titre": "Submergé par les démos et les jeux générés par intelligence artificielle, Valve fait une pause.",
+    "points": [
+      {
+        "titre": "Une édition de février annulée",
+        "texte": "Valve supprime le Steam Next Fest prévu en février. L'entreprise vise désormais un retour du festival en juin prochain pour reprendre le contrôle."
+      },
+      {
+        "titre": "Un afflux massif de démos",
+        "texte": "En octobre, plus de huit mille démos étaient proposées, contre environ quatre mille trois cents en juin. Le nombre a quasiment doublé en quatre mois."
+      },
+      {
+        "titre": "Des validations ralenties",
+        "texte": "Près de la moitié des jeux sortis en octobre contenaient des éléments générés par IA. Ce trop-plein engorge les équipes de validation de Valve."
+      }
+    ],
+    "a_retenir": "Valve promet plus de détails début 2027 et développe de nouveaux outils pour assister les studios.",
+    "voix": {
+      "couverture": "Valve annule le prochain Steam Next Fest de février à cause d'un afflux massif de démos.",
+      "points": [
+        "Le festival est reporté à juin pour permettre à Valve de réorganiser l'événement.",
+        "Le nombre de démos a quasiment doublé en quatre mois, passant de quatre mille à huit mille.",
+        "Près de la moitié des jeux de octobre contenaient des éléments générés par intelligence artificielle."
+      ],
+      "retenir": "Valve prépare de nouveaux outils pour régler ce problème avant juin."
+    },
+    "prononciation": {
+      "Steam Next Fest": "Stime Nekste Feste"
+    },
+    "legende": "Coup dur pour les amateurs de découvertes. Valve a pris la décision radicale d'annuler l'édition de février du Steam Next Fest. En cause : un afflux monumental de démos et de jeux sur la plateforme, en grande partie propulsé par des contenus générés par intelligence artificielle. \n\nLes équipes de Valve se retrouvent totalement submergées par les validations et les retards s'accumulent pour les développeurs. L'objectif est donc de faire une pause pour réorganiser le festival, recruter du personnel et proposer de meilleurs outils de recommandation d'ici le mois de juin.\n\nEt toi, tu regrettes l'annulation de cette édition de février ?\n\nSources : Journal du Geek, Gamekult\n\n#checkpointfr #jeuxvideo #gaming #Steam #Valve #SteamNextFest #PC #Developpeur #JeuxIndés",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/02/a-cause-de-lai-slop-steam-annule-son-next-fest-de-fevrier/"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/valve-annule-l-edition-de-fevrier-2027-du-steam-next-fest-faute-de-pouvoir-absorber-le-flot-de-demos-3050873279.html"
+      }
+    ],
+    "score_tri": 1.61,
+    "creneau": "actu",
+    "redige_le": "2026-12-02T09:47:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.2,
+    "voix_off": true,
+    "video": "data/videos/8f8c0f2b437e.mp4",
+    "telegram": {
+      "message_id": 503,
+      "envoye_le": "2026-12-02T09:54:43+00:00"
+    }
+  }
+]
