@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "117189f0d738",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le programme du Xbox Game Pass de décembre dévoilé",
@@ -54,7 +54,12 @@
       "message_id": 499,
       "envoye_le": "2026-12-02T09:54:39+00:00"
     },
-    "decide_le": "2026-12-02T11:25:31+00:00"
+    "decide_le": "2026-12-02T11:25:31+00:00",
+    "instagram": {
+      "media_id": "18662142376014750",
+      "lien": "https://www.instagram.com/reel/Dgcc8tpoaV_/",
+      "publie_le": "2026-12-02T11:31:37+00:00"
+    }
   },
   {
     "sujet_id": "b2b793b00e5b",
