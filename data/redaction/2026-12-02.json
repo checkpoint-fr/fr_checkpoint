@@ -422,7 +422,7 @@
   },
   {
     "sujet_id": "52fc9b31d201",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Monster Hunter Wilds débarque enfin sur Nintendo Switch 2",
@@ -481,7 +481,8 @@
     "telegram": {
       "message_id": 519,
       "envoye_le": "2026-12-02T18:51:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-02T19:00:13+00:00"
   },
   {
     "sujet_id": "8caa77790dad",
