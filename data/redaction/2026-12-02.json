@@ -361,7 +361,7 @@
   },
   {
     "sujet_id": "ad65ba6f4388",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "The One Piece : le remake de Netflix se date enfin",
@@ -418,7 +418,12 @@
       "message_id": 517,
       "envoye_le": "2026-12-02T18:51:42+00:00"
     },
-    "decide_le": "2026-12-02T19:00:04+00:00"
+    "decide_le": "2026-12-02T19:00:04+00:00",
+    "instagram": {
+      "media_id": "17949588213369737",
+      "lien": "https://www.instagram.com/reel/DgdXPCKvCJ8/",
+      "publie_le": "2026-12-02T20:01:01+00:00"
+    }
   },
   {
     "sujet_id": "52fc9b31d201",
