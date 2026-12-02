@@ -486,7 +486,7 @@
   },
   {
     "sujet_id": "8caa77790dad",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le jeu Iron Man refait surface avec un tout premier teaser officiel",
@@ -548,6 +548,7 @@
     "telegram": {
       "message_id": 521,
       "envoye_le": "2026-12-02T18:51:44+00:00"
-    }
+    },
+    "decide_le": "2026-12-02T19:00:18+00:00"
   }
 ]
