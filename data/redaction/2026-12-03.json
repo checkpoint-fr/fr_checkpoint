@@ -336,5 +336,195 @@
       "lien": "https://www.instagram.com/reel/Dgfx6_jTAcm/",
       "publie_le": "2026-12-03T18:32:41+00:00"
     }
+  },
+  {
+    "sujet_id": "57a766a21c0f",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "The Witcher 4 tease aux Game Awards",
+    "sous_titre": "Geoff Keighley et CD Projekt Red s'allient pour taquiner la communauté",
+    "points": [
+      {
+        "titre": "Un compte à rebours mystérieux",
+        "texte": "Geoff Keighley a partagé un teaser vidéo montrant un mécanisme d'horloge qui tourne, invitant les fans à surveiller la cérémonie."
+      },
+      {
+        "titre": "La réponse de CD Projekt",
+        "texte": "Le studio et le compte officiel de la franchise ont répondu avec un GIF de Ciri ouvrant les yeux, confirmant presque la présence du jeu."
+      },
+      {
+        "titre": "Une sortie visée en 2028",
+        "texte": "Le titre est en production à grande échelle avec une fenêtre de sortie ciblée pour deux mille vingt-huit par les équipes."
+      }
+    ],
+    "a_retenir": "Rendez-vous la semaine prochaine pour découvrir ce que nous réserve CD Projekt Red lors de la cérémonie.",
+    "voix": {
+      "couverture": "The Witcher 4 se montre enfin aux Game Awards ? Regarde ça.",
+      "points": [
+        "Geoff Keighley a partagé une vidéo avec une horloge qui tictaque.",
+        "Le studio a répondu avec une image de Ciri ouvrant les yeux.",
+        "Le jeu vise une sortie pour deux mille vingt-huit."
+      ],
+      "retenir": "Réponse la semaine prochaine lors de la grande cérémonie."
+    },
+    "prononciation": {
+      "The Witcher 4": "Zeu Witcheur Katte",
+      "The Game Awards": "Zeu Guéme Aworz",
+      "CD Projekt Red": "Sé Dé Projék Rède",
+      "Geoff Keighley": "Djèfe Kilie"
+    },
+    "legende": "La cérémonie des Game Awards approche à grands pas et le mystère autour de la franchise The Witcher s'épaissit. Geoff Keighley a publié un message énigmatique sur les réseaux sociaux avec une courte vidéo d'horloge. Les comptes officiels de CD Projekt Red ont rapidement réagi en partageant une image animée de Ciri, laissant peu de place au doute. Même si une sortie est visée pour deux mille vingt-huit, les joueurs espèrent voir de nouvelles images concrètes très bientôt.\n\nEt toi, tu attends ce nouvel opus avec impatience ?\n\nSources : PC Gamer, Eurogamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #TheWitcher4 #CDProjektRed #TheGameAwards #RPG #PC #PS5 #Xbox",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/the-witcher/the-witcher-4-expected-at-the-game-awards-as-cd-projekt-red-and-geoff-keighley-tease-an-appearance-from-the-r/"
+      }
+    ],
+    "score_tri": 2.95,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-03T18:45:43+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 21.3,
+    "voix_off": true,
+    "video": "data/videos/57a766a21c0f.mp4",
+    "telegram": {
+      "message_id": 542,
+      "envoye_le": "2026-12-03T18:51:08+00:00"
+    }
+  },
+  {
+    "sujet_id": "b16da0140b6a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Un nouveau studio d'Activision va développer le prochain Halo",
+    "sous_titre": "Methodical Games prend les commandes de la franchise culte de Microsoft",
+    "points": [
+      {
+        "titre": "Un studio flambant neuf",
+        "texte": "Activision a créé et acquis Methodical Games, basé en Caroline du Nord, pour s'occuper exclusivement de la franchise."
+      },
+      {
+        "titre": "Des vétérans aux commandes",
+        "texte": "L'équipe rassemble des développeurs ayant travaillé sur Titanfall, Destiny, Fortnite, Call of Duty et Apex Legends."
+      },
+      {
+        "titre": "Un grand ménage chez Xbox",
+        "texte": "Cette transition fait suite à une réorganisation majeure chez Xbox, laissant Halo Studios avec une équipe réduite."
+      }
+    ],
+    "a_retenir": "Activision mise sur Methodical Games pour relancer la saga avec le prochain épisode en développement.",
+    "voix": {
+      "couverture": "Le prochain jeu Halo sera développé par un tout nouveau studio",
+      "points": [
+        "Activision confie la franchise à Methodical Games, un studio spécialement créé pour l'occasion",
+        "L'équipe réunit des vétérans ayant œuvré sur Titanfall, Destiny et Call of Duty",
+        "Cette décision fait suite à une lourde réorganisation en interne chez Xbox"
+      ],
+      "retenir": "Ce nouveau studio a pour lourde tâche de redonner vie à la célèbre saga de tir"
+    },
+    "prononciation": {
+      "Methodical Games": "Méthodical Gameuze",
+      "Frank Gigliotti": "Franque Djilioti",
+      "Titanfall": "Taïtanfôle",
+      "Apex Legends": "Apèx Légendeuze"
+    },
+    "legende": "C'est un énorme changement de direction pour l'une des licences les plus emblématiques de Microsoft. Suite à une réorganisation globale et des choix stratégiques forts chez Xbox, c'est finalement un studio sous pavillon Activision qui récupère les rênes de la saga.\n\nBaptisée Methodical Games et dirigée par Frank Gigliotti, l'équipe réunit des figures aguerries du jeu de tir, passées par des projets majeurs comme Titanfall, Destiny ou encore Call of Duty. Leur objectif affiché est de livrer le meilleur épisode de l'histoire de la série.\n\nDe son côté, l'ancienne équipe historique se retrouve réduite à un rôle de support pour maintenir les jeux actuels. Un nouveau départ qui pourrait bien tout changer pour le futur de Master Chief.\n\nEt toi, que penses-tu de ce changement de studio pour la licence ?\n\nSources : Polygon, VGC, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Halo #Activision #Xbox #MethodicalGames #Microsoft #FPS",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/halo-activision-reveals-new-studio/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/halo/activision-puts-a-new-studio-in-charge-of-halo-led-by-veterans-of-titanfall-destiny-call-of-duty-and-other-fps-greats/"
+      }
+    ],
+    "score_tri": 2.82,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-03T18:45:43+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.5,
+    "voix_off": true,
+    "video": "data/videos/b16da0140b6a.mp4",
+    "telegram": {
+      "message_id": 544,
+      "envoye_le": "2026-12-03T18:51:10+00:00"
+    }
+  },
+  {
+    "sujet_id": "8d7f7e635d88",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "DLC de Resident Evil Requiem en bonne voie",
+    "sous_titre": "Le producteur confirme que le contenu additionnel progresse sans accroc",
+    "points": [
+      {
+        "titre": "Développement fluide",
+        "texte": "Masato Kumazawa a déclaré que le DLC de Resident Evil Requiem avance sans problème et que les fans peuvent s’attendre à de nouvelles infos bientôt."
+      },
+      {
+        "titre": "Oswell Spencer au cœur",
+        "texte": "Le scénariste Haris Orkin a laissé entendre que l’extension racontera davantage sur l’antagoniste Oswell Spencer, avec un possible retour au Spencer Mansion."
+      },
+      {
+        "titre": "Pas de date annoncée",
+        "texte": "Capcom n’a pas communiqué de date de lancement pour le DLC et invite les joueurs à rester patients."
+      }
+    ],
+    "a_retenir": "Le DLC arrive, mais la date reste à confirmer ; prépare-toi à replonger dans le monde de Requiem.",
+    "voix": {
+      "couverture": "Le DLC de Resident Evil Requiem avance à grands pas, prépare-toi !",
+      "points": [
+        "Le producteur a confirmé que le développement du DLC se déroule sans accroc.",
+        "L’histoire se penchera sur l’antagoniste Oswell Spencer, avec un possible retour au Spencer Mansion.",
+        "Aucune date de sortie annoncée ; Capcom demande simplement aux fans de rester patients."
+      ],
+      "retenir": "Le DLC arrive, mais la date reste à confirmer."
+    },
+    "prononciation": {},
+    "legende": "Resident Evil Requiem prépare son premier DLC et les fans sont déjà impatients ! 🎮\n\nLe producteur Masato Kumazawa a confirmé que le développement se passe sans accroc et que de nouvelles informations arriveront bientôt. Le scénario devrait explorer davantage l’antagoniste Oswell Spencer, avec un possible retour au Spencer Mansion emblématique.\n\nAucune date de sortie n’a encore été annoncée, alors Capcom demande aux joueurs de rester patients. Et toi, tu attendras le DLC ou tu passeras à autre chose ?\n\nSources : Polygon, VGC, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #ResidentEvil #ResidentEvilRequiem #Capcom #PS5 #HorrorGames #DLC #OswellSpencer",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/resident-evil-requiem-dlc-update-capcom/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/resident-evil-requiem-producer-says-story-dlc-is-going-smoothly-as-it-picks-up-a-playstation-partner-award/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiems-dlc-is-proceeding-smoothly-lead-says-after-nearly-9-months-of-complete-silence-from-capcom/"
+      }
+    ],
+    "score_tri": 2.6,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-03T18:45:43+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.2,
+    "voix_off": true,
+    "video": "data/videos/8d7f7e635d88.mp4",
+    "telegram": {
+      "message_id": 546,
+      "envoye_le": "2026-12-03T18:51:12+00:00"
+    }
   }
 ]

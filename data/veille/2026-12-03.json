@@ -1,5 +1,192 @@
 [
   {
+    "id": "503ecbd0bbd85d01",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Geoff Keighley teases a Witcher appearance at The Game Awards",
+    "lien": "https://www.pcgamer.com/games/the-witcher/geoff-keighley-teases-a-witcher-appearance-at-the-game-awards/",
+    "resume": "But which?",
+    "publie_le": "2026-12-03T18:28:59+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "99f6f332aff022a9",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
+    "lien": "https://www.polygon.com/gta-6-best-mission-safe-word/",
+    "resume": "Grand Theft Auto 6 is full of great story missions, but the over-the-top Safe Word is a clear highlight.",
+    "publie_le": "2026-12-03T18:27:55+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "10dd15e89ec80206",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "After handing Halo over to Activision as part of devastating \"reset\", Microsoft acquires team of \"industry veterans\" to develop next Halo game",
+    "lien": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games",
+    "resume": "Following Microsoft's decision to hand the Halo series to Activision after it seemingly all but closed previous developer Halo Studios as part of Xbox CEO Asha Sharma's devastating business \"reset\", it's been announced that a newly acquired group of \"industry veterans\" will create the next Halo game. Read more",
+    "publie_le": "2026-12-03T18:18:10+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "06c0fc18ec9fbbe1",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
+    "lien": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
+    "resume": "GTA 6 was rumored to have had more than two protagonists in early development, and Rockstar confirmed that to be accurate in a recent interview",
+    "publie_le": "2026-12-03T18:06:53+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "a4299b16366a1217",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 : l’activité secrète du golf, comment y accéder ?",
+    "lien": "https://www.journaldugeek.com/2026/12/03/gta-6-lactivite-secrete-du-golf-comment-y-acceder/",
+    "resume": "Oui, le Golf est bien présent dans GTA 6 par l'intermédiaire d'une activité secrète, voici comment y accéder !",
+    "publie_le": "2026-12-03T18:02:43+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "5bdba71f5a42e61f",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "EA gives its first look at Iron Man gameplay, but I'm not exactly feeling superheroic hype",
+    "lien": "https://www.pcgamer.com/games/action/ea-gives-its-first-look-at-iron-man-gameplay-but-im-not-exactly-feeling-superheroic-hype/",
+    "resume": "Motive's armored Avenger game is launching in 2027.",
+    "publie_le": "2026-12-03T18:01:54+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "d6c73d3e17687316",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "21 Years Later, Brandon Sanderson’s Cosmere Is Going Back to the Beginning",
+    "lien": "https://www.polygon.com/brandson-sanderson-elantris-ttrpg/",
+    "resume": "Elantris will be the next setting for the Cosmere Roleplaying Game",
+    "publie_le": "2026-12-03T18:00:19+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "9a342d064972a1c0",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Rockstar co-founder Dan Houser: \"GTA has to be an M rating - it can't be softened to make it family-friendly\"",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-by-rockstar-co-founder-dan-houser-gta-has-to-be-an-m-rating-it-cant-be-softened-to-make-it-family-friendly/",
+    "resume": "Chinatown Wars offered a new challenge for GTA to overcome",
+    "publie_le": "2026-12-03T18:00:00+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "809837cd15dd9116",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Arc Raiders Gets Surprise Dropped on Xbox Game Pass",
+    "lien": "https://www.polygon.com/xbox-game-pass-adds-arc-raiders/",
+    "resume": "Xbox Game Pass subscribers can play extraction shooter Arc Raiders right now after surprise addition to the service",
+    "publie_le": "2026-12-03T17:45:26+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "5954546d76061233",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 Cash Injections mission walkthrough",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-cash-injections-mission-walkthrough/",
+    "resume": "Here's how to complete Cash Injection with Nate in GTA 6",
+    "publie_le": "2026-12-03T17:44:09+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "05eab3c126c74d6e",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
+    "lien": "https://www.polygon.com/halo-activision-reveals-new-studio/",
+    "resume": "Activision just announced that Methodical Games will lead development on the next Halo game.",
+    "publie_le": "2026-12-03T17:40:39+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "66277468fe1a0acb",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Can you save Yago in GTA 6?",
+    "lien": "https://www.polygon.com/gta-6-yago-can-you-save-grand-theft-auto/",
+    "resume": "Our guide explains whether it's possible to save Yago in GTA 6 or not.",
+    "publie_le": "2026-12-03T17:37:36+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "9231c4e44b759ab3",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Helldivers 2 and Dune collab finally announced, adding a new weapon, skin, and more in time for Dune 3",
+    "lien": "https://www.gamesradar.com/games/third-person-shooter/helldivers-2-and-dune-collab-finally-announced-with-a-warbond-adding-a-new-weapon-skin-and-more-just-in-time-for-dune-3/",
+    "resume": "Arrowhead is heading to Arrakis",
+    "publie_le": "2026-12-03T17:34:51+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "e1402bb19e689a39",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Where to find One-Eyed Willie's in GTA 6 for unique vehicle customizations",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/",
+    "resume": "The GTA 6 One-Eyed Willie's Mod Shop is exclusive to the Ultimate Edition and provides bespoke mystery paint jobs for all vehicles",
+    "publie_le": "2026-12-03T17:32:23+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "7c9ba7de9b9bf529",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Activision reveals new studio to lead next Halo game",
+    "lien": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+    "resume": "The Call of Duty development giant will lead the next era of Halo",
+    "publie_le": "2026-12-03T17:30:32+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "9eb40d918dc81c51",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips",
+    "lien": "https://www.rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
+    "resume": "It feels like a millenia ago that Motive Studio's Iron Man game was announced (or, I guess four years ago ), but here we are with an actual trailer. One that even has gameplay! And a release date! In this game industry? Unthinkable. Read more",
+    "publie_le": "2026-12-03T17:30:00+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
+    "id": "8d3e0ded03040416",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Activision puts a new studio in charge of Halo, led by veterans of Titanfall, Destiny, Call of Duty",
+    "lien": "https://www.gamesradar.com/games/halo/activision-puts-a-new-studio-in-charge-of-halo-led-by-veterans-of-titanfall-destiny-call-of-duty-and-other-fps-greats/",
+    "resume": "The new Halo lead dev is a fresh Activision studio",
+    "publie_le": "2026-12-03T17:19:15+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
+  },
+  {
     "id": "b583e72380035d7e",
     "source": "Polygon",
     "type": "presse",
@@ -9,6 +196,17 @@
     "resume": "Critical Role has announced it's first-ever live-action feature film after a successful animated show, comic books, and more.",
     "publie_le": "2026-12-03T17:18:06+00:00",
     "collecte_le": "2026-12-03T17:19:10+00:00"
+  },
+  {
+    "id": "7477045d7cc377c8",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How to watch PC Gaming Show: Most Wanted and what to expect from its 60+ trailers and announcements",
+    "lien": "https://www.gamesradar.com/games/events-conferences/how-to-watch-pc-gaming-show-most-wanted-and-what-to-expect-including-warhammer-age-of-sigmar-deathmaster-news/",
+    "resume": "PC Gaming Show: Most Wanted returns today, December 3",
+    "publie_le": "2026-12-03T17:15:09+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
   },
   {
     "id": "56c70046acbb74b7",
@@ -174,6 +372,17 @@
     "resume": "Spider-Man: Brand New Day is back in theaters and has another new post-credits scene, this one seemingly teasing the X-Men.",
     "publie_le": "2026-12-03T16:29:57+00:00",
     "collecte_le": "2026-12-03T17:19:10+00:00"
+  },
+  {
+    "id": "e8b310c8852f1512",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Marvel's Iron Man : Premier trailer officiel",
+    "lien": "https://www.jeuxvideo.com/videos/2118595/marvel-s-iron-man-premier-trailer-officiel.htm",
+    "resume": "Après 4 ans de silence, Marvel's Iron Man se dévoile enfin dans un premier trailer prometteur ! Prochain jeu solo de Marvel Games développé en collaboration avec Electronic Arts et Motive Studio, découvrez la première bande-annonce du futur titre centré sur Tony Stark.",
+    "publie_le": "2026-12-03T16:22:53+00:00",
+    "collecte_le": "2026-12-03T18:45:37+00:00"
   },
   {
     "id": "3d747807f39f6858",
