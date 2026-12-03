@@ -405,7 +405,7 @@
   },
   {
     "sujet_id": "b16da0140b6a",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un nouveau studio d'Activision va développer le prochain Halo",
@@ -466,7 +466,8 @@
     "telegram": {
       "message_id": 544,
       "envoye_le": "2026-12-03T18:51:10+00:00"
-    }
+    },
+    "decide_le": "2026-12-03T20:19:46+00:00"
   },
   {
     "sujet_id": "8d7f7e635d88",
