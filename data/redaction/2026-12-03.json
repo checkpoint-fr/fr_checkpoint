@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "07c7332ee203",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "State of Decay 3 sort enfin en acces anticipe le 2 mars 2027",
@@ -60,7 +60,12 @@
       "message_id": 528,
       "envoye_le": "2026-12-03T10:02:35+00:00"
     },
-    "decide_le": "2026-12-03T11:04:55+00:00"
+    "decide_le": "2026-12-03T11:04:55+00:00",
+    "instagram": {
+      "media_id": "18113989844234446",
+      "lien": "https://www.instagram.com/reel/DgfBrrXB3mH/",
+      "publie_le": "2026-12-03T11:31:09+00:00"
+    }
   },
   {
     "sujet_id": "a5bc8cd7b346",
