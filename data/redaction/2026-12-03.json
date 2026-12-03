@@ -152,7 +152,7 @@
   },
   {
     "sujet_id": "127caff4c78c",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Les employes de Rockstar ont rejete la syndicalisation",
@@ -210,7 +210,8 @@
     "telegram": {
       "message_id": 533,
       "envoye_le": "2026-12-03T17:23:46+00:00"
-    }
+    },
+    "decide_le": "2026-12-03T18:27:08+00:00"
   },
   {
     "sujet_id": "a613a1ec9a49",
