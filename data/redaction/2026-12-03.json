@@ -149,5 +149,184 @@
     "creneau": "actu",
     "redige_le": "2026-12-03T09:58:42+00:00",
     "alertes": []
+  },
+  {
+    "sujet_id": "127caff4c78c",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Les employes de Rockstar ont rejete la syndicalisation",
+    "sous_titre": "Un vote massif contre le syndicat IWGB, principalement par peur de perdre les primes sur GTA VI.",
+    "points": [
+      {
+        "titre": "Un echec massif pour le syndicat",
+        "texte": "Sur environ 1 600 salaries eligibles, 1 183 ont vote contre la reconnaissance du syndicat IWGB, et seulement 381 pour."
+      },
+      {
+        "titre": "La peur de perdre les primes",
+        "texte": "Selon un rapport de Bloomberg, les employes craignaient de perdre leurs primes individuelles liees au succes de GTA VI si la negociation devenait collective."
+      },
+      {
+        "titre": "Une amelioration des conditions",
+        "texte": "Plusieurs salaries estiment que l'ambiance de travail s'est nettement amelioree chez Rockstar, jugeant le syndicat inadapte ou trop agressif."
+      }
+    ],
+    "a_retenir": "La crainte de perdre les primes de GTA VI pese lourd dans le refus du syndicat par les salaries de Rockstar.",
+    "voix": {
+      "couverture": "Les employes de Rockstar ont dit non au syndicat pour garder leurs primes sur GTA VI.",
+      "points": [
+        "Un vote massif a rejete le syndicat IWGB avec plus de soixante-quinze pour cent de non.",
+        "Les salaries craignaient surtout de perdre leurs primes individuelles en passant par une negociation collective.",
+        "D'autres developpeurs estiment que les conditions de travail se sont ameliorees au sein du studio."
+      ],
+      "retenir": "La peur de perdre les bonus sur GTA VI a scelle le sort du syndicat en interne."
+    },
+    "prononciation": {
+      "IWGB": "Aï-W-G-B"
+    },
+    "legende": "C'est un camouflet pour le syndicat Game Workers Union. Un nouveau rapport de Bloomberg devoile les coulisses du vote sur la syndicalisation des equipes de Rockstar au Royaume-Uni. Plus de soixante-quinze pour cent des salaries ont finalement rejete l'officialisation du syndicat IWGB.\n\nEn cause ? La crainte de voir s'envoler les primes individuelles promises apres le lancement de GTA VI. Les dirigeants ont indique qu'en cas de syndicalisation, l'entreprise serait contrainte de negocier les salaires de maniere globale et non plus au cas par cas. D'autres employes ont aussi pointe une evolution positive des conditions de travail en interne.\n\nEt toi, tu comprends la decision de ces developpeurs ?\n\nSources : IGN, Rock Paper Shotgun, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Rockstar #GTA6 #IWGB #Industry #Developpeurs #UK",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/"
+      }
+    ],
+    "score_tri": 2.17,
+    "creneau": "gta6",
+    "redige_le": "2026-12-03T17:19:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.7,
+    "voix_off": true,
+    "video": "data/videos/127caff4c78c.mp4",
+    "telegram": {
+      "message_id": 533,
+      "envoye_le": "2026-12-03T17:23:46+00:00"
+    }
+  },
+  {
+    "sujet_id": "a613a1ec9a49",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "GTA VI mise sur l'amour pour surprendre les joueurs",
+    "sous_titre": "Rockstar explique pourquoi la romance entre Jason et Lucia est le choix le plus subversif",
+    "points": [
+      {
+        "titre": "Une romance centrale",
+        "texte": "Le jeu met en avant la relation entre Jason et Lucia, inspirée par le duo de Bonnie et Clyde au cœur d'une histoire de crime."
+      },
+      {
+        "titre": "Un monde impossible a satiriser",
+        "texte": "Selon Rob Nelson, co-responsable chez Rockstar, il est devenu impossible de surenchérir sur la folie du monde actuel."
+      },
+      {
+        "titre": "Faire le choix de la sincerite",
+        "texte": "Le studio a voulu explorer l'émotion et montrer des personnages amoureux pour se démarquer dans un climat très polarisé."
+      }
+    ],
+    "a_retenir": "Montrer des gens amoureux est devenu l'acte le plus subversif possible selon Rockstar.",
+    "voix": {
+      "couverture": "Pourquoi GTA VI mise sur l'amour et la romance pour surprendre les joueurs",
+      "points": [
+        "Le jeu place la relation entre Jason et Lucia au centre d'une histoire criminelle inspirée de Bonnie et Clyde.",
+        "Le studio explique qu'il est impossible de surenchérir sur la folie et la satire du monde actuel.",
+        "Rockstar a donc choisi de montrer des gens amoureux pour se démarquer dans un climat très polarisé."
+      ],
+      "retenir": "Montrer des personnages amoureux est devenu l'acte le plus subversif possible pour le studio."
+    },
+    "prononciation": {
+      "GTA VI": "GTA Sisse"
+    },
+    "legende": "Tu t'attendais à ça pour l'histoire d'amour de GTA VI ? Alors que la série nous a habitumés au chaos total et au cynisme avec des personnages comme Trevor et Michael, Rockstar a cette fois pris une toute autre direction. Le studio explique qu'il est devenu impossible de faire de la satire dans un monde aussi absurde, et a donc préféré miser sur des relations humaines plus sincères. Jason et Lucia essaient de construire un avenir ensemble, et c'est visiblement ce qu'il y a de plus rebelle à faire aujourd'hui.\n\nEt toi, tu penses quoi de ce choix inattendu ? Dis-le-nous en commentaire !\n\nSources : PC Gamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #Rockstar #RockstarGames #JasonEtLucia #ActualiteJeuxVideo #PlayStation5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/"
+      }
+    ],
+    "score_tri": 1.47,
+    "creneau": "gta6",
+    "redige_le": "2026-12-03T17:19:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 32.1,
+    "voix_off": true,
+    "video": "data/videos/a613a1ec9a49.mp4",
+    "telegram": {
+      "message_id": 535,
+      "envoye_le": "2026-12-03T17:23:49+00:00"
+    }
+  },
+  {
+    "sujet_id": "9046a09aa1f8",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Trouve toutes les boites a livres de GTA VI",
+    "sous_titre": "Objectif ultime : voici l'emplacement exact des sept boites a livres du jeu",
+    "points": [
+      {
+        "titre": "Deux types de 100 pour cent",
+        "texte": "Ces collectibles comptent uniquement pour le cent pour cent ultime du jeu, et non pour le cent pour cent officiel."
+      },
+      {
+        "titre": "Capri et Mariana County",
+        "texte": "La premiere se trouve a Capri pres de la maison d'Halloween et la seconde a Waston Bay."
+      },
+      {
+        "titre": "Keys et Vice City",
+        "texte": "La troisieme est dans les Keys sous forme de tortue et la quatrieme pres de l'aeroport de Vice City."
+      },
+      {
+        "titre": "Vespucci et Belleville",
+        "texte": "Retrouve la cinquieme a Vespucci Island en forme de phare et la sixieme en champignon a Belleville."
+      }
+    ],
+    "a_retenir": "La septieme boite t'attend a Ambrosia en forme de barque pour finir ta quete",
+    "voix": {
+      "couverture": "Tu cherches les boites a livres de GTA VI ? Voici ou les trouver.",
+      "points": [
+        "Ces quetes cachees comptent pour le cent pour cent ultime du jeu.",
+        "La premiere t'attend a Capri et la deuxieme a Mariana County.",
+        "File ensuite dans les Keys et pres de l'aeroport de Vice City.",
+        "Tu en trouveras aussi a Vespucci Island et dans le quartier de Belleville."
+      ],
+      "retenir": "Termine par la septieme a Ambrosia pour completer ton objectif."
+    },
+    "prononciation": {
+      "Vice City": "Vaïsse Sitie"
+    },
+    "legende": "Tu vises le cent pour cent ultime sur GTA VI ? Il va falloir fouiller toute la map pour denicher des collectibles bien caches.\n\nParmi eux, sept mysterieuses boites a livres se cachent dans differentes regions de Leonida. Qu'elles aient la forme d'un cercueil, d'une tortue ou d'un champignon, aucune d'elles n'est requise pour le trophee platine officiel, mais elles font toutes partie de la progression integrale du jeu.\n\nEt toi, tu comptes chasser tous ces secrets des ta sortie du jeu ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #Leonida #ViceCity #PlayStation5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/03/gta-6-ou-trouver-les-7-boites-a-livres/"
+      }
+    ],
+    "score_tri": 0.99,
+    "creneau": "gta6",
+    "redige_le": "2026-12-03T17:19:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.8,
+    "voix_off": true,
+    "video": "data/videos/9046a09aa1f8.mp4",
+    "telegram": {
+      "message_id": 537,
+      "envoye_le": "2026-12-03T17:23:51+00:00"
+    }
   }
 ]

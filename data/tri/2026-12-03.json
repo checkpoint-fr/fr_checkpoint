@@ -155,5 +155,185 @@
     ],
     "propose_le": "2026-12-03T09:58:42+00:00",
     "creneau": "actu"
+  },
+  {
+    "signature": [
+      "6",
+      "against",
+      "bonuses",
+      "devs",
+      "gta",
+      "iwgb",
+      "recognition",
+      "report",
+      "reportedly",
+      "rockstar",
+      "staff",
+      "union",
+      "vote",
+      "workers"
+    ],
+    "titre": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+    "score": 2.17,
+    "nb_sources": 3,
+    "sources": [
+      "GamesRadar",
+      "IGN",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-03T11:42:12+00:00",
+    "mots_cles": [
+      "workers",
+      "devs",
+      "report",
+      "iwgb",
+      "against",
+      "staff",
+      "recognition",
+      "reportedly"
+    ],
+    "articles": [
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
+        "lien": "https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed",
+        "resume": "A fresh report has revealed why Rockstar staff voted against a recognition agreement with the IWGB Game Workers Union.",
+        "publie_le": "2026-12-03T11:42:12+00:00"
+      },
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging",
+        "lien": "https://www.rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
+        "resume": "A vote last month over union recognition among UK staff at GTA 6 studio Rockstar resulted in 1,163 of the 1600 or so workers polled voting against. A new report from Bloomberg has shed some light on the factors which influenced only around 25% of those workers voting in favour of formally recognised representation by the International Workers of Great Britain union. Read more",
+        "publie_le": "2026-12-03T11:27:30+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-reportedly-feared-their-gta-6-bonuses-would-be-at-risk-if-union-vote-succeeded-many-saw-this-as-a-choice-between-union-recognition-and-individual-bonuses/",
+        "resume": "Several factors built to the landslide vote against union recognition",
+        "publie_le": "2026-12-02T21:53:55+00:00"
+      }
+    ],
+    "propose_le": "2026-12-03T17:19:16+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "became",
+      "gta",
+      "love",
+      "people",
+      "rockstar",
+      "showing",
+      "subversive",
+      "thing",
+      "world"
+    ],
+    "titre": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
+    "score": 1.47,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-03T11:57:51+00:00",
+    "mots_cles": [
+      "people",
+      "thing",
+      "subversive",
+      "showing",
+      "world",
+      "became",
+      "love",
+      "rockstar"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+        "resume": "Rockstar had to learn \"how to find satire in a post-satire world\".",
+        "publie_le": "2026-12-03T11:57:51+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 showing people in love \"became the most subversive thing\" Rockstar could do \"in a polarized world\"",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-focuses-on-romance-because-showing-people-in-love-became-the-most-subversive-thing-we-could-do-in-a-polarized-world-rockstar-lead-says/",
+        "resume": "In a world of hate, Grand Theft Auto is bringing the love",
+        "publie_le": "2026-12-03T11:48:24+00:00"
+      }
+    ],
+    "propose_le": "2026-12-03T17:19:16+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "100",
+      "6",
+      "decouvrez",
+      "gta",
+      "maintenant",
+      "trouver",
+      "ultime"
+    ],
+    "titre": "GTA 6 : où trouver les 7 boîtes à livres ?",
+    "score": 0.99,
+    "nb_sources": 1,
+    "sources": [
+      "Journal du Geek"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-03T17:03:44+00:00",
+    "mots_cles": [
+      "maintenant",
+      "decouvrez",
+      "100",
+      "ultime",
+      "trouver",
+      "6",
+      "gta"
+    ],
+    "articles": [
+      {
+        "source": "Journal du Geek",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "GTA 6 : où trouver les 7 boîtes à livres ?",
+        "lien": "https://www.journaldugeek.com/2026/12/03/gta-6-ou-trouver-les-7-boites-a-livres/",
+        "resume": "Découvrez dès maintenant l'emplacement des 7 boîtes à livres présentes dans GTA 6 pour l'objectif du 100% ultime !",
+        "publie_le": "2026-12-03T17:03:44+00:00"
+      },
+      {
+        "source": "Journal du Geek",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "GTA 6 – Où trouver les 6 bouteilles à la mer et découvrir l’histoire tragique de Yonardis ?",
+        "lien": "https://www.journaldugeek.com/2026/12/02/gta-6-ou-trouver-les-6-bouteilles-a-la-mer-et-decouvrir-lhistoire-tragique-de-yonardis/",
+        "resume": "Découvrez dès maintenant les 6 bouteilles à la mer que vous devez récupérer pour compléter le 100% ultime du jeu !",
+        "publie_le": "2026-12-02T17:32:50+00:00"
+      }
+    ],
+    "propose_le": "2026-12-03T17:19:16+00:00",
+    "creneau": "gta6"
   }
 ]
