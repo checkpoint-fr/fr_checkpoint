@@ -339,7 +339,7 @@
   },
   {
     "sujet_id": "57a766a21c0f",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "The Witcher 4 tease aux Game Awards",
@@ -400,7 +400,8 @@
     "telegram": {
       "message_id": 542,
       "envoye_le": "2026-12-03T18:51:08+00:00"
-    }
+    },
+    "decide_le": "2026-12-03T20:19:40+00:00"
   },
   {
     "sujet_id": "b16da0140b6a",
