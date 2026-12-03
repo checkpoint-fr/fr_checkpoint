@@ -405,7 +405,7 @@
   },
   {
     "sujet_id": "b16da0140b6a",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un nouveau studio d'Activision va développer le prochain Halo",
@@ -467,11 +467,16 @@
       "message_id": 544,
       "envoye_le": "2026-12-03T18:51:10+00:00"
     },
-    "decide_le": "2026-12-03T20:19:46+00:00"
+    "decide_le": "2026-12-03T20:19:46+00:00",
+    "instagram": {
+      "media_id": "18097521047210989",
+      "lien": "https://www.instagram.com/reel/Dgf-SpcJeZA/",
+      "publie_le": "2026-12-03T20:20:41+00:00"
+    }
   },
   {
     "sujet_id": "8d7f7e635d88",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "DLC de Resident Evil Requiem en bonne voie",
@@ -527,6 +532,7 @@
     "telegram": {
       "message_id": 546,
       "envoye_le": "2026-12-03T18:51:12+00:00"
-    }
+    },
+    "decide_le": "2026-12-03T20:19:54+00:00"
   }
 ]
