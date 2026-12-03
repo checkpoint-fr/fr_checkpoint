@@ -214,7 +214,7 @@
   },
   {
     "sujet_id": "a613a1ec9a49",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI mise sur l'amour pour surprendre les joueurs",
@@ -268,7 +268,8 @@
     "telegram": {
       "message_id": 535,
       "envoye_le": "2026-12-03T17:23:49+00:00"
-    }
+    },
+    "decide_le": "2026-12-03T18:27:02+00:00"
   },
   {
     "sujet_id": "9046a09aa1f8",
