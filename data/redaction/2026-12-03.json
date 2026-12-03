@@ -272,7 +272,7 @@
   },
   {
     "sujet_id": "9046a09aa1f8",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Trouve toutes les boites a livres de GTA VI",
@@ -327,6 +327,7 @@
     "telegram": {
       "message_id": 537,
       "envoye_le": "2026-12-03T17:23:51+00:00"
-    }
+    },
+    "decide_le": "2026-12-03T18:26:55+00:00"
   }
 ]
