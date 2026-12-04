@@ -136,7 +136,7 @@
   },
   {
     "sujet_id": "86ebe9428af2",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Pourquoi le prochain Divinity va frustrer les complétionnistes",
@@ -192,6 +192,7 @@
     "telegram": {
       "message_id": 557,
       "envoye_le": "2026-12-04T10:00:20+00:00"
-    }
+    },
+    "decide_le": "2026-12-04T11:13:04+00:00"
   }
 ]
