@@ -199,5 +199,174 @@
       "lien": "https://www.instagram.com/reel/DghmraiIAix/",
       "publie_le": "2026-12-04T11:32:58+00:00"
     }
+  },
+  {
+    "sujet_id": "89455d608807",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Une map secrète de Liberty City dans GTA VI ?",
+    "sous_titre": "Un modder a dévoilé le niveau minijeu qui ressemble à la première ville de la saga.",
+    "points": [
+      {
+        "titre": "Modder charge la map du minijeu",
+        "texte": "Speclizer a réussi à charger la carte du minijeu Street Trash 3 dans GTA VI, visible en vue à la troisième personne."
+      },
+      {
+        "titre": "Une ressemblance avec Liberty City",
+        "texte": "La carte montre des rues envahies de zombies qui rappellent fortement Liberty City, la première métropole de la série."
+      },
+      {
+        "titre": "Des spéculations de DLC",
+        "texte": "Cette découverte a déclenché des rumeurs d’un futur DLC Liberty City, mais Rockstar n’a donné aucune confirmation."
+      },
+      {
+        "titre": "Un modder expérimenté",
+        "texte": "Speclizer a déjà moddé GTA 5 et The Last of Us, prouvant son expertise dans le domaine."
+      }
+    ],
+    "a_retenir": "Pour l’instant, Liberty City reste une rumeur, mais la communauté garde espoir d’un DLC.",
+    "voix": {
+      "couverture": "Une map secrète de Liberty City aurait été découverte dans GTA VI",
+      "points": [
+        "Le modder Speclizer a chargé la carte du minijeu Street Trash 3 en vue standard",
+        "Cette carte ressemble fortement à Liberty City, la première ville de la série GTA",
+        "Les fans y voient un possible DLC Liberty City, mais Rockstar n’a rien confirmé",
+        "Speclizer, déjà connu pour ses mods sur GTA 5 et The Last of Us, montre son talent"
+      ],
+      "retenir": "Liberty City reste pour l’instant une rumeur, mais la communauté reste vigilante"
+    },
+    "prononciation": {
+      "Street Trash 3": "Street Trash Trois",
+      "Liberty City": "Liberty City",
+      "The Last of Us": "The Last of Us"
+    },
+    "legende": "Un modder a découvert une map cachée qui ferait rêver les fans de GTA VI 🎮\n\nSpeclizer a chargé la carte du minijeu Street Trash 3, et elle ressemble à Liberty City, la ville mythique du premier GTA. Cette ressemblance a immédiatement alimenté les spéculations d’un DLC dédié, même si Rockstar n’a rien confirmé.\n\nLes moddeurs montrent encore une fois ce qu’ils savent faire, et la communauté attend avec impatience la suite. 🗽\nEt toi, tu penses que Liberty City reviendra dans GTA VI ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #LibertyCity #DLC #Modding #StreetTrash3 #OpenWorld",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-04T17:00:13+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 32.8,
+    "voix_off": true,
+    "video": "data/videos/89455d608807.mp4",
+    "telegram": {
+      "message_id": 562,
+      "envoye_le": "2026-12-04T17:10:23+00:00"
+    }
+  },
+  {
+    "sujet_id": "f96914e84e4a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Où trouver l'Ocelot Jugular dans GTA VI",
+    "sous_titre": "Découvre l'emplacement exact de ce véhicule rare pour la liste de Randy",
+    "points": [
+      {
+        "titre": "Un véhicule rare et rapide",
+        "texte": "L'Ocelot Jugular est une voiture très recherchée pour les rues de GTA VI et fait partie des requêtes de la liste de Randy."
+      },
+      {
+        "titre": "Un spot au nord de Belville",
+        "texte": "Tu peux en trouver un dans un garage en brisant l'accès d'une maison située dans un petit cul-de-sac au nord de Belville."
+      },
+      {
+        "titre": "Quoi faire du véhicule",
+        "texte": "Tu peux le vendre à Randy, le revendre pour quatre mille cinq cent cinquante dollars ou l'enregistrer pour vingt-huit mille cinq cent cinquante dollars."
+      }
+    ],
+    "a_retenir": "Le véhicule réapparaît avec le temps, te permettant d'en récupérer un pour toi après avoir livré Randy.",
+    "voix": {
+      "couverture": "Tu cherches l'Ocelot Jugular dans GTA VI ? Voici où le dénicher.",
+      "points": [
+        "Cette voiture rapide est très rare et fait partie de la liste de Randy.",
+        "File au nord de Belville, dépasse le panneau et cherche un garage dans un cul-de-sac pour forcer l'entrée.",
+        "Tu peux le vendre à Randy, le revendre pour quatre mille cinq cent cinquante dollars ou l'enregistrer."
+      ],
+      "retenir": "La voiture réapparaît avec le temps, tu peux donc y retourner pour toi."
+    },
+    "prononciation": {
+      "Ocelot Jugular": "Otselote Djeugoular"
+    },
+    "legende": "Tu cherches à mettre la main sur l'Ocelot Jugular dans GTA VI ? Ce véhicule rare se cache dans un endroit précis que tu peux exploiter pour te faire un peu d'argent ou compléter la liste de Randy. 🚗\n\nSelon un guide publié en ligne, il suffit de se rendre au nord de Belville, près du panneau de la ville, pour trouver un garage à cambrioler. Le bolide y réapparaît avec le temps, ce qui te permet d'enchaîner les livraisons et les reventes sans trop de soucis.\n\nEst-ce que tu comptes farmer ce modèle pour te faire de l'argent facile ? Dis-le-nous en commentaire !\n\nSources : VGC\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #Voiture #Guide #Astuce #OpenWorld",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/guide/gta-6-ocelot-jugular-vehicle-location/"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-04T17:00:13+00:00",
+    "alertes": [],
+    "defauts_voix": [
+      "3 mots sautés"
+    ],
+    "duree": 26.6,
+    "voix_off": true,
+    "video": "data/videos/f96914e84e4a.mp4",
+    "telegram": {
+      "message_id": 564,
+      "envoye_le": "2026-12-04T17:10:25+00:00"
+    }
+  },
+  {
+    "sujet_id": "7fb0245e0193",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Une Jeep de Jurassic Park cachée dans GTA VI",
+    "sous_titre": "Découvre comment dénicher ce véhicule culte et une coquette somme d'argent",
+    "points": [
+      {
+        "titre": "Une référence au cinéma",
+        "texte": "Après le Ford Explorer, Rockstar cache la célèbre Jeep du personnel de Jurassic Park dans les décors du jeu."
+      },
+      {
+        "titre": "Une quête secrète",
+        "texte": "Il faut se rendre au Mont Kalaga près d'une antenne, écouter un appel mystérieux, puis revenir deux jours plus tard."
+      },
+      {
+        "titre": "Un garage à ouvrir",
+        "texte": "Avec le code 6156 trouvé sur place, ouvre un garage au Nord du village de Grayson pour récupérer seize mille dollars et la Jeep."
+      }
+    ],
+    "a_retenir": "Passe par Port Gellhorn pour customiser ton nouveau bolide avant de l'immatriculer",
+    "voix": {
+      "couverture": "Une Jeep de Jurassic Park est cachée dans GTA VI",
+      "points": [
+        "Rockstar cache la fameuse Jeep du personnel du film dans les décors",
+        "Il faut se rendre au Mont Kalaga et patienter deux jours après un appel mystérieux",
+        "Entre le code six mille cent cinquante-six pour ouvrir un garage et récupérer seize mille dollars"
+      ],
+      "retenir": "File ensuite à Port Gellhorn pour customiser ton nouveau bolide"
+    },
+    "prononciation": {},
+    "legende": "Tu veux ajouter une touche de cinéma culte dans ton garage en arpentant la map ? Une nouvelle référence cachée vient d'être dénichée, te permettant de mettre la main sur la mythique Jeep du personnel de Jurassic Park. \n\nEntre un appel mystérieux au Mont Kalaga, un code secret à trouver sur un ordinateur et un garage bien gardé au Nord du village de Grayson, la mission demande un peu de méthode. En plus du véhicule, tu pourras repartir avec plus de seize mille dollars en poche.\n\nN'oublie pas de faire un tour par le préparateur automobile de Port Gellhorn pour un relooking complet avant de filer l'immatriculer.\n\nEt toi, tu vas aller la chercher dès ton arrivée dans le jeu ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #JurassicPark #Jeep #ActualiteGaming",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/04/gta-6-comment-avoir-la-jeep-de-jurassic-park-avec-une-belle-enveloppe-de-16-000/"
+      }
+    ],
+    "score_tri": 0.91,
+    "creneau": "gta6",
+    "redige_le": "2026-12-04T17:00:13+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.7,
+    "voix_off": true,
+    "video": "data/videos/7fb0245e0193.mp4",
+    "telegram": {
+      "message_id": 566,
+      "envoye_le": "2026-12-04T17:10:27+00:00"
+    }
   }
 ]
