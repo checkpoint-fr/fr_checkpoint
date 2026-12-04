@@ -202,7 +202,7 @@
   },
   {
     "sujet_id": "89455d608807",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Une map secrète de Liberty City dans GTA VI ?",
@@ -259,7 +259,8 @@
     "telegram": {
       "message_id": 562,
       "envoye_le": "2026-12-04T17:10:23+00:00"
-    }
+    },
+    "decide_le": "2026-12-04T17:26:21+00:00"
   },
   {
     "sujet_id": "f96914e84e4a",
