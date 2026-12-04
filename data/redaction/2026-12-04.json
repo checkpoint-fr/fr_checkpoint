@@ -62,7 +62,7 @@
   },
   {
     "sujet_id": "95e3f68ea0c0",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Missions Blacklisted retirée de MindsEye",
@@ -131,7 +131,8 @@
     "telegram": {
       "message_id": 555,
       "envoye_le": "2026-12-04T10:00:17+00:00"
-    }
+    },
+    "decide_le": "2026-12-04T11:12:59+00:00"
   },
   {
     "sujet_id": "86ebe9428af2",
