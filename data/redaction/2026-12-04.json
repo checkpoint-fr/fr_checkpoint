@@ -521,7 +521,7 @@
   },
   {
     "sujet_id": "d77055a3dba9",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Une grosse mise à jour gratuite débarque sur Marvel's Wolverine",
@@ -578,6 +578,7 @@
     "telegram": {
       "message_id": 575,
       "envoye_le": "2026-12-04T18:54:19+00:00"
-    }
+    },
+    "decide_le": "2026-12-04T18:59:20+00:00"
   }
 ]
