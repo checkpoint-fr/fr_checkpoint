@@ -1,0 +1,195 @@
+[
+  {
+    "sujet_id": "5a8b652298b0",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Voici Perfect Hosts, le nouveau jeu des vétérans de CD Projekt",
+    "sous_titre": "Un jeu d'action-aventure post-apocalyptique inspiré de The Last of Us prévu pour 2027",
+    "points": [
+      {
+        "titre": "Un nouveau studio polonais",
+        "texte": "Bambaa est fondé par des vétérans de l'industrie, notamment de The Witcher 3 et Cyberpunk 2077."
+      },
+      {
+        "titre": "Une invasion extraterrestre",
+        "texte": "Incarne Emma dans une Norvège post-apocalyptique, infectée par un parasite qui vise l'humanité."
+      },
+      {
+        "titre": "Une quête de remède",
+        "texte": "Affronte des extraterrestres et des humains hostiles pour trouver un traitement, prévu sur PC et consoles en 2027."
+      }
+    ],
+    "a_retenir": "Un cocktail prometteur entre survie, invasion alien et narration forte attendu pour 2027.",
+    "voix": {
+      "couverture": "Decouvre Perfect Hosts, le nouveau jeu des anciens de CD Projekt.",
+      "points": [
+        "Le studio polonais Bambaa prepare un jeu d action aventure post apocalyptique.",
+        "Incarne Emma, une femme infectee par un parasite alien dans une Norvege hostile.",
+        "Affronte humains et envahisseurs pour trouver un remede d ici deux mille vingt sept."
+      ],
+      "retenir": "Un titre prometteur qui rappelle les plus grands jeux narratifs."
+    },
+    "prononciation": {
+      "Perfect Hosts": "Parfect Hoste",
+      "Bambaa": "Bamba",
+      "CD Projekt": "Cé-Dés Projette"
+    },
+    "legende": "Tu cherches un nouveau jeu dans la lignée de The Last of Us ? Le studio polonais Bambaa vient de dévoiler Perfect Hosts, son tout premier projet.\n\nDerrière ce titre se cachent des vétérans ayant notamment travaillé sur The Witcher 3 et Cyberpunk 2077. Tu y incarnes Emma, une jeune femme infectée par une espèce parasite extraterrestre dans une Norvège contemporaine ravagée.\n\nEntre fuite face aux envahisseurs, affrontements contre d'autres survivants et recherche d'un remède, le jeu lorgne ouvertement du côté des grands jeux narratifs. Sortie prévue courant 2027 sur PC et consoles !\n\nEt toi, cette ambiance post-apocalyptique te donne envie ?\n\nSources : Gameblog, JV\n\n#checkpointfr #jeuxvideo #gaming #PerfectHosts #Bambaa #PCGamingShow #PC #Consoles #ActionAventure",
+    "sources": [
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/perfect-hosts-presentation-pc-gamer-728164?utm_source=RSS"
+      },
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2118508/quand-des-anciens-de-the-witcher-3-s-attaquent-a-the-last-of-us-notre-premier-apercu-de-perfect-host.htm"
+      }
+    ],
+    "score_tri": 1.62,
+    "creneau": "actu",
+    "redige_le": "2026-12-04T09:53:11+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.6,
+    "voix_off": true,
+    "video": "data/videos/5a8b652298b0.mp4",
+    "telegram": {
+      "message_id": 553,
+      "envoye_le": "2026-12-04T10:00:15+00:00"
+    }
+  },
+  {
+    "sujet_id": "95e3f68ea0c0",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Missions Blacklisted retirée de MindsEye",
+    "sous_titre": "Le DLC controversé où l’on traque l’influenceur Cyberboi a disparu du jeu.",
+    "points": [
+      {
+        "titre": "Mission supprimée",
+        "texte": "La mission DLC Blacklisted a disparu du jeu après la mise à jour du 2 décembre, confirmée par SteamDB et les joueurs."
+      },
+      {
+        "titre": "Contexte juridique",
+        "texte": "Cette suppression survient alors que Build a Rocket Boy est en liquidation et poursuit le YouTuber Cyberboi en justice."
+      },
+      {
+        "titre": "Contenu de la mission",
+        "texte": "Blacklisted faisait chasser un DJ masqué rappelant Cyberboi, accusé d’avoir saboté MindsEye."
+      },
+      {
+        "titre": "Réactions des joueurs",
+        "texte": "Les fans ont remarqué la disparition grâce à ResetEra, Eurogamer et RPS qui ont confirmé l’absence du DLC."
+      }
+    ],
+    "a_retenir": "La disparition de Blacklisted montre l’impact du litige sur le jeu.",
+    "voix": {
+      "couverture": "La mission Blacklisted a disparu de MindsEye, et ça fait du bruit.",
+      "points": [
+        "Blacklisted a été retirée après la mise à jour du 2 décembre, confirmé par SteamDB.",
+        "La suppression survient pendant la liquidation de Build a Rocket Boy et la poursuite de Cyberboi.",
+        "Dans la mission, on chasse un DJ masqué qui rappelle le YouTuber accusé de sabotage.",
+        "Les joueurs de ResetEra, Eurogamer et RPS ont vérifié l’absence du DLC."
+      ],
+      "retenir": "La disparition de Blacklisted montre l’impact du litige sur le jeu."
+    },
+    "prononciation": {
+      "MindsEye": "MindsAï",
+      "Blacklisted": "Blaklisté",
+      "Rocket Boy": "Roket Boy",
+      "Cyberboi": "Saïberboï",
+      "ResetEra": "Rizét Èra",
+      "Eurogamer": "Yurôgamer",
+      "Rock Paper Shotgun": "Roc Péper Shootgan"
+    },
+    "legende": "Le DLC le plus polémique de MindsEye a disparu du jeu du jour au lendemain.\n\nLa mission « Blacklisted », où l’on traque un DJ masqué rappelant le YouTuber Cyberboi, a été retirée après la mise à jour du 2 décembre, comme le montrent les traces sur SteamDB et les captures de joueurs.\n\nCette suppression arrive alors que Build a Rocket Boy, en liquidation, poursuit Cyberboi pour sabotage présumé, et que le studio invoque un litige de 150 m£.\n\nLes communautés ResetEra, Eurogamer et Rock Paper Shotgun ont confirmé l’absence du contenu, soulignant comment le conflit juridique influence le jeu.\nEt toi, que penses‑tu de cette suppression ?\n\nSources : PC Gamer, Rock Paper Shotgun, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #MindsEye #BuildARocketBoy #Cyberboi #OpenWorld #ActionGame #Steam #LegalDrama",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/action/mindseye-quietly-removes-the-mission-that-promised-evidence-of-the-sabotage-against-it/"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/mindseye-mission-about-the-games-alleged-saboteurs-quietly-disappears-as-legal-battle-rages-between-build-a-rocket-boy-and-youtuber-over-those-sabotage-claims"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/build-a-rocket-boy-mindseye-blacklisted-mission-cyberboi-lawsuit"
+      }
+    ],
+    "score_tri": 1.46,
+    "creneau": "actu",
+    "redige_le": "2026-12-04T09:53:11+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 33.9,
+    "voix_off": true,
+    "video": "data/videos/95e3f68ea0c0.mp4",
+    "telegram": {
+      "message_id": 555,
+      "envoye_le": "2026-12-04T10:00:17+00:00"
+    }
+  },
+  {
+    "sujet_id": "86ebe9428af2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Pourquoi le prochain Divinity va frustrer les complétionnistes",
+    "sous_titre": "Larian Studios promet un univers tellement réactif que tes choix bloqueront définitivement du contenu.",
+    "points": [
+      {
+        "titre": "Un monde transformé par tes actes",
+        "texte": "Swen Vincke l'assure : l'univers entier changera radicalement selon tes actions. Chaque objectif proposera une multitude d'approches aux répercussions directes sur l'environnement."
+      },
+      {
+        "titre": "Impossible de tout voir en un run",
+        "texte": "Si tu provoques une mutation majeure du monde, certaines quêtes et zones deviendront inaccessibles. Les joueurs adeptes de l'optimisation maximale devront accepter de passer à côté de choses."
+      },
+      {
+        "titre": "Des surprises chaotiques en coop",
+        "texte": "En multijoueur, un joueur pourra déclencher un bouleversement à un bout de la carte et impacter directement son allié situé à l'autre extrémité."
+      }
+    ],
+    "a_retenir": "Avec Divinity, Larian veut pousser les conséquences et la liberté encore plus loin que dans Baldur's Gate 3.",
+    "voix": {
+      "couverture": "Le prochain Divinity va faire vivre un calvaire aux joueurs qui veulent tout optimiser.",
+      "points": [
+        "Le monde entier va se métamorphoser selon la façon dont tu accomplis tes objectifs.",
+        "En modifiant la carte par tes actions, tu bloqueras définitivement l'accès à certaines quêtes.",
+        "En coopération, ton ami pourra déclencher un bouleversement colossal sans même te prévenir."
+      ],
+      "retenir": "Larian veut créer un jeu de rôle où chaque décision aura de vraies conséquences."
+    },
+    "prononciation": {
+      "Divinity": "Diviniti"
+    },
+    "legende": "Avis aux perfectionnistes : terminer le prochain jeu de Larian Studios à 100 % dès ta première tentative sera tout simplement impossible.\n\nLe patron du studio, Swen Vincke, a expliqué que Divinity intégrera des bouleversements d'une ampleur inédite. Chaque décision pourra remodeler la carte et t'interdire l'accès à certaines opportunités. Ceux qui veulent tout optimiser risquent de souffrir face à ces choix irréversibles.\n\nEn multijoueur, l'équipe promet même des moments hilarants où les actes d'un ami à l'autre bout de la zone viendront chambouler ta propre partie.\n\nTu es plutôt du genre à vouloir tout explorer ou tu aimes assumer tes choix sans retour en arrière ?\n\nSources : GamesRadar, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #divinity #larianstudios #baldursgate3 #rpg #crpg #pcgaming",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/rpg/larian-says-rpg-players-who-like-to-min-max-everything-will-struggle-with-divinity-because-the-entire-world-changes-based-on-your-choices/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/rpg/larian-says-divinity-will-go-hard-on-world-changes-and-it-sounds-to-me-like-what-if-you-could-see-bg3s-shadow-cursed-lands-after-you-uncurse-them/"
+      }
+    ],
+    "score_tri": 1.18,
+    "creneau": "actu",
+    "redige_le": "2026-12-04T09:53:11+00:00",
+    "alertes": [
+      "point 2 texte : 191/180 car."
+    ],
+    "defauts_voix": [],
+    "duree": 28.7,
+    "voix_off": true,
+    "video": "data/videos/86ebe9428af2.mp4",
+    "telegram": {
+      "message_id": 557,
+      "envoye_le": "2026-12-04T10:00:20+00:00"
+    }
+  }
+]
