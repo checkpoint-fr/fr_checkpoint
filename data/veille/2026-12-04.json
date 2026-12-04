@@ -1,5 +1,423 @@
 [
   {
+    "id": "67a89c9a33bb9782",
+    "source": "ActuGaming",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "EA Sports FC 27 dévoile l’équipe Premier League Barclaysmen",
+    "lien": "https://www.actugaming.net/ea-sports-fc-27-devoile-lequipe-premier-league-barclaysmen-839773/",
+    "resume": "ActuGaming.net EA Sports FC 27 dévoile l’équipe Premier League Barclaysmen EA Sports FC 27 nous propose l’équipe Premier League Barclaysmen. Les cartes sont disponibles dans […] L'article EA Sports FC 27 dévoile l’équipe Premier League Barclaysmen est disponible sur ActuGaming.net",
+    "publie_le": "2026-12-04T18:45:01+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "7447a83017d0056b",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Hunger Games Movies Are Officially Being Cut From Streaming on Peacock and Hulu",
+    "lien": "https://www.polygon.com/hunger-games-movies-leaving-hulu-peacock-december-2026/",
+    "resume": "All five Hunger Games films are leaving Hulu and Peacock this December, giving fans limited time for a franchise rewatch.",
+    "publie_le": "2026-12-04T18:39:10+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "01f945c7688f27a8",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Micromania rachète les jeux rétro et certains valent une fortune",
+    "lien": "https://www.journaldugeek.com/2026/12/04/micromania-rachete-desormais-les-jeux-retro-et-certains-valent-une-fortune/",
+    "resume": "Micromania vient de lancer Retromania, son service de rachat et revente de jeux old-gen. Le rétrogaming débarque dans les rayons avec des prix qui oscillent entre l’aubaine et le grand n’importe quoi.",
+    "publie_le": "2026-12-04T18:38:41+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "b9dbaedb7fa6b81a",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "North Shore is a 'skating exploration game' that blends the wonder of childhood with the gothic horror of 19th century Canadian winters",
+    "lien": "https://www.pcgamer.com/games/action/north-shore-is-a-skating-exploration-game-that-blends-the-wonder-of-childhood-with-the-gothic-horror-of-19th-century-canadian-winters/",
+    "resume": "Revealed at the Devolver Direct 2026 showcase, North Shore promises \"authentic\" skating mechanics and a world filled with beauty, wonder, and danger.",
+    "publie_le": "2026-12-04T18:34:37+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "f8966db04403d16f",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Animal Crossing Meets Hades in a Still Underrated Game",
+    "lien": "https://www.polygon.com/cult-lamb-cozy-game/",
+    "resume": "Can cozy games be violent? One cult classic game about cute animals in a forest village makes a solid case.",
+    "publie_le": "2026-12-04T18:30:19+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "5178b55afa11d7f7",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Sony n'a pas oublié Marvel's Wolverine et vient d'améliorer son système de combat via une mise à jour gratuite",
+    "lien": "https://www.gamekult.com/actualite/sony-n-a-pas-oublie-marvel-s-wolverine-et-vient-d-ameliorer-son-systeme-de-combat-via-une-mise-a-jour-gratuite-3050873338.html",
+    "resume": "Le fil d'actualité a rarement le temps de refroidir quand il s'agit de Marvel. Alors que le voile est en train de se lever sur Marvel's Iron Man et que l'espoir subsiste pour Marvel's Blade, Insomniac vient de sortir une mise à jour plutôt généreuse à l'attention de Marvel's Wolverine.",
+    "publie_le": "2026-12-04T18:30:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "53e5400891e869ac",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Star Wars Galactic Racer Update Officially Brings Iconic Legends to The Game",
+    "lien": "https://www.polygon.com/free-star-wars-galactic-racer-update/",
+    "resume": "If you needed an excuse to jump back into Star Wars: Galactic Racer, Fuse Games is happy to oblige with the new update, Speed Legends.",
+    "publie_le": "2026-12-04T18:23:20+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "d411093a526070c3",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Marvel’s Wolverine Officially Gets Huge Update That Overhauls Combat",
+    "lien": "https://www.polygon.com/marvels-wolverine-new-update-combat-permadeath/",
+    "resume": "Marvel’s Wolverine just got a big new update that expands combat, adds new modes, and more.",
+    "publie_le": "2026-12-04T18:01:03+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "e04f6e06360643d9",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "2026's Best Christmas Movie Has Dinosaurs and Japanese Magic",
+    "lien": "https://www.polygon.com/best-christmas-movie-2026-rex-dinosaur-story/",
+    "resume": "Rex: A Dinosaur Story releases on December 11, reviving Japan's ET and Jurassic Park hybrid previously lost to time.",
+    "publie_le": "2026-12-04T18:00:18+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "ebaeaa00a2ddef4e",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Test : Warhammer 40,000 : Dawn of War IV touche au génie parce qu'il n'essaie pas d'être StarCraft II",
+    "lien": "https://www.gamekult.com/jeux/dawn-of-war-4-3050888737/test.html",
+    "resume": "Neuf ans après l'échec de Dawn of War III, Relic a confié sa saga phare aux Allemands de KING Art Games (auteurs du très solide Iron Harvest). Et pour réussir à transformer l'essai de Warhammer 40,000 : Dawn of War IV, le studio de Brême a choisi de renouer avec la construction de bases de 2004, d'y greffer la finesse tactique de Dawn of War II et de servir une campagne solo extrêmement…",
+    "publie_le": "2026-12-04T18:00:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "daa909f58b6df737",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Mass Effect and Dragon Age veteran: \"The transition from 2D to 3D was a tidal wave, a tsunami through the industry\"",
+    "lien": "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-by-mass-effect-and-dragon-age-veteran-the-transition-from-2d-to-3d-was-a-tidal-wave-a-tsunami-through-the-industry/",
+    "resume": "Aaryn Flynn explains just how much changed for BioWare",
+    "publie_le": "2026-12-04T18:00:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "a341c27a9b990120",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Dawn of War 4 has me hankering for a Warhammer 40K game as lop-sided as terrific boardgame Root",
+    "lien": "https://www.rockpapershotgun.com/dawn-of-war-4-has-me-hankering-for-a-warhammer-40k-game-as-lop-sided-as-terrific-boardgame-root",
+    "resume": "I find Warhammer 40,000: Dawn of War 4 most entertaining when its four major factions make least sense to one another - when each side's atrocious technologies and malignant cultural dynamics create the feeling of four different games, scrapping for supremacy. I find the game least entertaining when all those eccentricities are reduced to flavour text, and the proceedings descend into a…",
+    "publie_le": "2026-12-04T18:00:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "3bd9cf6eb9476c53",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "A Marvel's Wolverine update expands the game's combat, adds permadeath, introduces a beefy boss rush trial, and much more",
+    "lien": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush",
+    "resume": "The lukewarm and often divisive reaction to Marvel's Wolverine hasn't deterred developer Insomniac Games . A new update has now taken a few swipes at the game's combat and introduced several fresh ways to play. Read more",
+    "publie_le": "2026-12-04T17:58:20+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "76b26cd942bf7248",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "PS5 Shortages Are So Bad, Sony Is Putting Up Pre-Orders for Used Consoles",
+    "lien": "https://www.polygon.com/sony-ps5-refurbished-console-preorders-shortage-gta-6/",
+    "resume": "Sony is accepting preorders for refurbished PS5 Slim consoles as GTA 6 demand and holiday shopping contribute to ongoing shortages.",
+    "publie_le": "2026-12-04T17:54:26+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "bb6f0576ef15d3ca",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Activision's new Halo game sounds like the classic FPS, with a single-player and co-op campaign",
+    "lien": "https://www.gamesradar.com/games/halo/activisions-new-halo-game-sounds-like-the-classic-fps-with-single-player-and-co-op-alongside-vehicle-gameplay-and-the-original-combat-sandbox-according-to-job-listing/",
+    "resume": "Developer Methodical had previously been working on \"open world survival scavenging and extraction multiplayer PvPvE games\"",
+    "publie_le": "2026-12-04T17:51:58+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "d2569bdede360134",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Where to buy Kill Team: Armageddon",
+    "lien": "https://www.gamesradar.com/tabletop-gaming/where-to-buy-kill-team-armageddon/",
+    "resume": "It's going to be rough out there if you want to buy Kill Team: Armageddon, so I've rounded up all the stores where I'd check for stock.",
+    "publie_le": "2026-12-04T17:45:58+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "6e353cc57e0500fa",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How to tell which GTA 6 buildings you can enter for hidden loot and more",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buildings-enter/",
+    "resume": "There are over 1,000 enterable buildings in GTA 6, and this is how to identify them on the map",
+    "publie_le": "2026-12-04T17:43:16+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "099e1e305a78eb72",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Marvel’s Wolverine now lets you turn off \"white environmental markings\" reopening the pant debate",
+    "lien": "https://www.gamesradar.com/games/action/marvels-wolverine-adds-an-option-to-turn-off-white-environmental-markings-as-the-great-paint-debate-continues/",
+    "resume": "There's a new roguelike mode too",
+    "publie_le": "2026-12-04T17:33:15+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "1d940e9ed6840047",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 – comment débloquer l’événement secret Scarface et obtenir la chemise de Tony Montana ?",
+    "lien": "https://www.journaldugeek.com/2026/12/04/gta-6-comment-debloquer-levenement-secret-scarface-et-obtenir-la-chemise-de-tony-montana/",
+    "resume": "Nouvelle très belle référence à la pop culture avec un easter egg à Scarface dans GTA 6, pour obtenir la chemise de Tony Montana !",
+    "publie_le": "2026-12-04T17:32:54+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "b8d61cdd1ab40bda",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Fallout: New Vegas lead confirms Obsidian cut post-game exploration plans",
+    "lien": "https://www.gamesradar.com/games/fallout/fallout-new-vegas-lead-confirms-obsidian-cut-post-game-exploration-plans-we-just-didnt-have-the-time/",
+    "resume": "This was \"before much, if any, actual in-engine work was done on it,\" says Josh Sawyer",
+    "publie_le": "2026-12-04T17:32:25+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "c9c5aea5066370c5",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "TriggerKey is an odd yet original way to make your mechanical keyboard faster",
+    "lien": "https://www.pcgamer.com/hardware/gaming-keyboards/triggerkey-is-an-odd-yet-original-way-to-make-your-mechanical-keyboard-faster/",
+    "resume": "Adjustable actuation on a mechanical keyboard...",
+    "publie_le": "2026-12-04T17:29:48+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "cbac3a5b4be03402",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Batman Part 2 Star All but Confirms His Mystery Role",
+    "lien": "https://www.polygon.com/batman-part-2-sebastian-stan-victor-zsasz/",
+    "resume": "Batman Part 2 actor Sebastian Stan continues to tease his role as Victor Zsasz without actually admitting it",
+    "publie_le": "2026-12-04T17:28:28+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "9ae7a0844968e961",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "34% of devs laid off in the past 2 years, GDC survey finds, over 80% \"concerned\" about their future",
+    "lien": "https://www.gamesradar.com/games/34-percent-of-game-devs-were-laid-off-in-the-past-2-years-gdc-survey-finds-and-over-80-percent-of-developers-are-concerned-about-their-future-in-games/",
+    "resume": "\"What did y'all think was going to happen?\"",
+    "publie_le": "2026-12-04T17:28:03+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "5018780a9270fc10",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 Full Sahara Driver secret mission walkthrough",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+    "resume": "How to become a Sahara Delivery Driver in Grand Theft Auto 6",
+    "publie_le": "2026-12-04T17:27:10+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "07b2a421b855f8d9",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Chers lecteurs, ajouter Gamekult à vos favoris Google, c'est peut-être un détail pour vous mais pour nous ça veut dire beaucoup",
+    "lien": "https://www.gamekult.com/actualite/chers-lecteurs-ajouter-gamekult-a-vos-favoris-google-c-est-peut-etre-un-detail-pour-vous-mais-pour-nous-ca-veut-dire-beaucoup-3050873339.html",
+    "resume": "Face aux changements de règles constants de Google, adoptez les bons gestes responsables : ajoutez-nous à vos favoris Google (s’il vous plaît m'ssieurs dames).",
+    "publie_le": "2026-12-04T17:25:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "d04972b1827b47f9",
+    "source": "PlayStation Blog",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "Official PlayStation Podcast Episode 554: Hard Mode",
+    "lien": "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode/",
+    "resume": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! O’Dell and Kristen are back this week to break down their holiday gaming plans, tackle some of the year’s biggest games they missed, and explore how gaming difficulty comes in many forms. Also, Gillen and Jim sit down with Housemarque Creative […]",
+    "publie_le": "2026-12-04T17:24:57+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "71c6e315a70809bd",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "PUBG creator's studio apparently bankrupt 2 months after making its survival game free on Steam",
+    "lien": "https://www.gamesradar.com/games/battle-royale/pubg-creators-studio-apparently-bankrupt-2-months-after-making-its-survival-game-free-on-steam-amid-internal-restructuring/",
+    "resume": "Brendan Greene wanted to make \"something groundbreaking\"",
+    "publie_le": "2026-12-04T17:24:36+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "ba180ba4b0e2ceb4",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "This game about terraforming Mars in Windows 98 pleases my lizard brain like nothing else",
+    "lien": "https://www.pcgamer.com/games/sim/this-game-about-terraforming-mars-in-windows-98-pleases-my-lizard-brain-like-nothing-else/",
+    "resume": "Earth's done. We need a new planet to click.",
+    "publie_le": "2026-12-04T17:22:08+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "04ca65a9180ef112",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 Officially Gets a Brand New Release in March 2027",
+    "lien": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
+    "resume": "Grand Theft Auto 6 is getting a new album based on tracks from CircoLoco Records.",
+    "publie_le": "2026-12-04T17:13:24+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "58ea9be85b86b76f",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 PC Release Date: Everything We Know So Far",
+    "lien": "https://www.ign.com/articles/gta-6-pc-release-date",
+    "resume": "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive",
+    "publie_le": "2026-12-04T17:09:27+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "908a70d761292ae0",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Communiqué de presse - The Talos Principle 3 : la conclusion de la saga se date au printemps 2027",
+    "lien": "https://www.gamekult.com/actualite/the-talos-principle-3-la-conclusion-de-la-saga-se-date-au-printemps-2027-3050873333.html",
+    "resume": "Pendant qu'une équipe de Croteam planche sur Serious Sam : The Third Encounter, une autre s'attelle à un projet autrement plus « sérieux », en tout cas bien plus épuisant pour nos pauvres neurones de quidams. The Talos Principle 3 sera la conclusion de la grande trilogie de jeux de puzzles et ne compte pas être plus simple que les autres. Torture neuronale prévue en mars 2027, selon l'éditeur…",
+    "publie_le": "2026-12-04T17:06:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "06cda61724587dc0",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Soluce Chapitre 5 GTA 6 : Liste des missions, comment les finir ?",
+    "lien": "https://www.jeuxvideo.com/news/2118909/soluce-chapitre-5-gta-6-liste-des-missions-comment-les-finir.htm",
+    "resume": "Il est temps de dire au revoir à Jason et Lucia, avec la fin de notre soluce de l'histoire de GTA VI. Un grand jeu, mais comme toutes les bonnes choses ont une fin, il est temps de voir quelle conclusion est réservée à notre couple de malfrats.",
+    "publie_le": "2026-12-04T17:05:08+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "82f6e6721c8241a1",
+    "source": "Gameblog",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GUIDE GTA 6 : la liste de toutes les armes uniques ultra rares du jeu et où les trouver",
+    "lien": "https://www.gameblog.fr/jeu-video/ed/soluces/guide-gta-6-la-liste-de-toutes-les-armes-uniques-du-jeu-et-ou-les-trouver-728273?utm_source=RSS",
+    "resume": "GTA 6 a de très nombreuses armes uniques, voici la liste complète et comment les trouver dans le vaste État de Leonida, en récompense des missions ou à l'occasion de plusieurs secrets.",
+    "publie_le": "2026-12-04T17:02:15+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "1df98971cce4412f",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Marvel's Iron Man physical release will have an actual disc, not a GTA 6-style code-in-box",
+    "lien": "https://www.gamesradar.com/games/action/marvels-iron-man-physical-release-will-have-an-actual-disc-not-a-gta-6-style-code-in-box/",
+    "resume": "It releases before Sony's cutoff, but it's still good to know",
+    "publie_le": "2026-12-04T17:02:05+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "98ddf1402506b2c7",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "'Yellowjackets' Season 4 Episode 3 Ending Explained: What Attacked the Girls?",
+    "lien": "https://www.polygon.com/yellowjackets-season-4-episode-3-ending-explained/",
+    "resume": "Yellowjackets season 4 episode 3 ends with a deadly attack in the wilderness. Here’s what happened and how the cliffhanger echoes Lost’s pilot.",
+    "publie_le": "2026-12-04T17:01:19+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "f9356fd8c7ff9e34",
+    "source": "ActuGaming",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Marvel’s Wolverine se met à jour avec de nouveaux défis et un mode de difficulté qui ne fait aucun cadeau",
+    "lien": "https://www.actugaming.net/marvels-wolverine-se-met-a-jour-avec-de-nouveaux-defis-et-un-mode-de-difficulte-qui-ne-fait-aucun-cadeau-839699/",
+    "resume": "ActuGaming.net Marvel’s Wolverine se met à jour avec de nouveaux défis et un mode de difficulté qui ne fait aucun cadeau Insomniac Games n’a pas conquis tout le monde avec Marvel’s Wolverine, et le studio entend […] L'article Marvel’s Wolverine se met à jour avec de nouveaux défis et un mode de difficulté qui ne fait aucun cadeau est disponible sur ActuGaming.net",
+    "publie_le": "2026-12-04T17:00:50+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "81daf54ca3bb5698",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Grand Theft Auto 6 complete walkthrough hub",
+    "lien": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+    "resume": "Everything you need to know to complete GTA 6",
+    "publie_le": "2026-12-04T17:00:06+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "19271bca180aea05",
+    "source": "PlayStation Blog",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "Share of the Week: Jump",
+    "lien": "https://blog.playstation.com/2026/12/04/share-of-the-week-jump/",
+    "resume": "Last week, we asked you to jump high in your favorite games using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: call_me_xavii shared Leon riding through the sky in Resident Evil Requiem itsaPinky_fn shared their character jumping against a bright backdrop in Fortnite Gib84G shared Astro leaping over lava wearing […]",
+    "publie_le": "2026-12-04T17:00:05+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
     "id": "0181135bfbe88063",
     "source": "Xbox Wire",
     "type": "officiel",
@@ -9,6 +427,17 @@
     "resume": "Looking for the right gift for the player in your life? This year’s guide has something for every kind of gamer and every budget. You’ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon 6, and Designed for XBOX headsets, storage and charging gear […] The post Gear Up for The Holidays with XBOX Accessories appeared first on…",
     "publie_le": "2026-12-04T17:00:00+00:00",
     "collecte_le": "2026-12-04T17:00:07+00:00"
+  },
+  {
+    "id": "8ac4ba36c5e625e0",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Tony Gilroy Reveals the Star Wars Filming Technique He Lent to Behemoth!",
+    "lien": "https://www.ign.com/articles/star-wars-andor-tony-gilroy-behemoth-filming-technique",
+    "resume": "Tony Gilroy reveals how the no-storyboard technique he used on Andor shaped Behemoth!, from writing the music first to staging Pedro Pascal's toothbrush heist.",
+    "publie_le": "2026-12-04T17:00:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
   },
   {
     "id": "e149bf723c52be8e",
@@ -22,6 +451,50 @@
     "collecte_le": "2026-12-04T17:00:07+00:00"
   },
   {
+    "id": "7ff8deaf6c246c28",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
+    "lien": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+    "resume": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Check out a first look.",
+    "publie_le": "2026-12-04T16:56:31+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "50b88738abda60bf",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 : Top 5 des plus beaux endroits de Leonida !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118764/gta-6-top-5-des-plus-beaux-endroits-de-leonida.htm",
+    "resume": "L'atmosphère ensoleillée et sauvage de l'État de Leonida sublime chaque grande virée dans le jeu vidéo très attendu GTA 6.",
+    "publie_le": "2026-12-04T16:55:15+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "7f0592c03078e947",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "J'ai rasé la map à Mach 10 !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118763/j-ai-rase-la-map-a-mach-10.htm",
+    "resume": "L'incroyable sentiment de puissance brute offert par le jeu vidéo Undefeated Genesis promet des combats spectaculaires d'une intensité absolument folle.",
+    "publie_le": "2026-12-04T16:53:56+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "3f2a1d514f3d9dfd",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Cette fonctionnalité a totalement changé ma façon de jouer à GTA 6 !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118762/cette-fonctionnalite-a-totalement-change-ma-facon-de-jouer-a-gta-6.htm",
+    "resume": "La richesse impressionnante des décors urbains dans le jeu vidéo GTA 6 réserve de très chouettes découvertes aux explorateurs les plus curieux.",
+    "publie_le": "2026-12-04T16:53:34+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
     "id": "c1715cd186142076",
     "source": "Rock Paper Shotgun",
     "type": "presse",
@@ -33,6 +506,28 @@
     "collecte_le": "2026-12-04T17:00:07+00:00"
   },
   {
+    "id": "2a8cada74570f2dc",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Quelle est la meilleure console pour jouer à GTA 6 ?",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118761/quelle-est-la-meilleure-console-pour-jouer-a-gta-6.htm",
+    "resume": "Le grand duel technique entre les machines de salon pour faire tourner le jeu vidéo GTA 6 préoccupe tous les futurs joueurs.",
+    "publie_le": "2026-12-04T16:53:09+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "527d80a3872e501e",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA et la criminalité ? L'info pour faire taire les anti jeux vidéo !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118760/gta-et-la-criminalite-l-info-pour-faire-taire-les-anti-jeux-video.htm",
+    "resume": "L'éternel débat sur l'impact du jeu vidéo GTA sur les comportements violents apporte des conclusions scientifiques très étonnantes pour le public.",
+    "publie_le": "2026-12-04T16:52:36+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
     "id": "61a83090e11628c3",
     "source": "Polygon",
     "type": "presse",
@@ -42,6 +537,50 @@
     "resume": "Drake has confirmed his identity as Captain X, Fortnite's final Chapter 7 villain.",
     "publie_le": "2026-12-04T16:52:14+00:00",
     "collecte_le": "2026-12-04T17:00:07+00:00"
+  },
+  {
+    "id": "940d0f681e1b6fcb",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 en MULTIJOUEUR grâce à un mod ! (c'est pas légal par contre)",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118759/gta-6-en-multijoueur-grace-a-un-mod-c-est-pas-legal-par-contre.htm",
+    "resume": "La grande débrouillardise des bidouilleurs autour du jeu vidéo GTA 6 repousse toujours les limites techniques bien avant les annonces officielles.",
+    "publie_le": "2026-12-04T16:51:36+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "b7a78410256baed3",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Oh la giga vibe de Stuart Little 🐭",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118758/oh-la-giga-vibe-de-stuart-little.htm",
+    "resume": "L'univers plein de douceur du jeu vidéo Hela : Of Mice and Magic propose une aventure féerique qui rappelle les jolis contes d'enfance.",
+    "publie_le": "2026-12-04T16:50:14+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "8a87caf65b8f65c3",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "LA feature de GTA 6 qui rend FOU les joueurs ! Mais est-ce une mauvaise idée ?",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118757/la-feature-de-gta-6-qui-rend-fou-les-joueurs-mais-est-ce-une-mauvaise-idee.htm",
+    "resume": "Vouloir freiner le chaos gratuit des joueurs dans le jeu vidéo GTA 6 provoque pas mal de remous sur les réseaux sociaux.",
+    "publie_le": "2026-12-04T16:47:21+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "3ffbdfa67ec56f68",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Marvel's Wolverine Update Adds Expanded Combat Options, New Suit, Nightmare Trials, and More",
+    "lien": "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
+    "resume": "Marvel's Wolverine just got a free new update, revealing a new suit, a permadeath mode, and even \"expanded combat\" options.",
+    "publie_le": "2026-12-04T16:47:18+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
   },
   {
     "id": "04327296240581d9",
@@ -77,6 +616,17 @@
     "collecte_le": "2026-12-04T17:00:07+00:00"
   },
   {
+    "id": "a2c7cb764f0937bb",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "\"Pokémon envoie Snap\" 😭",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118756/pokemon-envoie-snap.htm",
+    "resume": "La saga phénomène du jeu vidéo Pokémon ne se limite pas à ses jeux principaux et s'aventure dans plein de styles différents.",
+    "publie_le": "2026-12-04T16:44:11+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
     "id": "54e90129021e1681",
     "source": "Gamekult",
     "type": "presse",
@@ -110,6 +660,116 @@
     "collecte_le": "2026-12-04T17:00:07+00:00"
   },
   {
+    "id": "bc29c0c58772c7e4",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "No Man's Sky est le studio le plus GÉNÉREUX avec les joueurs, pourtant ils vont très bien",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118755/no-man-s-sky-est-le-studio-le-plus-genereux-avec-les-joueurs-pourtant-ils-vont-tres-bien.htm",
+    "resume": "La remontée spectaculaire du jeu vidéo No Man's Sky demeure un bel exemple de persévérance au sein de l'industrie contemporaine.",
+    "publie_le": "2026-12-04T16:37:15+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "a7e0e910d92e186d",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "NOUVELLE MISE À JOUR DE GTA 6 ! Voilà tout ce qui change dans ce patch PS5 et XBOX !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118754/nouvelle-mise-a-jour-de-gta-6-voila-tout-ce-qui-change-dans-ce-patch-ps5-et-xbox.htm",
+    "resume": "Le lancement d'un univers aussi gigantesque que le jeu vidéo GTA 6 nécessite toujours d'importants ajustements techniques après sa sortie.",
+    "publie_le": "2026-12-04T16:36:25+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "5dd74c15211e8083",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 détruit votre PS5 ? Voilà comment limiter les dégâts !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118753/gta-6-detruit-votre-ps5-voila-comment-limiter-les-degats.htm",
+    "resume": "Exploiter toute la puissance technique pour faire tourner le jeu vidéo GTA 6 met les composants de console à rude épreuve.",
+    "publie_le": "2026-12-04T16:35:56+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "149891b6af642451",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Et vous OSEZ dire que GTA 6 manque de 🍑 ?",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118752/et-vous-osez-dire-que-gta-6-manque-de.htm",
+    "resume": "La frontière entre satire piquante et thèmes adultes alimente régulièrement les conversations autour de GTA 6.",
+    "publie_le": "2026-12-04T16:35:04+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "2f4353b71e798429",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "J'ai mal pour lui... 😰",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118751/j-ai-mal-pour-lui.htm",
+    "resume": "La boutique Steam regorge de pépites délirantes comme le jeu vidéo Hair Removal Salon Simulator, un simulateur d'épilation totalement décalé.",
+    "publie_le": "2026-12-04T16:33:18+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "03deb341e66749d2",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Ne JAMAIS faire de roulade !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118750/ne-jamais-faire-de-roulade.htm",
+    "resume": "L'éternelle roulade d'esquive dans le jeu vidéo The Witcher et les RPG d'action amuse beaucoup les passionnés de combat historique.",
+    "publie_le": "2026-12-04T16:32:43+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "990aec9fd5d65d10",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "C'est OFFICIEL ! Du NOUVEAU contenu va arriver sur GTA 6 !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118749/c-est-officiel-du-nouveau-contenu-va-arriver-sur-gta-6.htm",
+    "resume": "L'avenir et le suivi du jeu vidéo GTA 6 font déjà saliver tous les passionnés d'aventures criminelles en monde ouvert.",
+    "publie_le": "2026-12-04T16:32:07+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "1c997e9303ecc4a0",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Qui a dit que l'Esport c'était uniquement derrière son écran !?",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118748/qui-a-dit-que-l-esport-c-etait-uniquement-derriere-son-ecran.htm",
+    "resume": "L'arène en réalité virtuelle EVA bouscule le jeu vidéo compétitif en faisant courir les joueurs dans de grands hangars réels.",
+    "publie_le": "2026-12-04T16:31:40+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "1ff67afd42862707",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Ce GTA gratuit et en multijoueur est DINGUE !",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118747/ce-gta-gratuit-et-en-multijoueur-est-dingue.htm",
+    "resume": "Le jeu vidéo multijoueur Robrun débarque sur PC avec une formule criminelle intense qui rappelle directement l'ambiance des grands braquages.",
+    "publie_le": "2026-12-04T16:28:49+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "9c167003bb72e06e",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "\"C'était le plus beau jour de ma life !\" | First Person Story avec Orelsan",
+    "lien": "https://www.jeuxvideo.com/videos/chroniques/2118746/c-etait-le-plus-beau-jour-de-ma-life-first-person-story-avec-orelsan.htm",
+    "resume": "Le rappeur Orelsan partage son tout premier coup de cœur d'enfance pour le jeu vidéo culte Super Mario Bros 3.",
+    "publie_le": "2026-12-04T16:27:20+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
     "id": "6866dfae3e2c2aee",
     "source": "Eurogamer",
     "type": "presse",
@@ -119,6 +779,17 @@
     "resume": "Two years after Paradox Interactive announced an indefinite delay for Prison Architect 2, the publisher has revealed its long-in-the-works management sequel will finally launch in \"spring\" 2027. It's also confirmed the project has shifted developer once more, meaning it's now been in the hands of three known studios since its inception. Read more",
     "publie_le": "2026-12-04T16:26:50+00:00",
     "collecte_le": "2026-12-04T17:00:07+00:00"
+  },
+  {
+    "id": "43007a90b7b1bbce",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Avengers: Doomsday Gets Special Anti-Piracy Collaboration at Japanese Movie Theaters",
+    "lien": "https://www.ign.com/articles/avengers-doomsday-gets-special-anti-piracy-collaboration-at-japanese-movie-theaters",
+    "resume": "Avengers: Doomsday hits theaters this month, but moviegoers in Japan will get a special Avengers anti-piracy commercial too.",
+    "publie_le": "2026-12-04T16:24:31+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
   },
   {
     "id": "7f1f2541df09c9a1",
@@ -154,6 +825,17 @@
     "collecte_le": "2026-12-04T17:00:07+00:00"
   },
   {
+    "id": "1fe7cc5097d2f188",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Percy Jackson and the Olympians Season 3, Episodes 5 & 6 Recap and Review",
+    "lien": "https://www.ign.com/articles/percy-jackson-and-the-olympians-season-3-episodes-5-6-recap-and-review",
+    "resume": "",
+    "publie_le": "2026-12-04T16:09:51+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
     "id": "8c32468bbbdcd9b9",
     "source": "VGC",
     "type": "presse",
@@ -163,6 +845,17 @@
     "resume": "How to open the Frampton Islands bunker",
     "publie_le": "2026-12-04T16:08:57+00:00",
     "collecte_le": "2026-12-04T17:00:07+00:00"
+  },
+  {
+    "id": "1f62bfa8f7ceb837",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Game Awards 2026 to Feature Live Musical Set From GTA 6",
+    "lien": "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+    "resume": "A live performance of GTA 6’s soundtrack is heading to The Game Awards 2026. Whether that means it’s French electronic dance duo Justice, who did the game’s original score, or artists who debuted tracks in the game isn’t clear just yet.",
+    "publie_le": "2026-12-04T16:06:52+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
   },
   {
     "id": "ba1d4185a803f210",
@@ -207,6 +900,39 @@
     "resume": "Launching in Where Winds Meet globally for free on December 25 (UTC), the Jiangnan expansion isn’t just another region on the map. Beneath drifting mist and lantern-lit bridges, it looks like a painted dream – until steel flashes in the rain. As the game’s largest expansion since launch, Jiangnan breaks new ground across exploration, storytelling, […] The post Beneath the Misty Canals: Where…",
     "publie_le": "2026-12-04T16:00:00+00:00",
     "collecte_le": "2026-12-04T17:00:07+00:00"
+  },
+  {
+    "id": "263c3a37bf097ac5",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Funko Unveils Star Wars 50th Anniversary Pop! Figures Featuring Classic Characters",
+    "lien": "https://www.ign.com/articles/funko-unveils-star-wars-50th-anniversary-pop-figures-featuring-classic-characters",
+    "resume": "We've got an exclusive first look at some of the heroes and villains featured in Funko's Star Wars 50th Anniversary line of Pop! figures.",
+    "publie_le": "2026-12-04T16:00:00+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "3a147f5854cc46e6",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Sean Murray Reassures Fans He's Been Working on Light No Fire 'Every Day for Like 7 Years Now,' and There Will Be More To See Soon",
+    "lien": "https://www.ign.com/articles/sean-murray-working-on-light-no-fire-every-day",
+    "resume": "Sean Murray says that Light No Fire is still happening, and it's the \"most ambitious\" game Hello Games has ever done.",
+    "publie_le": "2026-12-04T15:58:15+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
+  },
+  {
+    "id": "c39f7a99ac47847e",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Preorders Have Dropped for The Cat in the Hat Film on 4K and Blu-ray – Here’s Where To Buy It",
+    "lien": "https://www.ign.com/articles/the-cat-in-the-hat-4k-blu-ray-where-to-buy",
+    "resume": "Preorders are live for the new The Cat in the Hat film, starring Bill Hader, on 4K and Blu-ray. Here's which retailers have copies available to buy right now.",
+    "publie_le": "2026-12-04T15:52:39+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
   },
   {
     "id": "c32225c97db93741",
@@ -867,6 +1593,17 @@
     "resume": "An Avengers: Doomsday event was interrupted when an individual leapt over a security barrier and rushed Thor actor Chris Hemsworth.",
     "publie_le": "2026-12-04T12:15:33+00:00",
     "collecte_le": "2026-12-04T17:00:07+00:00"
+  },
+  {
+    "id": "67f64aec90dd2fd1",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Infamous Red Carpet Gatecrasher Rushes Thor Actor Chris Hemsworth at Avengers: Doomsday Event",
+    "lien": "https://www.ign.com/articles/infamous-red-carpet-gatecrasher-rushes-thor-actor-chris-hemsworth-at-avengers-doomsday-event",
+    "resume": "An Avengers: Doomsday event was interrupted when an individual leapt over a security barrier and rushed Thor actor Chris Hemsworth.",
+    "publie_le": "2026-12-04T12:15:33+00:00",
+    "collecte_le": "2026-12-04T18:45:16+00:00"
   },
   {
     "id": "042342c059ff8f87",

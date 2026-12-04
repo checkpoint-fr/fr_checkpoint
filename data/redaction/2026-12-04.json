@@ -376,5 +376,206 @@
       "lien": "https://www.instagram.com/reel/DgiWgoxAymh/",
       "publie_le": "2026-12-04T18:30:49+00:00"
     }
+  },
+  {
+    "sujet_id": "156cffb66dd1",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Dispatch saison 2 officiellement annoncée",
+    "sous_titre": "AdHoc Studio prépare la suite de son jeu de super-héros avec le retour d'Aaron Paul.",
+    "points": [
+      {
+        "titre": "Une annonce surprise en concert",
+        "texte": "L'acteur Aaron Paul a révélé la nouvelle sur scène lors du concert Dispatch: Night Shift à Los Angeles."
+      },
+      {
+        "titre": "Le retour de Robert Robertson",
+        "texte": "Aaron Paul reprendra son rôle de protagoniste dans cette suite développée et éditée par AdHoc Studio."
+      },
+      {
+        "titre": "Vos choix auront un impact",
+        "texte": "Le studio a confirmé que les décisions prises dans la première saison affecteront l'histoire de la saison 2."
+      }
+    ],
+    "a_retenir": "AdHoc Studio confirme le développement de Dispatch saison 2 avec le retour d'Aaron Paul et des choix qui compteront.",
+    "voix": {
+      "couverture": "Dispatch saison deux est officiellement annoncée par AdHoc Studio !",
+      "points": [
+        "L'acteur Aaron Paul a partagé la nouvelle sur scène lors d'un concert à Los Angeles.",
+        "Il reprendra son rôle principal dans cette suite développée par le studio.",
+        "Les choix de ta première partie auront un impact direct sur cette nouvelle histoire."
+      ],
+      "retenir": "La suite de Dispatch arrive et tes choix vont enfin compter."
+    },
+    "prononciation": {
+      "Dispatch": "Dispattch"
+    },
+    "legende": "La suite de Dispatch est officiellement en route ! Après le carton de la première saison, AdHoc Studio a profité d'un concert à Los Angeles pour annoncer la nouvelle.\n\nAaron Paul rempilera dans le rôle du protagoniste Robert Robertson III, et les développeurs ont confirmé que vos choix de la saison précédente auront de vraies répercussions sur la suite.\n\nEt toi, tu as hâte de retrouver l'univers du jeu ?\n\nSources : Polygon, PC Gamer, VGC, Eurogamer, IGN\n\n#checkpointfr #jeuxvideo #gaming #Dispatch #AdHocStudio #AaronPaul #PC #Console #JeuNarratif",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/dispatch-season-2-finally-confirmed/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/adventure/dispatch-season-2-is-in-development-and-your-choices-from-season-1-will-matter/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/dispatch-season-2-confirmed-by-adhoc-studio-in-new-teaser-video"
+      }
+    ],
+    "score_tri": 4.1,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-04T18:45:29+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.1,
+    "voix_off": true,
+    "video": "data/videos/156cffb66dd1.mp4",
+    "telegram": {
+      "message_id": 571,
+      "envoye_le": "2026-12-04T18:54:13+00:00"
+    }
+  },
+  {
+    "sujet_id": "db9044a6b71e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le prochain jeu de Larian Studios va faire passer Baldur's Gate 3 pour un jeu linéaire",
+    "sous_titre": "Le studio promet un niveau de choix et de liberté inédit pour son prochain jeu, Divinity",
+    "points": [
+      {
+        "titre": "Un bond en avant gigantesque",
+        "texte": "Selon Swen Vincke, le patron de Larian, ce nouveau jeu représente le même saut évolutif qu'entre Divinity: Original Sin 2 et Baldur's Gate 3."
+      },
+      {
+        "titre": "Des choix aux conséquences massives",
+        "texte": "La quantité de choix et de conséquences sera telle qu'elle donnera l'impression que Baldur's Gate 3 était un jeu linéaire."
+      },
+      {
+        "titre": "Un univers aux factions complexes",
+        "texte": "Le directeur de l'écriture Adam Smith explique que le jeu proposera des choix de factions plus nuancés, où chaque action pèsera durablement."
+      }
+    ],
+    "a_retenir": "Divinity marquera une étape majeure avec des choix aux impacts profonds qui transformeront le monde du jeu.",
+    "voix": {
+      "couverture": "Le prochain jeu de Larian va faire passer Baldur's Gate 3 pour linéaire",
+      "points": [
+        "Swen Vincke promet un bond en avant comparable au passage vers Baldur's Gate 3.",
+        "La quantité de choix sera telle que le jeu précédent paraîtra linéaire.",
+        "Le directeur de l'écriture annonce des factions plus complexes et nuancées."
+      ],
+      "retenir": "Divinity promet de transformer durablement le monde en fonction de tes choix."
+    },
+    "prononciation": {
+      "Divinity": "Diviniteur",
+      "Swen Vincke": "Sven Vinkeu",
+      "Adam Smith": "Adame Smiithe"
+    },
+    "legende": "Larian Studios n'a pas fini de nous surprendre. Après le succès phénoménal de Baldur's Gate 3, le studio prépare son prochain grand jeu sobrement intitulé Divinity. Annoncé lors des Game Awards, il promet de repousser toutes les limites en matière de liberté et de narration. Les développeurs affirment que la quantité de choix sera si grande qu'elle fera passer leur précédent succès pour un jeu entièrement linéaire. On nous promet des factions complexes, des dilemmes moraux très gris et des répercussions durables sur le monde entier à chaque action du joueur.\n\nEt toi, tu as hâte de voir ce que Larian nous prépare ?\n\nSources : Polygon, Eurogamer, GamesRadar, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #Divinity #LarianStudios #BaldursGate3 #RPG #PCGamer #GameAwards",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/divinity-rpg-larian-baldurs-gate-3-player-choice/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/divinity-baldurs-gate-3-choices-linear"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/rpg/divinity-makes-baldurs-gate-3-look-like-it-was-a-linear-game-larian-boss-swen-vincke-says-weve-never-done-something-like-this-before/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/"
+      }
+    ],
+    "score_tri": 3.48,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-04T18:45:29+00:00",
+    "alertes": [
+      "accroche : 86/70 car."
+    ],
+    "defauts_voix": [],
+    "duree": 26.2,
+    "voix_off": true,
+    "video": "data/videos/db9044a6b71e.mp4",
+    "telegram": {
+      "message_id": 573,
+      "envoye_le": "2026-12-04T18:54:17+00:00"
+    }
+  },
+  {
+    "sujet_id": "d77055a3dba9",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Une grosse mise à jour gratuite débarque sur Marvel's Wolverine",
+    "sous_titre": "Insomniac Games déploie le patch 1.003.000 avec de nouveaux modes et des ajouts de gameplay",
+    "points": [
+      {
+        "titre": "Du combat enrichi",
+        "texte": "Le jeu intègre de nouvelles techniques et enchaînements, comme le saut par-dessus les ennemis ou un combo tournoyant."
+      },
+      {
+        "titre": "Le mode permadécès",
+        "texte": "Intitulé The Death of Wolverine, ce nouveau mode pousse le défi au maximum pour les joueurs les plus courageux."
+      },
+      {
+        "titre": "Des défis et un costume inédit",
+        "texte": "Quatre épreuves cauchemardesques font leur apparition, permettant de débloquer la tenue animée aux griffes d'os."
+      }
+    ],
+    "a_retenir": "Une mise à jour gratuite idéale pour replonger dans l'aventure sur PlayStation 5.",
+    "voix": {
+      "couverture": "Une mise à jour gratuite et surprise vient de tomber pour Marvel's Wolverine",
+      "points": [
+        "Le système de combat s'enrichit avec de nouvelles techniques et des enchaînements inédits",
+        "Un mode permadécès fait son apparition pour offrir un vrai défi",
+        "Quatre nouvelles épreuves cauchemardesques permettent de débloquer un costume inédit"
+      ],
+      "retenir": "Un patch idéal pour relancer le jeu sur PlayStation 5"
+    },
+    "prononciation": {
+      "Marvel's Wolverine": "Mar-vel'z Wol-véri-ne",
+      "Insomniac Games": "In-som-nia-c Guimz",
+      "Bone Claw Animated": "Bone Clo An-i-mé-ti-d",
+      "The Death of Wolverine": "Zeu De-ç off Wol-véri-ne"
+    },
+    "legende": "Insomniac Games vient de déployer par surprise une nouvelle mise à jour gratuite pour Marvel's Wolverine sur PlayStation 5. Disponible dès aujourd'hui, le patch 1.003.000 apporte son lot de nouveautés pour pimenter l'expérience après le lancement du jeu.\n\nAu programme : des options de combat élargies avec de nouvelles techniques, l'arrivée du mode permadécès baptisé The Death of Wolverine, et quatre épreuves cauchemardesques inédites. Ces défis permettent notamment de débloquer le costume Bone Claw Animated inspiré de la série animée.\n\nEt toi, tu vas relancer le jeu pour tester ces nouveautés ?\n\nSources : IGN, PlayStation Blog\n\n#checkpointfr #jeuxvideo #gaming #MarvelsWolverine #InsomniacGames #PlayStation5 #PS5 #Action #Marvel #XMen",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more"
+      },
+      {
+        "nom": "PlayStation Blog",
+        "lien": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
+      }
+    ],
+    "score_tri": 3.12,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-04T18:45:29+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.6,
+    "voix_off": true,
+    "video": "data/videos/d77055a3dba9.mp4",
+    "telegram": {
+      "message_id": 575,
+      "envoye_le": "2026-12-04T18:54:19+00:00"
+    }
   }
 ]
