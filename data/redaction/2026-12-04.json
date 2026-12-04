@@ -379,7 +379,7 @@
   },
   {
     "sujet_id": "156cffb66dd1",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Dispatch saison 2 officiellement annoncée",
@@ -446,7 +446,12 @@
       "message_id": 571,
       "envoye_le": "2026-12-04T18:54:13+00:00"
     },
-    "decide_le": "2026-12-04T18:59:12+00:00"
+    "decide_le": "2026-12-04T18:59:12+00:00",
+    "instagram": {
+      "media_id": "17919735537508597",
+      "lien": "https://www.instagram.com/reel/Dgig30uJlrq/",
+      "publie_le": "2026-12-04T20:01:26+00:00"
+    }
   },
   {
     "sujet_id": "db9044a6b71e",
