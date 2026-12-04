@@ -264,7 +264,7 @@
   },
   {
     "sujet_id": "f96914e84e4a",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Où trouver l'Ocelot Jugular dans GTA VI",
@@ -316,7 +316,8 @@
     "telegram": {
       "message_id": 564,
       "envoye_le": "2026-12-04T17:10:25+00:00"
-    }
+    },
+    "decide_le": "2026-12-04T17:26:35+00:00"
   },
   {
     "sujet_id": "7fb0245e0193",
