@@ -450,7 +450,7 @@
   },
   {
     "sujet_id": "db9044a6b71e",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le prochain jeu de Larian Studios va faire passer Baldur's Gate 3 pour un jeu linéaire",
@@ -516,7 +516,8 @@
     "telegram": {
       "message_id": 573,
       "envoye_le": "2026-12-04T18:54:17+00:00"
-    }
+    },
+    "decide_le": "2026-12-04T18:59:17+00:00"
   },
   {
     "sujet_id": "d77055a3dba9",
