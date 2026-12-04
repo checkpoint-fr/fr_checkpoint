@@ -379,7 +379,7 @@
   },
   {
     "sujet_id": "156cffb66dd1",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Dispatch saison 2 officiellement annoncée",
@@ -445,7 +445,8 @@
     "telegram": {
       "message_id": 571,
       "envoye_le": "2026-12-04T18:54:13+00:00"
-    }
+    },
+    "decide_le": "2026-12-04T18:59:12+00:00"
   },
   {
     "sujet_id": "db9044a6b71e",
