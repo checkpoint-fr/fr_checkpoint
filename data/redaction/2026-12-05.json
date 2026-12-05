@@ -401,7 +401,7 @@
   },
   {
     "sujet_id": "581bb33f0ed2",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Pourquoi Rockstar craignait cette mission de GTA VI",
@@ -457,7 +457,8 @@
     "telegram": {
       "message_id": 596,
       "envoye_le": "2026-12-05T17:20:53+00:00"
-    }
+    },
+    "decide_le": "2026-12-05T19:29:34+00:00"
   },
   {
     "sujet_id": "3ab766ed20c3",
