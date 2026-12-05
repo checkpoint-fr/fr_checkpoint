@@ -593,7 +593,7 @@
   },
   {
     "sujet_id": "66231ba2c94c",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Crusader Kings 3 a utilisé une IA et ça passe mal",
@@ -649,6 +649,11 @@
       "message_id": 605,
       "envoye_le": "2026-12-05T18:51:38+00:00"
     },
-    "decide_le": "2026-12-05T19:31:59+00:00"
+    "decide_le": "2026-12-05T19:31:59+00:00",
+    "instagram": {
+      "media_id": "18147445969595744",
+      "lien": "https://www.instagram.com/reel/DglFvtIBkLG/",
+      "publie_le": "2026-12-05T20:02:06+00:00"
+    }
   }
 ]
