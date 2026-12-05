@@ -292,7 +292,7 @@
   },
   {
     "sujet_id": "4098caa94faa",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Comment Dan Houser aurait écrit GTA VI",
@@ -345,7 +345,8 @@
     "telegram": {
       "message_id": 592,
       "envoye_le": "2026-12-05T17:13:49+00:00"
-    }
+    },
+    "decide_le": "2026-12-05T19:30:05+00:00"
   },
   {
     "sujet_id": "5c3585544a7d",
