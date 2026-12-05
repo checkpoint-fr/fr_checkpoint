@@ -461,7 +461,7 @@
   },
   {
     "sujet_id": "3ab766ed20c3",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI : 100 missions et 5 chapitres pour l'histoire",
@@ -512,7 +512,8 @@
     "telegram": {
       "message_id": 598,
       "envoye_le": "2026-12-05T17:20:56+00:00"
-    }
+    },
+    "decide_le": "2026-12-05T19:29:25+00:00"
   },
   {
     "sujet_id": "1948d9f0ae24",
