@@ -349,7 +349,7 @@
   },
   {
     "sujet_id": "5c3585544a7d",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Encore quatre-vingt-dix-neuf détails fous dans GTA VI",
@@ -397,7 +397,8 @@
     "telegram": {
       "message_id": 594,
       "envoye_le": "2026-12-05T17:20:51+00:00"
-    }
+    },
+    "decide_le": "2026-12-05T19:29:53+00:00"
   },
   {
     "sujet_id": "581bb33f0ed2",
