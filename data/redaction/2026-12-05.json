@@ -527,7 +527,7 @@
   },
   {
     "sujet_id": "1948d9f0ae24",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Iron Man privé des Game Awards à cause d'une fuite",
@@ -588,7 +588,8 @@
     "telegram": {
       "message_id": 603,
       "envoye_le": "2026-12-05T18:51:35+00:00"
-    }
+    },
+    "decide_le": "2026-12-05T19:31:54+00:00"
   },
   {
     "sujet_id": "66231ba2c94c",
