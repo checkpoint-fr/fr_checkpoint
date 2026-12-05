@@ -171,7 +171,7 @@
   },
   {
     "sujet_id": "b8850bae636e",
-    "statut": "a_valider",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Rockstar confie les secrets de GTA VI à la France",
@@ -223,6 +223,12 @@
     "telegram": {
       "message_id": 588,
       "envoye_le": "2026-12-05T17:13:45+00:00"
+    },
+    "decide_le": "2026-12-05T19:30:27+00:00",
+    "instagram": {
+      "media_id": "18120238538137763",
+      "lien": "https://www.instagram.com/reel/DglCOOENRK_/",
+      "publie_le": "2026-12-05T19:31:18+00:00"
     }
   },
   {
