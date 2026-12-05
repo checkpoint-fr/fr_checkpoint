@@ -168,5 +168,350 @@
     "creneau": "actu",
     "redige_le": "2026-12-05T09:38:39+00:00",
     "alertes": []
+  },
+  {
+    "sujet_id": "b8850bae636e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Rockstar confie les secrets de GTA VI à la France",
+    "sous_titre": "Des documents inédits du jeu rejoignent la Bibliothèque nationale de France",
+    "points": [
+      {
+        "titre": "Une donation historique",
+        "texte": "Rockstar a donné un exemplaire de GTA VI et des documents internes à la Bibliothèque nationale de France le trois décembre."
+      },
+      {
+        "titre": "Des archives inédites",
+        "texte": "Le don comprend des croquis, des versions de travail et des traces de conception jamais montrées au public."
+      },
+      {
+        "titre": "Réservé aux chercheurs",
+        "texte": "Ces fichiers serviront à créer une archive numérique accessible aux chercheurs à partir du début de l'année deux mille vingt-sept."
+      }
+    ],
+    "a_retenir": "Les secrets de fabrication de GTA VI vont côtoyer les manuscrits de Victor Hugo.",
+    "voix": {
+      "couverture": "Rockstar confie les secrets de fabrication de GTA VI à la France.",
+      "points": [
+        "Le studio a donné des documents internes à la Bibliothèque nationale de France le trois décembre.",
+        "Le don inclut des croquis et des versions de travail inédites du jeu.",
+        "Ces archives serviront à créer un espace numérique pour les chercheurs début deux mille vingt-sept."
+      ],
+      "retenir": "Les coulisses de GTA VI vont désormais côtoyer les plus grands auteurs français."
+    },
+    "prononciation": {},
+    "legende": "C'est une annonce tout à fait surprenante qui vient de tomber pour l'histoire du jeu vidéo. Rockstar a accepté de confier des documents de développement ultra confidentiels de GTA VI à la Bibliothèque nationale de France.\n\nLors d'un événement formel à Paris, le studio a fourni un disque dur rempli de croquis et de versions intermédiaires du jeu. C'est la toute première fois qu'un studio aussi secret accepte de confier les coulisses de sa création à une institution patrimoniale.\n\nUn immense archivage numérique sera mis en place pour les chercheurs dès le début de deux mille vingt-sept. Et toi, que penses-tu de cette initiative inédite ?\n\nSources : Polygon, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #BNF #JeuxVideo #ActualiteGaming #Histoire",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-national-library-of-france-archive/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/"
+      }
+    ],
+    "score_tri": 1.87,
+    "creneau": "gta6",
+    "redige_le": "2026-12-05T17:05:03+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.4,
+    "voix_off": true,
+    "video": "data/videos/b8850bae636e.mp4",
+    "telegram": {
+      "message_id": 588,
+      "envoye_le": "2026-12-05T17:13:45+00:00"
+    }
+  },
+  {
+    "sujet_id": "7a42519a7646",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "15 000 lignes de dialogue enregistrées pour un seul perso de GTA VI",
+    "sous_titre": "L'acteur Stephen Root dévoile l'ampleur folle du travail vocal derrière son personnage dans le jeu",
+    "points": [
+      {
+        "titre": "Un volume colossal",
+        "texte": "L'acteur Stephen Root a révélé dans l'émission The Today Show avoir enregistré environ 15 000 répliques pour son rôle de Brian Heder."
+      },
+      {
+        "titre": "Une infinité de situations",
+        "texte": "Ce total s'explique par les choix du joueur : partager un verre au bar, refuser de lui parler ou l'appeler au téléphone demandent des variantes dédiées."
+      },
+      {
+        "titre": "Un rôle marquant",
+        "texte": "Brian Heder est un propriétaire et trafiquant de drogue qui emploie le protagoniste Jason Duval dès le premier chapitre de l'aventure."
+      },
+      {
+        "titre": "Pas encore testé le jeu",
+        "texte": "Stephen Root a confié ne pas avoir encore joué au titre, mais prévoit de le découvrir avec son fils après sa tournée médiatique."
+      }
+    ],
+    "a_retenir": "Le souci du détail de Rockstar se mesure au nombre vertigineux de répliques pour chaque personnage",
+    "voix": {
+      "couverture": "Un acteur de GTA VI a enregistré quinze mille lignes de dialogue.",
+      "points": [
+        "Stephen Root a confié avoir enregistré quinze mille répliques pour doubler le personnage de Brian Heder.",
+        "Chaque scénario possible exigeait une variante, qu'on aille boire un verre avec lui ou qu'on l'ignore.",
+        "Son personnage de trafiquant emploie Jason Duval dès les premières heures de l'histoire.",
+        "Pris par les interviews, l'acteur prévoit bientôt d'y jouer avec son fils."
+      ],
+      "retenir": "Ce chiffre colossal montre la complexité narrative et vivante de GTA VI."
+    },
+    "prononciation": {
+      "Stephen Root": "Stivène Route",
+      "Brian Heder": "Braïane Hédère",
+      "Jason Duval": "Djéysone Duvale"
+    },
+    "legende": "Le niveau de détail dans GTA VI continue de donner le vertige ! 🤯\n\nStephen Root, qui prête sa voix au personnage de Brian Heder, vient de confier qu'il a enregistré près de 15 000 lignes de dialogue en studio. La raison ? Le studio a prévu des réactions vocales pour chaque choix du joueur dans le monde ouvert.\n\nQue tu décides d'aller boire un verre avec lui au comptoir, de l'ignorer totalement ou simplement de lui passer un coup de fil, l'acteur a dû doubler chaque cas de figure possible. Une charge de travail colossale pour un personnage secondaire qui illustre bien la démesure du jeu.\n\nTu passes du temps à tester toutes les interactions possibles avec les PNJ ?\n\nSources : GamesRadar, IGN\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #stephenroot #jeuvideo #openworld #actujeuvideo",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
+      }
+    ],
+    "score_tri": 1.75,
+    "creneau": "gta6",
+    "redige_le": "2026-12-05T17:05:03+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 36.1,
+    "voix_off": true,
+    "video": "data/videos/7a42519a7646.mp4",
+    "telegram": {
+      "message_id": 590,
+      "envoye_le": "2026-12-05T17:13:47+00:00"
+    }
+  },
+  {
+    "sujet_id": "4098caa94faa",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Comment Dan Houser aurait écrit GTA VI",
+    "sous_titre": "L'ancien scénariste star de Rockstar explore ses idées dans ses projets récents",
+    "points": [
+      {
+        "titre": "Un départ au tout début",
+        "texte": "Dan Houser a quitté Rockstar Games aux prémices du développement de GTA VI pour fonder sa propre structure, Absurd Ventures."
+      },
+      {
+        "titre": "Deux mondes ouverts prévus",
+        "texte": "Sa nouvelle entreprise a pour objectif de concevoir deux jeux en monde ouvert, tout en développant d'abord ses univers sur d'autres supports."
+      },
+      {
+        "titre": "Des projets narratifs variés",
+        "texte": "À travers le comic American Caper ou la fiction audio A Better Paradise, l'auteur continue de déployer son style cynique et ses thèmes fétiches."
+      }
+    ],
+    "a_retenir": "Même sans Dan Houser à l'écriture de GTA VI, son ton singulier perdure désormais chez Absurd Ventures",
+    "voix": {
+      "couverture": "Dan Houser a quitté Rockstar avant GTA VI, mais son style continue de vivre",
+      "points": [
+        "L'ancien scénariste phare du studio est parti au tout début du projet GTA VI",
+        "Avec son équipe chez Absurd Ventures, il prépare à terme deux nouveaux jeux en monde ouvert",
+        "En attendant, ses bandes dessinées et fictions audio comme American Caper dévoilent ses thèmes favoris"
+      ],
+      "retenir": "L'empreinte du scénariste de Red Dead Redemption 2 continue d'exister ailleurs"
+    },
+    "prononciation": {
+      "Dan Houser": "Danne Haouzeur",
+      "Absurd Ventures": "Abeceurde Vèntchoureuz",
+      "American Caper": "Amèrikane Képeur",
+      "Red Dead Redemption": "Rèd Dèd Ridèmpechonne"
+    },
+    "legende": "Pendant plus de deux décennies, Dan Houser a façonné l'identité narrative des plus grands succès de Rockstar, de GTA à Red Dead Redemption 2. Parti au tout début du chantier de GTA VI, le cofondateur a ensuite monté son propre studio, baptisé Absurd Ventures.\n\nLe plan de sa nouvelle structure prévoit à terme deux productions en monde ouvert. Pour l'heure, l'auteur partage ses récits et ses obsessions d'anticipation via des formats dérivés, comme la bande dessinée American Caper ou la série audio A Better Paradise.\n\nPenses-tu que son écriture manquera à GTA VI ?\n\nSources : PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #danhouser #gtavi #rockstargames #absurdventures #reddeadredemption2 #openworld",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/"
+      }
+    ],
+    "score_tri": 1.0,
+    "creneau": "gta6",
+    "redige_le": "2026-12-05T17:05:03+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.4,
+    "voix_off": true,
+    "video": "data/videos/4098caa94faa.mp4",
+    "telegram": {
+      "message_id": 592,
+      "envoye_le": "2026-12-05T17:13:49+00:00"
+    }
+  },
+  {
+    "sujet_id": "5c3585544a7d",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Encore quatre-vingt-dix-neuf détails fous dans GTA VI",
+    "sous_titre": "IGN dévoile une nouvelle liste de détails cachés incroyables dans le jeu de Rockstar",
+    "points": [
+      {
+        "titre": "Des fins alternatives au prologue",
+        "texte": "Échouer en fuyant la police lors du prologue déclenche une cinématique où Lucia finit dans une ambulance."
+      },
+      {
+        "titre": "Des interactions météo poussées",
+        "texte": "Les pneus créent des remous dans les flaques et l'eau des arroseurs ruisselle sur les véhicules garés."
+      },
+      {
+        "titre": "Une physique de l'eau ultra réaliste",
+        "texte": "Tirer sur un réservoir d'eau fait jaillir le liquide plus vite près de la base sous l'effet de la pression."
+      }
+    ],
+    "a_retenir": "GTA VI continue de surprendre avec un niveau de détails et de réalisme jamais vu dans le jeu vidéo.",
+    "voix": {
+      "couverture": "Encore quatre-vingt-dix-neuf détails incroyables viennent d'être découverts dans GTA VI.",
+      "points": [
+        "Échouer dans le prologue change la fin de la séquence avec une ambulance.",
+        "La météo et les arroseurs interagissent directement avec les véhicules.",
+        "La pression de l'eau change selon l'endroit où tu tires sur un réservoir."
+      ],
+      "retenir": "Le niveau de réalisme du jeu de Rockstar repousse toutes les limites."
+    },
+    "prononciation": {},
+    "legende": "Les découvertes continuent autour de GTA VI ! IGN vient de publier une nouvelle liste de quatre-vingt-dix-neuf détails bluffants cachés dans le monde ouvert de Rockstar.\n\nOn y apprend par exemple que rater une mission du prologue change la fin de la séquence, ou que la physique de l'eau réagit au moindre impact de balle. Des effets de lumière sous l'eau aux flaques générées par la pluie, le travail sur l'immersion est colossal.\n\nEt toi, tu as repéré des détails fous en jouant ?\n\nSources : IGN\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #PS5 #XboxSeriesX #PC #OpenWorld #Actualite",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6"
+      }
+    ],
+    "score_tri": 0.88,
+    "creneau": "gta6",
+    "redige_le": "2026-12-05T17:13:55+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.4,
+    "voix_off": true,
+    "video": "data/videos/5c3585544a7d.mp4",
+    "telegram": {
+      "message_id": 594,
+      "envoye_le": "2026-12-05T17:20:51+00:00"
+    }
+  },
+  {
+    "sujet_id": "581bb33f0ed2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Pourquoi Rockstar craignait cette mission de GTA VI",
+    "sous_titre": "Les développeurs racontent les coulisses d'une séquence sans armes au début du jeu",
+    "points": [
+      {
+        "titre": "Une pause sans violence",
+        "texte": "Dès le début du jeu, Lucia sort de prison et Jason l'emmène dans un bar, le Rusty Anchor, pour lui présenter ses amis sans aucun coup de feu."
+      },
+      {
+        "titre": "Des activités décalées",
+        "texte": "Tu peux y boire, danser, écouter de la musique, discuter, sauver un lézard avec un chapeau ou t'isoler dans les toilettes."
+      },
+      {
+        "titre": "La pression pour Rockstar",
+        "texte": "Rob Nelson, patron de Rockstar North, confie au Washington Post qu'il était stressé de rendre cette tranche de vie prenante sans fusillade."
+      },
+      {
+        "titre": "L'héritage de Red Dead 2",
+        "texte": "Après les moments calmes du camp dans Red Dead Redemption 2, le studio a voulu pousser ces détails pour rendre la soirée crédible."
+      }
+    ],
+    "a_retenir": "Rockstar mise sur des moments calmes et intimes pour faire briller l'histoire de GTA VI",
+    "voix": {
+      "couverture": "Rockstar a eu très peur pour cette mission sans armes dans GTA VI.",
+      "points": [
+        "Au début du jeu, Jason emmène Lucia dans un bar pour lui présenter ses amis.",
+        "Sur place, tu peux danser, écouter un concert ou sauver un lézard avec un chapeau.",
+        "Le patron du studio Rob Nelson avoue qu'il était stressé de rendre cette scène divertissante.",
+        "L'idée était d'enrichir le côté intimiste déjà exploré dans le camp de Red Dead Redemption 2."
+      ],
+      "retenir": "GTA VI veut marquer les esprits autant par ses fusillades que ses moments calmes."
+    },
+    "prononciation": {
+      "Rob Nelson": "Robe Nelsone",
+      "Red Dead Redemption 2": "Rèd Dèd Rédèmpechone deux"
+    },
+    "legende": "Dans GTA VI, tu ne passeras pas tout ton temps à vider des chargeurs.\n\nRob Nelson, co-responsable du développement chez Rockstar North, a confié au Washington Post que l'équipe était particulièrement anxieuse autour d'une mission du tout début de l'histoire. Après sa sortie de prison, Lucia suit Jason dans un bar miteux pour faire la connaissance de sa bande.\n\nUne mission sans braquage où tu peux simplement boire un verre, danser ou même secourir un lézard qui porte un chapeau. Rockstar voulait reproduire la magie des moments de pause de Red Dead Redemption 2 pour approfondir la relation du duo.\n\nEt toi, tu apprécies ce genre de mission calme dans un monde ouvert ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #rockstarnorth #lucia #jason #reddeadredemption2 #openworld",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/"
+      }
+    ],
+    "score_tri": 0.78,
+    "creneau": "gta6",
+    "redige_le": "2026-12-05T17:13:55+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.4,
+    "voix_off": true,
+    "video": "data/videos/581bb33f0ed2.mp4",
+    "telegram": {
+      "message_id": 596,
+      "envoye_le": "2026-12-05T17:20:53+00:00"
+    }
+  },
+  {
+    "sujet_id": "3ab766ed20c3",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "GTA VI : 100 missions et 5 chapitres pour l'histoire",
+    "sous_titre": "Polygon dévoile des détails sur la campagne scénarisée et les braquages du jeu",
+    "points": [
+      {
+        "titre": "Cent missions au total",
+        "texte": "Selon Polygon, la campagne de GTA VI compterait 100 missions d'histoire découpées en 5 chapitres construits comme des saisons de série."
+      },
+      {
+        "titre": "Le braquage de l'aéroport",
+        "texte": "Le chapitre 4 culminerait avec le casse de l'aéroport VCIA, préparé en parallèle par Jason et Lucia face à des culturistes criminels."
+      },
+      {
+        "titre": "Jason en petite tenue",
+        "texte": "Dans la mission Afternoon Delight, Jason pourrait monter sur scène en sous-vêtements façon danseur pour faire diversion pendant un vol."
+      }
+    ],
+    "a_retenir": "Une campagne dense qui promet d'alterner entre braquages sous haute tension et missions totalement loufoques",
+    "voix": {
+      "couverture": "La campagne de GTA VI proposerait cent missions réparties sur cinq chapitres.",
+      "points": [
+        "Selon Polygon, Jason et Lucia traverseraient une histoire construite comme cinq saisons de série télévisée.",
+        "Le chapitre quatre mettrait en scène un braquage géant à l aéroport VCIA préparé en parallèle.",
+        "Une mission permettrait même à Jason de monter sur scène en sous vêtements pour faire diversion."
+      ],
+      "retenir": "Une aventure qui alternerait entre tensions extrêmes et séquences totalement déjantées."
+    },
+    "prononciation": {
+      "Polygon": "Poligone",
+      "Jason": "Djéysonne"
+    },
+    "legende": "Cent missions scénarisées réparties sur cinq grands chapitres : voilà ce que réserverait l'histoire de GTA VI selon un article de Polygon.\n\nLe récit suivrait Jason Duval et Lucia qui cherchent à amasser assez d'argent pour fuir la ville. Chaque chapitre monterait en tension, avec notamment un casse d'envergure à l'aéroport VCIA où Lucia doit doubler des culturistes criminels pendant les préparatifs.\n\nLe jeu alternerait entre scènes explosives et situations absurdes. Dans une mission, Jason pourrait même finir en sous-vêtements sur une scène de bar pour faire diversion pendant un braquage.\n\nTu préfères les missions de braquage sous haute tension ou les délires absurdes ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #JasonDuval #LuciaGTA #PlayStation5 #XboxSeriesX #MondeOuvert",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-best-missions-ranked/"
+      }
+    ],
+    "score_tri": 0.78,
+    "creneau": "gta6",
+    "redige_le": "2026-12-05T17:13:55+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.7,
+    "voix_off": true,
+    "video": "data/videos/3ab766ed20c3.mp4",
+    "telegram": {
+      "message_id": 598,
+      "envoye_le": "2026-12-05T17:20:56+00:00"
+    }
   }
 ]

@@ -196,5 +196,322 @@
     ],
     "propose_le": "2026-12-05T09:38:38+00:00",
     "creneau": "actu"
+  },
+  {
+    "signature": [
+      "6",
+      "development",
+      "france",
+      "gta",
+      "preserved",
+      "rockstar"
+    ],
+    "titre": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+    "score": 1.87,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T15:53:48+00:00",
+    "mots_cles": [
+      "development",
+      "preserved",
+      "france",
+      "rockstar",
+      "6",
+      "gta"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+        "lien": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
+        "resume": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
+        "publie_le": "2026-12-05T15:53:48+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 development archives will be preserved at the National Library of France",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
+        "resume": "Victor Hugo, Albert Camus, and Rockstar walk into a bar",
+        "publie_le": "2026-12-04T20:07:24+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T17:05:03+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "000",
+      "15",
+      "6",
+      "actor",
+      "brian",
+      "emmy",
+      "gta",
+      "lines",
+      "recorded",
+      "root",
+      "says",
+      "stephen",
+      "voice",
+      "winning"
+    ],
+    "titre": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+    "score": 1.75,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "IGN"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T14:46:05+00:00",
+    "mots_cles": [
+      "actor",
+      "voice",
+      "emmy",
+      "stephen",
+      "winning",
+      "15",
+      "brian",
+      "lines"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+        "resume": "\"It's lots of different scenarios\"",
+        "publie_le": "2026-12-05T14:46:05+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+        "lien": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+        "resume": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
+        "publie_le": "2026-12-05T00:06:34+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T17:05:03+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "american",
+      "answer",
+      "caper",
+      "comics",
+      "dan",
+      "gta",
+      "houser",
+      "lead",
+      "left",
+      "lives",
+      "offers",
+      "pandemic",
+      "possible",
+      "right",
+      "rockstar",
+      "sensibility",
+      "tackled",
+      "writer"
+    ],
+    "titre": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+    "score": 1.0,
+    "nb_sources": 1,
+    "sources": [
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T17:00:00+00:00",
+    "mots_cles": [
+      "sensibility",
+      "american",
+      "tackled",
+      "comics",
+      "lead",
+      "lives",
+      "caper",
+      "dan"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+        "resume": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
+        "publie_le": "2026-12-05T17:00:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T17:05:03+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "99",
+      "another",
+      "astonishing",
+      "attention",
+      "avalanche",
+      "detail",
+      "details",
+      "dive",
+      "examples",
+      "finalised",
+      "gta",
+      "immediately",
+      "incredible",
+      "moment",
+      "provided"
+    ],
+    "titre": "Another 99 Incredible Details in GTA 6",
+    "score": 0.88,
+    "nb_sources": 1,
+    "sources": [
+      "IGN"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T15:00:00+00:00",
+    "mots_cles": [
+      "immediately",
+      "incredible",
+      "details",
+      "finalised",
+      "another",
+      "dive",
+      "99",
+      "moment"
+    ],
+    "articles": [
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Another 99 Incredible Details in GTA 6",
+        "lien": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+        "resume": "The moment we finalised our first dive into GTA 6’s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
+        "publie_le": "2026-12-05T15:00:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T17:13:55+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "1",
+      "6",
+      "chapter",
+      "devs",
+      "entertaining",
+      "figure",
+      "gta",
+      "life",
+      "mission",
+      "nervous",
+      "slice",
+      "something"
+    ],
+    "titre": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission",
+    "score": 0.78,
+    "nb_sources": 1,
+    "sources": [
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T12:49:18+00:00",
+    "mots_cles": [
+      "slice",
+      "something",
+      "figure",
+      "life",
+      "entertaining",
+      "devs",
+      "nervous",
+      "1"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/",
+        "resume": "\"You've got to figure out something entertaining to do\"",
+        "publie_le": "2026-12-05T12:49:18+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T17:13:55+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "100",
+      "5",
+      "6",
+      "best",
+      "features",
+      "gta",
+      "missions",
+      "ranked",
+      "story",
+      "thrilling"
+    ],
+    "titre": "The 5 Best GTA 6 Story Missions, Ranked",
+    "score": 0.78,
+    "nb_sources": 1,
+    "sources": [
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T13:00:19+00:00",
+    "mots_cles": [
+      "story",
+      "features",
+      "thrilling",
+      "ranked",
+      "5",
+      "100",
+      "missions",
+      "best"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "The 5 Best GTA 6 Story Missions, Ranked",
+        "lien": "https://www.polygon.com/gta-6-best-missions-ranked/",
+        "resume": "Grand Theft Auto 6 features 100 thrilling story missions. These are the best of the best.",
+        "publie_le": "2026-12-05T13:00:19+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T17:13:55+00:00",
+    "creneau": "gta6"
   }
 ]
