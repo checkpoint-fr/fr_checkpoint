@@ -513,5 +513,110 @@
     ],
     "propose_le": "2026-12-05T17:13:55+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "awards",
+      "iron",
+      "man",
+      "marvel",
+      "report"
+    ],
+    "titre": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+    "score": 1.57,
+    "nb_sources": 2,
+    "sources": [
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T14:37:32+00:00",
+    "mots_cles": [
+      "iron",
+      "report",
+      "marvel",
+      "man",
+      "awards"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Iron Man Shows What Can Get A Game Reveal Kicked Out Of The Game Awards",
+        "lien": "https://www.polygon.com/iron-man-not-in-game-awards/",
+        "resume": "Leaks can spoil a trailer's chances of being shown during The Game Awards, according to a new report about Marvel's Iron Man from EA",
+        "publie_le": "2026-12-05T14:37:32+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+        "lien": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+        "resume": "A report from Bloomberg suggests the debut trailer for EA’s Iron Man was originally intended to air at The Game Awards next week but was removed from the event’s programming after a gameplay leak surfaced in August.",
+        "publie_le": "2026-12-04T21:34:32+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T18:46:19+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "3",
+      "admits",
+      "crusader",
+      "director",
+      "events",
+      "kings",
+      "quality",
+      "standards",
+      "using"
+    ],
+    "titre": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+    "score": 1.41,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-05T12:39:45+00:00",
+    "mots_cles": [
+      "admits",
+      "kings",
+      "crusader",
+      "standards",
+      "quality",
+      "events",
+      "using",
+      "director"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
+        "lien": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
+        "resume": "\"My personal taste in writing is very close to how AI sounds.\"",
+        "publie_le": "2026-12-05T12:39:45+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+        "lien": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+        "resume": "Crusader Kings 3 's Silk and Silver update recently went live with some events that were written using AI, which sparked backlash from the acclaimed strategy game's playerbase. Game director Alexander Oltner has now said the scenes in question were handled by him, they're being removed, and the studio is making sure future updates are reviewed by several developers. Read more",
+        "publie_le": "2026-12-04T20:08:50+00:00"
+      }
+    ],
+    "propose_le": "2026-12-05T18:46:19+00:00",
+    "creneau": "actu_soir"
   }
 ]

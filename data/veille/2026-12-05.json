@@ -1,5 +1,71 @@
 [
   {
+    "id": "81b9a357c3f94f63",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "15 RPG Masterpieces You Need To Play At Least Once Before You Die",
+    "lien": "https://www.polygon.com/best-must-play-rpgs-ever/",
+    "resume": "The best RPGs of all time are essential for well-rounded gaming knowledge. Here are the 15 RPGs you need to play at least once.",
+    "publie_le": "2026-12-05T18:40:04+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
+  },
+  {
+    "id": "0302e5f2cb16307b",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Prime Video's Lord of the Rings Series Just Crossed an Unforgivable Line",
+    "lien": "https://www.polygon.com/lotr-lord-of-the-rings-the-rings-of-power-season-3-finale-gandalf-resurrection/",
+    "resume": "The Rings of Power season 3 finale takes its Peter Jackson homages too far with a Lord of the Rings Easter egg that undercuts a pivotal scene.",
+    "publie_le": "2026-12-05T18:00:18+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
+  },
+  {
+    "id": "5b2e88d7091cdbf6",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
+    "lien": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
+    "resume": "Unfinished recipe.",
+    "publie_le": "2026-12-05T18:00:00+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
+  },
+  {
+    "id": "ad0992c781edb646",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
+    "lien": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
+    "resume": "This is like the burning of the Library of Alexandria, to me.",
+    "publie_le": "2026-12-05T18:00:00+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
+  },
+  {
+    "id": "1bcf38178c7198dd",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
+    "lien": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+    "resume": "This is going on my cozy gaming bingo card for next year.",
+    "publie_le": "2026-12-05T17:35:00+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
+  },
+  {
+    "id": "035a8b017a7acbb0",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist",
+    "lien": "https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026/",
+    "resume": "Wholesome Games more than delivered with its latest showcase. We picked 10 of the best games you need to watch.",
+    "publie_le": "2026-12-05T17:30:19+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
+  },
+  {
     "id": "34b4a41e5a009d4e",
     "source": "ActuGaming",
     "type": "presse",
@@ -42,6 +108,28 @@
     "resume": "Nos moddeurs ont du talent et notre héros du jour se prénomme Ethan7648 : il vient de proposer un mod pour la version PC de Cyberpunk 2077, rajoutant Capri dans l'esprit du protagoniste. La chose est particulièrement bien faite et mérite clairement le coup d'œil.",
     "publie_le": "2026-12-05T16:48:00+00:00",
     "collecte_le": "2026-12-05T17:04:57+00:00"
+  },
+  {
+    "id": "9edd8c6e9b5a443b",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+    "lien": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+    "resume": "Epic Games has revealed Fortnite Infinite, a new era for its massively popular multiplayer game that will bring some of the biggest gameplay changes it's seen in years later today.",
+    "publie_le": "2026-12-05T16:45:54+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
+  },
+  {
+    "id": "aa678d70d7a588ec",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Censurée sur Switch 2, cette pépite de 2025 revient en force : pourquoi il faut jouer à Dispatch",
+    "lien": "https://www.jeuxvideo.com/news/2118840/censuree-sur-switch-2-cette-pepite-de-2025-revient-en-force-pourquoi-il-faut-jouer-a-dispatch.htm",
+    "resume": "Plongée dans une polémique inattendue lors de son arrivée chez Nintendo, l'une des plus belles surprises narratives de 2025 prépare une nouvelle offensive dès la semaine prochaine. Entre un correctif plein d'autodérision et un modèle économique rare sur smartphone, cette comédie de super-héros n'a clairement...",
+    "publie_le": "2026-12-05T16:15:09+00:00",
+    "collecte_le": "2026-12-05T18:46:13+00:00"
   },
   {
     "id": "fbd20f1204d118b3",

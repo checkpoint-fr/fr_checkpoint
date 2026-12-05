@@ -513,5 +513,129 @@
       "message_id": 598,
       "envoye_le": "2026-12-05T17:20:56+00:00"
     }
+  },
+  {
+    "sujet_id": "1948d9f0ae24",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Iron Man privé des Game Awards à cause d'une fuite",
+    "sous_titre": "Selon Bloomberg, le premier trailer devait être présenté sur scène avant qu'une fuite ne change les plans",
+    "points": [
+      {
+        "titre": "Dévoilé avec une semaine d'avance",
+        "texte": "Prévue pour la cérémonie des Game Awards, la première bande-annonce du jeu d'EA Motive a finalement été diffusée plus tôt que prévu."
+      },
+      {
+        "titre": "Une fuite de gameplay en cause",
+        "texte": "D'après les révélations de Bloomberg, une fuite vidéo survenue en août dernier a contraint l'éditeur à revoir complètement sa stratégie marketing."
+      },
+      {
+        "titre": "Écarté ou départ volontaire ?",
+        "texte": "L'enquête ne précise pas si Geoff Keighley a recalé le jeu du programme officiel ou si EA a préféré se retirer d'un commun accord."
+      },
+      {
+        "titre": "Du gameplay en janvier 2027",
+        "texte": "Une démonstration de gameplay plus poussée est promise pour janvier 2027, avant une sortie sur PS5, Xbox Series et PC la même année."
+      }
+    ],
+    "a_retenir": "Les fuites continuent de bouleverser les plans des éditeurs pour les grandes cérémonies",
+    "voix": {
+      "couverture": "Pourquoi Iron Man a été privé des Game Awards ?",
+      "points": [
+        "Prévu pour la cérémonie, le premier aperçu a été lâché une semaine plus tôt.",
+        "Selon Bloomberg, une fuite de gameplay a poussé EA à revoir toute sa stratégie.",
+        "Reste à savoir si Geoff Keighley a rejeté la vidéo ou si EA s'est retiré.",
+        "Une présentation de gameplay est désormais calée pour janvier deux mille vingt-sept."
+      ],
+      "retenir": "Les fuites peuvent gâcher des mois de préparation pour les créateurs."
+    },
+    "prononciation": {
+      "Iron Man": "Aïeurne Manne",
+      "Bloomberg": "Bloumebeurg",
+      "Geoff Keighley": "Djeff Kili"
+    },
+    "legende": "Tu te demandais pourquoi la première bande-annonce de Marvel's Iron Man est sortie sans prévenir ? Voici l'explication.\n\nD'après le journaliste Jason Schreier de Bloomberg, EA et Motive Studios devaient à l'origine révéler leur projet en direct lors des Game Awards. Mais une fuite de gameplay diffusée en août dernier a forcé l'éditeur à modifier ses plans et à avancer son calendrier d'une semaine.\n\nImpossible en revanche de savoir si l'organisation du show a évincé le jeu ou si EA s'est retiré de son propre chef. Une nouvelle démonstration de gameplay est désormais attendue en janvier 2027, pour une sortie dans la foulée sur PC et consoles de salon.\n\nTu préfères découvrir les annonces pendant les grands salons ou directement sur les réseaux ?\n\nSources : Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming #marvelsironman #ironman #eamotive #electronicarts #thegameawards #ps5 #xboxseries #actionaventure",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/iron-man-not-in-game-awards/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
+      }
+    ],
+    "score_tri": 1.57,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-05T18:46:19+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.0,
+    "voix_off": true,
+    "video": "data/videos/1948d9f0ae24.mp4",
+    "telegram": {
+      "message_id": 603,
+      "envoye_le": "2026-12-05T18:51:35+00:00"
+    }
+  },
+  {
+    "sujet_id": "66231ba2c94c",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Crusader Kings 3 a utilisé une IA et ça passe mal",
+    "sous_titre": "Le directeur du jeu avoue avoir généré des textes pour le dernier DLC",
+    "points": [
+      {
+        "titre": "Des soupçons confirmés",
+        "texte": "Des joueurs de l'extension Silk & Silver ont vite repéré un style typique de chatbot dans certains textes. Le directeur de Crusader Kings 3 a fini par tout avouer."
+      },
+      {
+        "titre": "Pas de relecture interne",
+        "texte": "Alexander Oltner a conçu ces événements avec l'aide d'une IA. En tant que directeur, sa validation était finale : personne d'autre n'a donc relu ses écrits."
+      },
+      {
+        "titre": "Réécriture totale avant Noël",
+        "texte": "Jugeant le résultat bien en dessous des standards du jeu, le studio retire ces textes. D'autres concepteurs vont les réécrire de zéro avant les fêtes."
+      }
+    ],
+    "a_retenir": "Paradox promet qu'aucun contenu ne sortira plus sans vérification humaine par plusieurs développeurs.",
+    "voix": {
+      "couverture": "Le directeur de Crusader Kings 3 avoue avoir utilisé une IA pour son DLC.",
+      "points": [
+        "Des joueurs ont repéré des tournures bizarres générées par un robot conversationnel dans l'extension Silk & Silver.",
+        "Le directeur a utilisé l'outil seul et a validé ses textes sans faire de relecture interne.",
+        "Ces scènes vont être retirées et réécrites par d'autres concepteurs avant Noël."
+      ],
+      "retenir": "Le studio promet de verrouiller ses processus pour que tout soit vérifié à l'avenir."
+    },
+    "prononciation": {
+      "Crusader Kings": "Crouzédieur Kingz",
+      "Silk & Silver": "Silke ande Silveur"
+    },
+    "legende": "L'intelligence artificielle s'est invitée en douce dans Crusader Kings 3, et les joueurs s'en sont vite aperçus 🤖\n\nSur le forum de Paradox, le directeur du jeu Alexander Oltner a reconnu avoir utilisé des outils d'IA pour imaginer et formuler certains événements du DLC Silk & Silver. Problème : en tant que responsable, son approbation finale a court-circuité la relecture habituelle par d'autres collègues.\n\nRésultat, des scènes jugées très en dessous des standards habituels ont atterri directement en jeu. Oltner endosse l'entière responsabilité de cette erreur : les textes concernés vont être supprimés et entièrement réécrits par d'autres développeurs d'ici Noël ✍️\n\nTu tolères l'utilisation de l'IA pour écrire des quêtes ou des dialogues dans tes jeux ?\n\nSources : PC Gamer, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #crusaderkings3 #crusaderkings #paradoxinteractive #strategie #pcgaming #steam",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
+      }
+    ],
+    "score_tri": 1.41,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-05T18:46:19+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.4,
+    "voix_off": true,
+    "video": "data/videos/66231ba2c94c.mp4",
+    "telegram": {
+      "message_id": 605,
+      "envoye_le": "2026-12-05T18:51:38+00:00"
+    }
   }
 ]
