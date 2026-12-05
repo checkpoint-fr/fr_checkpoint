@@ -1,0 +1,165 @@
+[
+  {
+    "sujet_id": "4ddfca2c8864",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Le créateur de PUBG ferme son studio en secret",
+    "sous_titre": "PlayerUnknown Productions a déposé le bilan cet été après l'échec de ses projets démesurés",
+    "points": [
+      {
+        "titre": "Une faillite passée sous silence",
+        "texte": "Selon un document officiel néerlandais repéré par Kotaku, PlayerUnknown Productions a déposé le bilan le 18 août, après avoir cessé ses activités."
+      },
+      {
+        "titre": "Des projets trop gigantesques",
+        "texte": "Brendan Greene voulait créer un monde virtuel de la taille d'une planète avec Project Artemis. Le chantier n'était complété qu'à 30 % lors de la faillite."
+      },
+      {
+        "titre": "L'échec commercial de Prologue",
+        "texte": "Lancé en accès anticipé en 2025, Prologue: Go Wayback n'a pas trouvé son public. Le jeu a reçu son ultime mise à jour en juin et est devenu gratuit sur Steam."
+      }
+    ],
+    "a_retenir": "Sans nouveaux investisseurs, les projets titanesques du père du battle royale moderne s'arrêtent net.",
+    "voix": {
+      "couverture": "Le studio fondé par le créateur de PUBG a fermé ses portes en silence.",
+      "points": [
+        "Un document officiel néerlandais révèle que PlayerUnknown Productions a fait faillite le dix-huit août.",
+        "Son projet fou Artemis, un monde virtuel à l'échelle d'une vraie planète, n'était fini qu'à trente pour cent.",
+        "Son jeu de survie Prologue n'a pas trouvé son public et avait fini par devenir gratuit en juin."
+      ],
+      "retenir": "Faute de financements, les immenses ambitions de Brendan Greene s'arrêtent donc brutalement ici."
+    },
+    "prononciation": {
+      "Brendan Greene": "Brendane Grine",
+      "PlayerUnknown Productions": "Pléyeur An-none Prodeukcheunze",
+      "Artemis": "Artémiss"
+    },
+    "legende": "Clap de fin brutal pour Brendan Greene. Le créateur de PUBG avait fondé PlayerUnknown Productions en 2021 avec des ambitions monumentales, mais l'aventure s'est terminée dans le plus grand des calmes.\n\nD'après un document administratif néerlandais, le studio a déposé le bilan le 18 août dernier. L'équipe cherchait de nouveaux financements depuis le début de l'année 2025, sans succès. Son jeu d'orientation et de survie Prologue: Go Wayback s'était mal vendu avant de passer gratuit cet été, tandis que le projet fou Artemis, censé générer une planète entière, n'était terminé qu'à 30 %.\n\nTu avais testé son projet Prologue sur Steam ?\n\nSources : PC Gamer, GamesRadar, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #PUBG #PlayerUnknown #BrendanGreene #Steam #JeuxPC #Survie #BattleRoyale",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/battle-royale/pubg-creators-studio-apparently-bankrupt-2-months-after-making-its-survival-game-free-on-steam-amid-internal-restructuring/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy"
+      }
+    ],
+    "score_tri": 1.55,
+    "creneau": "actu",
+    "redige_le": "2026-12-05T09:38:39+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.2,
+    "voix_off": true,
+    "video": "data/videos/4ddfca2c8864.mp4",
+    "telegram": {
+      "message_id": 580,
+      "envoye_le": "2026-12-05T09:39:44+00:00"
+    }
+  },
+  {
+    "sujet_id": "56c1714cc6bb",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Genshin Impact dévoile sa version 7.3",
+    "sous_titre": "L'Archon Cryo Anastasya et Danica rejoignent enfin l'aventure sur Teyvat",
+    "points": [
+      {
+        "titre": "L'Archon Cryo devient jouable",
+        "texte": "Anastasya combat à l'arc mais peut invoquer une lance. Elle combine les rôles de DPS et de soutien offensif hors terrain."
+      },
+      {
+        "titre": "Danica en soutien Electro",
+        "texte": "Cette héroïne armée d'une claymore réduit les résistances Cryo et Electro des ennemis, tout en fournissant un bouclier."
+      },
+      {
+        "titre": "Le calendrier des bannières",
+        "texte": "Les deux héroïnes inédites arrivent en première phase. La seconde partie verra le retour de Nicole et Varka selon ActuGaming."
+      },
+      {
+        "titre": "Des événements variés",
+        "texte": "Noelle sera au cœur de la fête principale à Natlan. Un jeu d'observation 3D à Fontaine et de l'autochess complètent le patch."
+      }
+    ],
+    "a_retenir": "Une mise à jour charnière qui introduit enfin l'Archon Cryo et prépare un affrontement divin majeur.",
+    "voix": {
+      "couverture": "Genshin Impact frappe fort avec la présentation complète de sa version 7.3.",
+      "points": [
+        "L'Archon Cryo Anastasya arrive enfin, maniant l'arc et une lance dévastatrice.",
+        "Danica débarque aussi avec sa claymore Electro pour protéger l'équipe et affaiblir les ennemis.",
+        "Ces deux nouveautés occupent la première bannière, avant les retours attendus de Nicole et Varka.",
+        "Le programme s'étoffe avec des mini-jeux à Natlan et un défi inédit à Fontaine."
+      ],
+      "retenir": "Ce patch marque un vrai tournant dans l'histoire de Teyvat."
+    },
+    "prononciation": {
+      "Danica": "Danika",
+      "claymore": "klémôr"
+    },
+    "legende": "Hoyoverse a officialisé tous les détails de la version 7.3 de Genshin Impact.\n\nLe point culminant du patch reste l'arrivée d'Anastasya, l'Archon Cryo tant attendue. Capable d'alterner entre l'arc et la lance, elle s'annonce redoutable, épaulée par Danica, une nouvelle épéiste à deux mains Electro.\n\nEntre la nouvelle quête d'Archon et les festivités centrées sur Noelle à Natlan, les joueurs auront fort à faire.\n\nTu as économisé assez de primo-gemmes pour invoquer Anastasya ?\n\nSources : ActuGaming, Polygon, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #genshinimpact #hoyoverse #anastasya #danica #teyvat #rpg #gacha",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/genshin-impact-tout-ce-quil-faut-savoir-sur-la-version-7-3-du-jeu-archon-cryo-danica-839132/"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/genshin-impact-version-7-3-livestream-code-redeem/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/rpg/genshin-impact-codes-7-3-livestream/"
+      }
+    ],
+    "score_tri": 1.19,
+    "creneau": "actu",
+    "redige_le": "2026-12-05T09:38:39+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 33.5,
+    "voix_off": true,
+    "video": "data/videos/56c1714cc6bb.mp4",
+    "telegram": {
+      "message_id": 582,
+      "envoye_le": "2026-12-05T09:39:46+00:00"
+    }
+  },
+  {
+    "sujet_id": "8ae35f5f29f3",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "",
+    "sous_titre": "",
+    "points": [],
+    "a_retenir": "",
+    "voix": {
+      "couverture": "",
+      "points": [],
+      "retenir": ""
+    },
+    "prononciation": {},
+    "legende": "\n\nSources : Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along"
+      }
+    ],
+    "score_tri": 1.1,
+    "creneau": "actu",
+    "redige_le": "2026-12-05T09:38:39+00:00",
+    "alertes": []
+  }
+]
