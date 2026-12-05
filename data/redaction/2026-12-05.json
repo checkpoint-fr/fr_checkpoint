@@ -227,7 +227,7 @@
   },
   {
     "sujet_id": "7a42519a7646",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "15 000 lignes de dialogue enregistrées pour un seul perso de GTA VI",
@@ -288,7 +288,8 @@
     "telegram": {
       "message_id": 590,
       "envoye_le": "2026-12-05T17:13:47+00:00"
-    }
+    },
+    "decide_le": "2026-12-05T19:30:15+00:00"
   },
   {
     "sujet_id": "4098caa94faa",
