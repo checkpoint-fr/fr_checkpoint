@@ -60,7 +60,7 @@
   },
   {
     "sujet_id": "b36d962a798c",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La carte de GTA VI va évoluer après la sortie",
@@ -111,7 +111,8 @@
     "telegram": {
       "message_id": 615,
       "envoye_le": "2026-12-06T17:12:41+00:00"
-    }
+    },
+    "decide_le": "2026-12-06T18:59:58+00:00"
   },
   {
     "sujet_id": "4cabba2a1aa8",
