@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "6c5bbecd8a2b",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Dans GTA VI, tu pourras rater des missions sans recommencer",
@@ -55,7 +55,8 @@
     "telegram": {
       "message_id": 613,
       "envoye_le": "2026-12-06T17:12:38+00:00"
-    }
+    },
+    "decide_le": "2026-12-06T18:59:52+00:00"
   },
   {
     "sujet_id": "b36d962a798c",
