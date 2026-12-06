@@ -233,7 +233,7 @@
   },
   {
     "sujet_id": "4c56ef19b8aa",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Bethesda invite un fan malade à tester The Elder Scrolls 6",
@@ -290,6 +290,11 @@
       "message_id": 624,
       "envoye_le": "2026-12-06T18:49:44+00:00"
     },
-    "decide_le": "2026-12-06T19:01:07+00:00"
+    "decide_le": "2026-12-06T19:01:07+00:00",
+    "instagram": {
+      "media_id": "17910768786671887",
+      "lien": "https://www.instagram.com/reel/DgnqcqLzqQq/",
+      "publie_le": "2026-12-06T20:01:15+00:00"
+    }
   }
 ]
