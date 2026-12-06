@@ -60,7 +60,7 @@
   },
   {
     "sujet_id": "b36d962a798c",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La carte de GTA VI va évoluer après la sortie",
@@ -112,11 +112,16 @@
       "message_id": 615,
       "envoye_le": "2026-12-06T17:12:41+00:00"
     },
-    "decide_le": "2026-12-06T18:59:58+00:00"
+    "decide_le": "2026-12-06T18:59:58+00:00",
+    "instagram": {
+      "media_id": "18117683015140384",
+      "lien": "https://www.instagram.com/reel/DgnjiHWznP2/",
+      "publie_le": "2026-12-06T19:00:48+00:00"
+    }
   },
   {
     "sujet_id": "4cabba2a1aa8",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI va pousser le réalisme physique encore plus loin",
@@ -164,7 +169,8 @@
     "telegram": {
       "message_id": 617,
       "envoye_le": "2026-12-06T17:12:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-06T19:00:02+00:00"
   },
   {
     "sujet_id": "4f70a25e1abf",
