@@ -162,5 +162,114 @@
     ],
     "propose_le": "2026-12-06T17:03:36+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "2019",
+      "battle",
+      "delisted",
+      "fighting",
+      "grid",
+      "power",
+      "rangers"
+    ],
+    "titre": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+    "score": 1.87,
+    "nb_sources": 2,
+    "sources": [
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-06T17:37:51+00:00",
+    "mots_cles": [
+      "rangers",
+      "2019",
+      "power",
+      "delisted",
+      "grid",
+      "fighting",
+      "battle"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+        "lien": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
+        "resume": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
+        "publie_le": "2026-12-06T17:37:51+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+        "lien": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+        "resume": "Developer nWay has announced its 2019 fighting game, Power Rangers: Battle for the Grid, will be delisted across all platforms, with online support set to end later this month.",
+        "publie_le": "2026-12-06T17:03:42+00:00"
+      }
+    ],
+    "propose_le": "2026-12-06T18:45:31+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "6",
+      "bethesda",
+      "elder",
+      "fan",
+      "ill",
+      "play",
+      "scrolls",
+      "sentinel",
+      "terminally"
+    ],
+    "titre": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+    "score": 1.58,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-06T14:37:29+00:00",
+    "mots_cles": [
+      "fan",
+      "sentinel",
+      "ill",
+      "scrolls",
+      "bethesda",
+      "elder",
+      "terminally",
+      "6"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Bethesda Gives Terminally Ill Fan A Chance To Play The Elder Scrolls 6 Early",
+        "lien": "https://www.polygon.com/elder-scrolls-6-fan-plays-early/",
+        "resume": "That fan who got to play The Elder Scrolls 6: Sentinel early says Bethesda 'really take pride in and love the stuff they’re making'",
+        "publie_le": "2026-12-06T14:37:29+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Bethesda flew a terminally ill fan out to play The Elder Scrolls 6: Sentinel for the first time",
+        "lien": "https://www.gamesradar.com/games/the-elder-scrolls/bethesda-flew-a-terminally-ill-fan-out-to-play-the-elder-scrolls-6-sentinel-unbelievable-people-that-deeply-care-about-the-game-theyre-making/",
+        "resume": "\"It was an amazing experience\"",
+        "publie_le": "2026-12-06T12:02:08+00:00"
+      }
+    ],
+    "propose_le": "2026-12-06T18:45:31+00:00",
+    "creneau": "actu_soir"
   }
 ]

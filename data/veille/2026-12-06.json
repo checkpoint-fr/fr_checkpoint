@@ -1,5 +1,71 @@
 [
   {
+    "id": "70f24d8659ceeafc",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+    "lien": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+    "resume": "Neat.",
+    "publie_le": "2026-12-06T18:27:58+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
+    "id": "9e8eb33c4a2d64c2",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
+    "lien": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+    "resume": "Whenever I see Forager I think, \"oh, the main guy from Fez jumped ship, did he?\" I'm being reductive here to be sure, especially because the former is a neat puzzler and the latter is a Zelda and Stardew Valley inspired idle game about wracking up resources to grow your base. And now the game is jumping from the second to the third dimension with Forager: Kingdoms, an incremental city-builder…",
+    "publie_le": "2026-12-06T18:10:30+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
+    "id": "c29fb526093323f0",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
+    "lien": "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/",
+    "resume": "Star Trek: Insurrection is streaming free on Pluto TV. Here's why this underrated TNG movie deserves another look.",
+    "publie_le": "2026-12-06T18:00:19+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
+    "id": "a8213a5dd44a13bd",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "What's your go-to cosy gaming soundtrack for the winter months?",
+    "lien": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+    "resume": "The cold demands nostalgic videogame music.",
+    "publie_le": "2026-12-06T18:00:00+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
+    "id": "09d189ed51ea7094",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+    "lien": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
+    "resume": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
+    "publie_le": "2026-12-06T17:37:51+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
+    "id": "e25a313a25c9ec33",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+    "lien": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+    "resume": "Developer nWay has announced its 2019 fighting game, Power Rangers: Battle for the Grid, will be delisted across all platforms, with online support set to end later this month.",
+    "publie_le": "2026-12-06T17:03:42+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
     "id": "35886dbd7b0594bb",
     "source": "Rock Paper Shotgun",
     "type": "presse",
@@ -22,6 +88,17 @@
     "collecte_le": "2026-12-06T17:03:28+00:00"
   },
   {
+    "id": "1f31243d332272a4",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+    "lien": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+    "resume": "\"It just had this weird thing of: you get an experience every time you play a game, a story every time you play a game.\"",
+    "publie_le": "2026-12-06T17:00:00+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
     "id": "d58552bacf0e0037",
     "source": "Polygon",
     "type": "presse",
@@ -33,6 +110,28 @@
     "collecte_le": "2026-12-06T17:03:28+00:00"
   },
   {
+    "id": "b55ba0e7ccaed53c",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Zombie Robber Torride GTA 6 : Où trouver cette moto unique ?",
+    "lien": "https://www.jeuxvideo.com/news/2118959/zombie-robber-torride-gta-6-ou-trouver-cette-moto-unique.htm",
+    "resume": "Découvrez l'emplacement de la Zombie Robber Torride dans GTA VI, l'excellente moto chopper dans l'une de ses variantes uniques. Comme d'habitude, il faudra viser l'une des opérations illégales de la carte et plus précisément l'un des camps du Final Chapter.",
+    "publie_le": "2026-12-06T16:15:07+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
+    "id": "578b5b7b5e9f3755",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "PS5 : des milliers de joueurs scandalisés par la nouvelle pratique commerciale de Sony avec sa console",
+    "lien": "https://www.jeuxvideo.com/news/2118810/ps5-des-milliers-de-joueurs-scandalises-par-la-nouvelle-pratique-commerciale-de-sony-avec-sa-console.htm",
+    "resume": "Face à l'épuisement total des stocks de consoles neuves et à l'explosion des tarifs des composants, Sony vient de lancer une initiative inédite sur sa boutique officielle américaine : les précommandes de PS5... reconditionnées.",
+    "publie_le": "2026-12-06T16:15:07+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
+  },
+  {
     "id": "9ab10c9c23e039d5",
     "source": "Gamekult",
     "type": "presse",
@@ -42,6 +141,17 @@
     "resume": "C'est à l'occasion d'un entretien accordé à Kotaku que Stephen Donkin, vice-président du design chez Rockstar, est revenu sur la longévité de GTA 6 : oui, Rockstar a anticipé la chose. La carte est prévue pour être évolutive et d'ailleurs, il y a peut-être déjà quelques indices çà et là.",
     "publie_le": "2026-12-06T16:10:00+00:00",
     "collecte_le": "2026-12-06T17:03:28+00:00"
+  },
+  {
+    "id": "b8830d664c5e4ba3",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Pâtisserie violette DLC The Keepsake Sea : comment préparer ce dessert 4 étoiles ?",
+    "lien": "https://www.jeuxvideo.com/news/2118922/patisserie-violette-dlc-the-keepsake-sea-comment-preparer-ce-dessert-4-etoiles.htm",
+    "resume": "Si vous avez besoin de préparer la Pâtisserie violette du DLC The Keepsake Sea de Disney Dreamlight Valley pour vos villageois mais que vous ne connaissez pas la recette, pas de panique ! On vous détaille ci-dessous tout la marche à suivre pour la préparer, de la liste des ingrédients à comment les trouver.",
+    "publie_le": "2026-12-06T16:00:07+00:00",
+    "collecte_le": "2026-12-06T18:45:24+00:00"
   },
   {
     "id": "d8b54a651edae23f",
