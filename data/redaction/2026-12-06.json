@@ -174,7 +174,7 @@
   },
   {
     "sujet_id": "4f70a25e1abf",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "C'est la fin pour Power Rangers Battle for the Grid",
@@ -228,7 +228,8 @@
     "telegram": {
       "message_id": 622,
       "envoye_le": "2026-12-06T18:49:41+00:00"
-    }
+    },
+    "decide_le": "2026-12-06T19:01:12+00:00"
   },
   {
     "sujet_id": "4c56ef19b8aa",
