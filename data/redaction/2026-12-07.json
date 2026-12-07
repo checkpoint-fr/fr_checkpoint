@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "876fed616b2e",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Du nouveau contenu arrive dans Fire Emblem Fortune's Weave",
@@ -56,6 +56,11 @@
       "message_id": 630,
       "envoye_le": "2026-12-07T09:32:41+00:00"
     },
-    "decide_le": "2026-12-07T11:09:44+00:00"
+    "decide_le": "2026-12-07T11:09:44+00:00",
+    "instagram": {
+      "media_id": "18272495905307011",
+      "lien": "https://www.instagram.com/reel/DgpU6wrhj5h/",
+      "publie_le": "2026-12-07T11:31:29+00:00"
+    }
   }
 ]
