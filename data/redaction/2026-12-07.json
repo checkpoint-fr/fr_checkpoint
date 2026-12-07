@@ -245,7 +245,7 @@
   },
   {
     "sujet_id": "557587a6b84b",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La prochaine BlizzCon aura lieu en 2028",
@@ -314,7 +314,8 @@
     "telegram": {
       "message_id": 644,
       "envoye_le": "2026-12-07T18:49:47+00:00"
-    }
+    },
+    "decide_le": "2026-12-07T19:47:43+00:00"
   },
   {
     "sujet_id": "79144ab12cf0",
