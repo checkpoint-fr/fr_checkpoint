@@ -1,48 +1,5 @@
 [
   {
-    "date": "2026-12-03T18:45:43+00:00",
-    "titre": "Geoff Keighley teases a Witcher appearance at The Game Awards",
-    "mots": [
-      "4",
-      "appearance",
-      "awards",
-      "geoff",
-      "keighley",
-      "projekt",
-      "red",
-      "witcher"
-    ]
-  },
-  {
-    "date": "2026-12-03T18:45:43+00:00",
-    "titre": "Activision Officially Reveals New Halo Development Studio Taking Over Franchise",
-    "mots": [
-      "activision",
-      "cod",
-      "development",
-      "halo",
-      "lead",
-      "next",
-      "reveals",
-      "studio"
-    ]
-  },
-  {
-    "date": "2026-12-03T18:45:43+00:00",
-    "titre": "Resident Evil Requiem Developer Officially Gives Fans a Much-Needed DLC Update",
-    "mots": [
-      "dlc",
-      "evil",
-      "news",
-      "proceeding",
-      "producer",
-      "requiem",
-      "resident",
-      "says",
-      "smoothly"
-    ]
-  },
-  {
     "date": "2026-12-04T09:53:10+00:00",
     "titre": "Inspiré de The Last of Us, des vétérans de The Witcher 3 et Cyberpunk 2077 présentent Perfect Hosts, leur nouveau jeu prometteur",
     "mots": [
@@ -486,6 +443,17 @@
       "scrolls",
       "sentinel",
       "terminally"
+    ]
+  },
+  {
+    "date": "2026-12-07T09:30:51+00:00",
+    "titre": "Le deuxième DLC de Fire Emblem: Fortune’s Weave arrivera ce 16 décembre accompagné par une mise à jour gratuite",
+    "mots": [
+      "emblem",
+      "fire",
+      "fortune",
+      "gratuite",
+      "weave"
     ]
   }
 ]

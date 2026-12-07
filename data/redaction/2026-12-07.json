@@ -1,0 +1,60 @@
+[
+  {
+    "sujet_id": "876fed616b2e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Du nouveau contenu arrive dans Fire Emblem Fortune's Weave",
+    "sous_titre": "Nintendo et Intelligent Systems préparent une mise à jour gratuite et un DLC pour le 16 décembre.",
+    "points": [
+      {
+        "titre": "Le deuxième DLC payant",
+        "texte": "Dès le 16 décembre, le Season Pass permettra de recruter trois dieux : Aurora, Smyrnos et Jurah, pour combattre Balor. Quatre costumes seront aussi inclus."
+      },
+      {
+        "titre": "La mise à jour gratuite 1.2.0",
+        "texte": "Disponible le même jour, elle permettra enfin de jouer avec Anna après avoir rempli des conditions précises. Quatre accessoires du jeu mobile Shadows débarquent aussi."
+      },
+      {
+        "titre": "Personnalisation et interface",
+        "texte": "L'option Change Look fera son arrivée pour modifier librement les tenues des personnages. L'interface sera aussi améliorée pour rendre les combats plus lisibles."
+      }
+    ],
+    "a_retenir": "Un DLC narratif complet est également attendu pour courant 2027.",
+    "voix": {
+      "couverture": "Du nouveau contenu arrive très bientôt dans Fire Emblem Fortune's Weave",
+      "points": [
+        "Le deuxième DLC payant permettra de recruter trois puissants dieux dès le seize décembre.",
+        "La mise à jour gratuite un point deux zéro ajoutera enfin le personnage d'Anna au casting.",
+        "Tu pourras aussi changer l'apparence de tes héros et profiter d'une interface plus claire."
+      ],
+      "retenir": "Un DLC narratif est également prévu pour l'année prochaine."
+    },
+    "prononciation": {
+      "Fire Emblem Fortune's Weave": "Faïre Emblem Fortounes Wiv"
+    },
+    "legende": "Du grand contenu se prépare pour le RPG tactique de Nintendo et Intelligent Systems.\n\nLe 16 décembre, le deuxième DLC du Season Pass ajoutera trois alliés divins ainsi que quatre nouveaux costumes. Mais ce n'est pas tout, puisque la mise à jour gratuite 1.2.0 pointera le bout de son nez le même jour. Elle permettra de recruter la célèbre marchande Anna et d'enfin modifier l'apparence de tes personnages grâce à l'option Change Look.\n\nEt toi, tu as déjà terminé le jeu ou tu vas replonger avec ces nouveautés ?\n\nSources : ActuGaming, Gameblog\n\n#checkpointfr #jeuxvideo #gaming #FireEmblem #FireEmblemFortunesWeave #Nintendo #IntelligentSystems #NintendoSwitch #RPG #TacticalRPG",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/le-deuxieme-dlc-de-fire-emblem-fortunes-weave-arrivera-ce-16-decembre-accompagne-par-une-mise-a-jour-gratuite-840605/"
+      },
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/fire-emblem-fortunes-weave-mise-a-jour-120-annonce-728313?utm_source=RSS"
+      }
+    ],
+    "score_tri": 1.99,
+    "creneau": "actu",
+    "redige_le": "2026-12-07T09:30:51+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.4,
+    "voix_off": true,
+    "video": "data/videos/876fed616b2e.mp4",
+    "telegram": {
+      "message_id": 630,
+      "envoye_le": "2026-12-07T09:32:41+00:00"
+    }
+  }
+]
