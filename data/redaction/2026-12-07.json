@@ -62,5 +62,177 @@
       "lien": "https://www.instagram.com/reel/DgpU6wrhj5h/",
       "publie_le": "2026-12-07T11:31:29+00:00"
     }
+  },
+  {
+    "sujet_id": "55c28df3324f",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Sunset : le point de non‑retour de GTA VI",
+    "sous_titre": "Après le VCIA Takedown, la mission Sunset clôt le chapitre 4",
+    "points": [
+      {
+        "titre": "Déclenchement",
+        "texte": "Le mission s'ouvre en récupérant un mot sur le Y Hotel à Washington Beach."
+      },
+      {
+        "titre": "Point de non‑retour",
+        "texte": "Sunset pousse l’histoire dans le chapitre 5 ; termine‑le seulement après tes quêtes annexes."
+      },
+      {
+        "titre": "Raul et la trahison",
+        "texte": "Sur la houseboat, Raul blessé révèle que Valentina l’a vendu à Méndez et que le disque dur est chez Andrea."
+      },
+      {
+        "titre": "Conseil",
+        "texte": "Si tu veux finir le chapitre 4, fais tes activités avant de lire la note."
+      }
+    ],
+    "a_retenir": "Sunset marque la fin du chapitre 4 : termine tes side‑quests avant d’y plonger.",
+    "voix": {
+      "couverture": "Sunset, le point de non‑retour qui clôt le chapitre 4 de GTA VI",
+      "points": [
+        "Rends‑toi au Y Hotel à Washington Beach pour récupérer le mot qui lance la mission.",
+        "Une fois le mot lu, l’histoire bascule immédiatement dans le chapitre 5, alors que le quartier reste ouvert.",
+        "Sur la houseboat, Raul blessé te raconte la trahison de Valentina et indique que le disque dur est chez Andrea.",
+        "Finis tes quêtes annexes avant de déclencher Sunset si tu veux profiter du dernier temps du chapitre 4."
+      ],
+      "retenir": "Sunset marque la fin du chapitre 4 : fais tes side‑quests avant de plonger"
+    },
+    "prononciation": {
+      "Washington Beach": "Ouachington Bich",
+      "Y Hotel": "Why Hôtel"
+    },
+    "legende": "Tu viens de finir le VCIA Takedown et tu te demandes comment passer à la suite ? La mission Sunset est le dernier grand défi du chapitre 4 de GTA VI.\n\nElle débute dès que tu récupères le mot au Y Hotel de Washington Beach. Une fois le message lu, le scénario bascule immédiatement vers le chapitre 5, alors que le reste du quartier reste ouvert. Si tu veux finir les activités annexes, assure‑toi de les boucler avant de déclencher Sunset.\n\nSur la houseboat, tu découvres Raul grièvement blessé, qui te révèle la trahison de Valentina et l’emplacement du disque dur chez Andrea. Un vrai rebondissement qui pousse à préparer tes prochains coups.\nEt toi, tu déclencheras Sunset dès le premier appel ou tu profiteras du dernier temps du chapitre 4 ?\n\nSources : VGC\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #PlayStation5 #XboxSeriesX #ActionAdventure #OpenWorld",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/guide/gta-6-sunset-walkthrough-psa-for-gta-6-chapter-4-point-of-no-return/"
+      }
+    ],
+    "score_tri": 0.98,
+    "creneau": "gta6",
+    "redige_le": "2026-12-07T17:00:21+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 34.6,
+    "voix_off": true,
+    "video": "data/videos/55c28df3324f.mp4",
+    "telegram": {
+      "message_id": 635,
+      "envoye_le": "2026-12-07T17:06:42+00:00"
+    }
+  },
+  {
+    "sujet_id": "89d4f119704c",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Replay de décembre : GTA VI à l’honneur",
+    "sous_titre": "Le concours de clips GamesRadar met GTA VI sous les projecteurs tout le mois",
+    "points": [
+      {
+        "titre": "Thème du mois : GTA VI",
+        "texte": "GamesRadar+ Replay consacre tout décembre à GTA VI, le seul jeu que l’on voit en ce moment."
+      },
+      {
+        "titre": "Soumets tes meilleurs clips",
+        "texte": "Tu peux envoyer tes moments forts sur PC, PS5, Xbox Series X ou Switch 2 via le gros bouton orange."
+      },
+      {
+        "titre": "Gagne deux bons d’achat Amazon",
+        "texte": "Deux gagnants repartiront chacun avec un bon Amazon de 250 £ ou $, choisis par l’équipe à la fin du mois."
+      },
+      {
+        "titre": "Le concours est ouvert à tous",
+        "texte": "Il suffit d’avoir 16 ans et d’accepter les conditions, tes vidéos seront partagées sur le site et les réseaux."
+      }
+    ],
+    "a_retenir": "Partage ton meilleur GTA VI et repars peut‑être avec un bon Amazon 250 £/$.",
+    "voix": {
+      "couverture": "Ce mois-ci, c’est GTA VI qui domine le Replay de GamesRadar.",
+      "points": [
+        "Le thème de décembre est entièrement dédié à GTA VI.",
+        "Tu peux envoyer tes meilleurs clips depuis PC, PS5, Xbox ou Switch.",
+        "Deux bons Amazon de 250 £ ou $ seront attribués aux gagnants.",
+        "Le concours est ouvert à tous les joueurs de 16 ans et plus."
+      ],
+      "retenir": "Partage ton meilleur GTA VI et repars peut‑être avec un bon Amazon 250 £/$. "
+    },
+    "prononciation": {},
+    "legende": "Envie de voir tes moments GTA VI briller ? 🎮📹🎁\nGamesRadar+ a choisi GTA VI comme thème du mois de décembre pour son concours Replay. Tous les joueurs sont invités à envoyer leurs clips les plus drôles, impressionnants ou WTF.\nQue tu joues sur PC, PS5, Xbox Series X ou Switch 2, il suffit de cliquer sur le gros bouton orange, accepter les conditions (16 ans minimum) et soumettre ta vidéo. Deux bons Amazon de 250 £/ $ seront attribués aux meilleures sélections à la fin du mois.\nQuel sera ton clip gagnant ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #GamesRadar #Replay #Amazon #OpenWorld #ClipContest",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/replays-december-theme-is-gta-6-because-no-one-is-playing-anything-else-send-your-clips-in-for-a-chance-to-win-two-gbp-usd250-amazon-vouchers/"
+      }
+    ],
+    "score_tri": 0.97,
+    "creneau": "gta6",
+    "redige_le": "2026-12-07T17:00:21+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.9,
+    "voix_off": true,
+    "video": "data/videos/89d4f119704c.mp4",
+    "telegram": {
+      "message_id": 637,
+      "envoye_le": "2026-12-07T17:06:44+00:00"
+    }
+  },
+  {
+    "sujet_id": "00bdeb6df11c",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La tenue de Michael Jackson dans GTA VI",
+    "sous_titre": "Découvre comment reproduire le style Smooth Criminal du roi de la pop en jeu",
+    "points": [
+      {
+        "titre": "Les boutiques de Vice City",
+        "texte": "Rends-toi d'abord dans les boutiques Nola et This/That Liberty City situées dans le quartier de Decor District."
+      },
+      {
+        "titre": "La coupe de cheveux",
+        "texte": "Passe ensuite par le coiffeur Onyx Salon, toujours dans le Decor District, pour changer de coiffure."
+      },
+      {
+        "titre": "Le chapeau iconique",
+        "texte": "Il faut éliminer un membre du gang Guardia Brothers pour lui voler son chapeau blanc et finaliser le look."
+      }
+    ],
+    "a_retenir": "Il ne manque plus que des cravates pour parfaire le tout",
+    "voix": {
+      "couverture": "Tu peux recréer la tenue de Michael Jackson dans GTA VI",
+      "points": [
+        "Visite les boutiques Nola et This/That Liberty City dans le Decor District",
+        "Passe chez le coiffeur Onyx Salon pour changer de coupe",
+        "Vole le chapeau blanc d'un membre du gang Guardia Brothers pour finir"
+      ],
+      "retenir": "Il ne manque plus que les cravates pour parfaire ce look"
+    },
+    "prononciation": {
+      "Smooth Criminal": "Smouze Krimineul",
+      "Michael Jackson": "Maïcol Jakson"
+    },
+    "legende": "Tu veux recréer la célèbre tenue du clip Smooth Criminal dans GTA VI ? C'est tout à fait possible ! Des boutiques de Vice City jusqu'au chapeau à piquer à un gang, voici comment imiter le roi de la pop en jeu. Un détail sympa qui montre la variété des looks disponibles. Et toi, tu vas tester cette tenue en jeu ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTA #RockstarGames #ViceCity #PlayStation #Xbox #ActualiteGaming",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/07/gta-6-une-reference-au-clip-smooth-criminal-de-michael-jackson-voici-comme-faire-la-tenue/"
+      }
+    ],
+    "score_tri": 0.95,
+    "creneau": "gta6",
+    "redige_le": "2026-12-07T17:00:21+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.2,
+    "voix_off": true,
+    "video": "data/videos/00bdeb6df11c.mp4",
+    "telegram": {
+      "message_id": 639,
+      "envoye_le": "2026-12-07T17:06:46+00:00"
+    }
   }
 ]
