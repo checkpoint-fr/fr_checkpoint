@@ -65,7 +65,7 @@
   },
   {
     "sujet_id": "55c28df3324f",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Sunset : le point de non‑retour de GTA VI",
@@ -121,7 +121,8 @@
     "telegram": {
       "message_id": 635,
       "envoye_le": "2026-12-07T17:06:42+00:00"
-    }
+    },
+    "decide_le": "2026-12-07T18:07:16+00:00"
   },
   {
     "sujet_id": "89d4f119704c",
