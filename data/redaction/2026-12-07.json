@@ -319,7 +319,7 @@
   },
   {
     "sujet_id": "79144ab12cf0",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Epic Games mise tout sur l'intelligence artificielle",
@@ -380,7 +380,8 @@
     "telegram": {
       "message_id": 646,
       "envoye_le": "2026-12-07T18:49:49+00:00"
-    }
+    },
+    "decide_le": "2026-12-07T19:47:51+00:00"
   },
   {
     "sujet_id": "652ed8dcedc7",
