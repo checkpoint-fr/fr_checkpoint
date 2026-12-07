@@ -1,5 +1,401 @@
 [
   {
+    "id": "888b111a6ca2eb93",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Nintendo Officially Reveals Major Switch 2 Holiday Sale",
+    "lien": "https://www.polygon.com/nintendo-switch-2-sports-resort-bundle/",
+    "resume": "Nintendo just revealed a discount on the Switch 2 Sports Resort bundle as well as a rare sale on its first-party games.",
+    "publie_le": "2026-12-07T18:41:10+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "474fe89a66ac0e8f",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "BG3 Is the 'Perfect' D&D Experience, WOTC Boss Says. He's Completely Wrong",
+    "lien": "https://www.polygon.com/baldurs-gate-3-perfect-dnd-replacement-wizards-of-the-coast/",
+    "resume": "'Baldur's Gate 3' is a fantastic game, but the perfect Dungeons & Dragons experience it is not.",
+    "publie_le": "2026-12-07T18:30:18+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "ea430e3c0fc5aa33",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Inside accessory creep: How hardware makers' dreams of \"owning the desk\" produced heaps of peculiar PC kit",
+    "lien": "https://www.rockpapershotgun.com/inside-accessory-creep-how-hardware-makers-dreams-of-owning-the-desk-produced-heaps-of-peculiar-pc-kit",
+    "resume": "PC peripherals that give you a pile of extra accessories are bad, actually. Read more",
+    "publie_le": "2026-12-07T18:30:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "a850a0cf1489dfc2",
+    "source": "Xbox Wire",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "Blizzard Announces BlizzCon 2028",
+    "lien": "https://news.xbox.com/en-us/2026/12/07/blizzard-announces-blizzcon-2028/",
+    "resume": "The post Blizzard Announces BlizzCon 2028 appeared first on XBOX Wire .",
+    "publie_le": "2026-12-07T18:30:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "429e3c4eb8b14539",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "AMD expects to sell less RAM to people next year: \"That's going to free up more memory for server\"",
+    "lien": "https://www.gamesradar.com/games/amd-chief-suggests-its-good-fewer-people-can-afford-ram-because-thats-going-to-free-up-more-memory-for-server-and-ai-work/",
+    "resume": "Fewer people owning PCs is good, actually",
+    "publie_le": "2026-12-07T18:29:50+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "a8b7c8779b3b2430",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "All meditation spot locations in GTA 6",
+    "lien": "https://www.polygon.com/gta-6-all-meditation-spot-location/",
+    "resume": "Here's you learn where you can find all meditation spots in GTA 6, how to meditate, and the prerequisites to complete the meditation log",
+    "publie_le": "2026-12-07T18:22:11+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "74fead22c8334fe2",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Where to get tree sap in Petit Planet",
+    "lien": "https://www.polygon.com/petit-planet-tree-sap-locations-how-to-get/",
+    "resume": "Here's the best way to gather tree sap in Petit Planet",
+    "publie_le": "2026-12-07T18:12:17+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "c53e0e53485b6c49",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 Starting From Zero walkthrough",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-starting-from-zero-walkthrough/",
+    "resume": "Here's how to complete Starting From Zero, the final mission GTA 6 Chapter 4",
+    "publie_le": "2026-12-07T18:03:43+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "d794041624fb2072",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "BlizzCon Officially Returns in 2028, Blizzard Confirms",
+    "lien": "https://www.polygon.com/blizzcon-2028-dates-blizzard-entertainment/",
+    "resume": "BlizzCon 2028 is now officially on the books, Blizzard Entertainment has announced, with new Blizzard Showcase events confirmed for 2027.",
+    "publie_le": "2026-12-07T18:02:31+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "fe7a859468c2b23a",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Blizzard confirms BlizzCon will return to California in 2028",
+    "lien": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/",
+    "resume": "BlizzCon is skipping 2027; Two major games were announced during the 2026 event",
+    "publie_le": "2026-12-07T18:00:14+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "b9aaf1d129e94543",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Blizzard donne son bilan chiffré de fin d’année et les dates de sa prochaine BlizzCon",
+    "lien": "https://www.journaldugeek.com/2026/12/07/blizzard-donne-son-bilan-chiffre-de-fin-dannee-et-les-dates-de-sa-prochaine-blizzcon/",
+    "resume": "Blizzard boucle son année avec son traditionnel bilan chiffré. Il y a beaucoup de stats rigolotes dedans, et une date pour la prochaine BlizzCon.",
+    "publie_le": "2026-12-07T18:00:05+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "d870746bbd392193",
+    "source": "PlayStation Blog",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "PlayStation Store: November 2026’s top downloads",
+    "lien": "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/",
+    "resume": "It’s time to see which PS5, PS4, PS VR2, and free-to-play games topped last month’s download charts. In November, Grand Theft Auto VI led the PS5 charts in the U.S. and EU. Meanwhile, Call of Duty Warzone rose to the top of the free-to-play charts. Check out the full listings below. What titles are you […]",
+    "publie_le": "2026-12-07T18:00:04+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "cdd11c4b37b82eff",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Tournez manette - Cairn : Un premier DLC gratuit déjà bien généreux",
+    "lien": "https://www.gamekult.com/actualite/cairn-un-premier-dlc-gratuit-deja-bien-genereux-3050873356.html",
+    "resume": "Avec On the Trail, Cairn nous fait ressortir notre équipement d’escalade le temps de quelques heures. Et si la tension du Mont Kami n’est pas de la partie, le plaisir de la grimpe est toujours là.",
+    "publie_le": "2026-12-07T18:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "62a85966e5b5789e",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+    "lien": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+    "resume": "There'll be no BlizzCon event in 2027, Blizzard has revealed. The next Blizzard fan convention will skip a year and return in 2028 on the weekend of 18th-19th November. Read more",
+    "publie_le": "2026-12-07T18:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "6e17713776cacdfa",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Mass Effect 3 veterans: \"We underestimated how attached people would become to the characters\"",
+    "lien": "https://www.gamesradar.com/games/mass-effect/quote-of-the-day-from-mass-effect-3-veterans-we-underestimated-how-attached-people-would-become-to-the-characters/",
+    "resume": "Casey Hudson says the Citadel DLC came as a surprise",
+    "publie_le": "2026-12-07T18:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "1a6a3b29205067dd",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The 25 Best Games of 2026",
+    "lien": "https://www.gamesradar.com/games/gamesradar-goty-the-25-best-games-of-2026/",
+    "resume": "In a year once again packed with fantastic games, here are the very best",
+    "publie_le": "2026-12-07T18:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "4579d7eaa7696b87",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "BlizzCon 2028 dates confirmed as Blizzard sets stage for more Diablo 5 and World of Warcraft news",
+    "lien": "https://www.gamesradar.com/games/blizzcon-2028-dates-confirmed-as-blizzard-sets-the-stage-for-more-diablo-5-and-world-of-warcraft-news/",
+    "resume": "Keeping up with the a two-year schedule, it seems",
+    "publie_le": "2026-12-07T18:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "6862f1aec97b01d6",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Year in Review: The Best of 2026",
+    "lien": "https://www.gamesradar.com/games/year-in-review-the-best-of-2026/",
+    "resume": "Our annual celebration of what made this year great, featuring exclusive interviews and features, is here",
+    "publie_le": "2026-12-07T18:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "334db8e5b1b87cac",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "\"We don't consider ourselves to be the masters of anything\": GTA 6's Rob Nelson on building lived-in open worlds",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/we-dont-consider-ourselves-to-be-the-masters-of-anything-gta-6s-rob-nelson-on-building-lived-in-open-worlds/",
+    "resume": "Year in Review 2026 | \"We feel the pressure of development just like any other team would\"",
+    "publie_le": "2026-12-07T18:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "4dd57066832253d3",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Nintendo’s Most Neglected Game of 2026 Just Became a Must-Play",
+    "lien": "https://www.polygon.com/pictonico-volume-3-impressions/",
+    "resume": "Nintendo's Pictonico! just got a fresh update, giving the neglected mobile game the boost it needed.",
+    "publie_le": "2026-12-07T17:59:34+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "2a26ac181f195508",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Gen-AI \"may have been used\" in EA's Iron Man, the game's confusing Steam disclosure says",
+    "lien": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man",
+    "resume": "UPDATE 07/12/2026 18:40pm: EA has seemingly scrubbed any mention of generative AI from Iron Man's Steam page. Original Story: EA appears to be uncertain about whether generative AI was involved in the making of Marvel's Iron Man, according to a vague Steam disclosure that says the controversial tech \"may have been used.\" EA Motive's superhero romp got a proper gameplay reveal last week , showing…",
+    "publie_le": "2026-12-07T17:57:40+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "becc90eab42d4a3c",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Marvel's Iron Man Steam AI disclosure suggests EA doesn't know if or where it used AI",
+    "lien": "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used/",
+    "resume": "Thank you, EA",
+    "publie_le": "2026-12-07T17:43:11+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "66d061bbfa2921ea",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Should you take steroids in the GTA 6 Making Gainz mission?",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steroids-making-gainz/",
+    "resume": "Nate offers Lucia steroids, but are there are drawbacks to taking them?",
+    "publie_le": "2026-12-07T17:40:28+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "9dcefeb052aca5a8",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How to become worthy of Mjolnir in Fortnite and use Thor's Hammer",
+    "lien": "https://www.gamesradar.com/games/fortnite/fortnite-mjolnir-thors-hammer/",
+    "resume": "If you're wondering how to get Thor's Hammer in Fortnite, then you need to earn an Infinite Royale first to become an Infinite",
+    "publie_le": "2026-12-07T17:40:01+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "b6e82c3f79797797",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Square Enix's latest Dragon Quest spin-off hits the series' second-highest Steam player peak",
+    "lien": "https://www.gamesradar.com/games/jrpg/square-enixs-latest-dragon-quest-spin-off-hits-the-series-second-highest-steam-player-peak-but-struggles-with-mixed-reviews-over-greedy-dlc-and-short-content/",
+    "resume": "Dragon Quest Monsters: The Withered World is proving popular, but it's not universally loved",
+    "publie_le": "2026-12-07T17:39:12+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "a216720f64f46986",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 3 only started running at a consistent 30fps a month before Rockstar was done with it, lead says",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-3-couldnt-run-at-30fps-until-a-month-before-launch-former-rockstar-lead-says-felt-like-the-game-was-held-together-by-elastic-bands-and-sticky-tape/",
+    "resume": "And all it took was one clever fix",
+    "publie_le": "2026-12-07T17:36:24+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "4984daa400f10ebc",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Windows will finally point the finger at which app's getting in the way of your dead folder deleting frenzy",
+    "lien": "https://www.pcgamer.com/hardware/windows-will-finally-point-the-finger-at-which-apps-getting-in-the-way-of-your-dead-folder-deleting-frenzy/",
+    "resume": "Namin' and shamin' the programs holding you back.",
+    "publie_le": "2026-12-07T17:31:37+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "7492c2d62e031036",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Steve Rogers’ son has a surprising name in Avengers: Doomsday and fans are discussing its meaning",
+    "lien": "https://www.gamesradar.com/entertainment/marvel-movies/the-name-of-steve-rogers-son-in-avengers-doomsday-has-been-revealed-and-marvel-fans-are-discussing-its-connection-to-one-dead-avenger/",
+    "resume": "Natasha Romanoff, anyone?",
+    "publie_le": "2026-12-07T17:31:26+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "7d832c4d4bb558c9",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Test Attack on Titan 3 sur PS5 : jeu trop colossal pour son propre bien ?",
+    "lien": "https://www.journaldugeek.com/test/test-attack-on-titan-3-sur-ps5-jeu-trop-colossal-pour-son-propre-bien/",
+    "resume": "Après une première prise en main plutôt alléchante, on a pu parcourir le vaste monde de L'Attaque des Titans via le nouveau Attack on Titan 3. Un titre ambitieux, complet… peut-être trop !",
+    "publie_le": "2026-12-07T17:30:37+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "a8c204a301352a8b",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "UK government ask for input on how they \"can best support\" game devs, \"including small and independent studios\", as part of freshly launched inquiry",
+    "lien": "https://www.rockpapershotgun.com/uk-government-ask-for-input-on-how-they-can-best-support-game-devs-including-small-and-independent-studios-as-part-of-freshly-launched-inquiry",
+    "resume": "The UK government's Digital, Culture, Media and Sport Committee have decided to see what's up with them there video games. Specifically, they've set up an inquiry looking into how they \"can best support video game producers, including small and independent studios\" so that the industry as a whole can continue contributing to the country's economy and culture. As part of the inquiry, which'll also…",
+    "publie_le": "2026-12-07T17:30:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "faa69acf236cf24a",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Where to find the Bravado Gauntlet Hellfire in GTA 6",
+    "lien": "https://www.polygon.com/gta-6-bravado-gauntlet-hellfire-location-where-to-find-grand-theft-auto/",
+    "resume": "This is a guide explaining where all the locations are that you can find a Bravado Gauntlet Hellfire in GTA 6.",
+    "publie_le": "2026-12-07T17:29:17+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "4eaac63c0e1f551a",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
+    "lien": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+    "resume": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
+    "publie_le": "2026-12-07T17:24:38+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "5ed65aa04cde9226",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Free of D&D rules, Divinity promises more Zelda: Breath of the Wild-esque \"elemental interactions\"",
+    "lien": "https://www.gamesradar.com/games/action-rpg/free-of-baldurs-gate-3s-d-and-d-rules-divinity-promises-more-elemental-interactions-in-a-zelda-breath-of-the-wild-esque-sandbox/",
+    "resume": "Larian is focused on the environment for this RPG",
+    "publie_le": "2026-12-07T17:17:42+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "f3d17b0210cc33c1",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Intel 13th Gen and 14th Gen CPUs confirmed to have yet more issues, this time thankfully not of the chip-killing variety",
+    "lien": "https://www.pcgamer.com/hardware/processors/intel-13th-gen-and-14th-gen-cpus-confirmed-to-have-yet-more-issues-this-time-thankfully-not-of-the-chip-killing-variety/",
+    "resume": "It's a problem with Hyper-Threading, apparently, and there is currently no fix.",
+    "publie_le": "2026-12-07T17:16:56+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "6cfb6495b45498ac",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Game Awards 2026: All Game of the Year Nominees and Predictions",
+    "lien": "https://www.polygon.com/game-of-the-year-goty-game-awards-2026-frontrunners/",
+    "resume": "We rank the contenders for GOTY 2026 at TGAs, including GTA 6 and Zelda: Ocarina of Time",
+    "publie_le": "2026-12-07T17:12:41+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "52e4d1994402ecad",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Gran Turismo 7 : la mise à jour Spec IV arrive le 10 décembre, pendant que Kazunori Yamauchi prépare « un nouveau concept » pour GT8",
+    "lien": "https://www.gamekult.com/actualite/gran-turismo-7-la-mise-a-jour-spec-iv-arrive-le-10-decembre-pendant-que-kazunori-yamauchi-prepare-un-nouveau-concept-pour-gt8-3050873355.html",
+    "resume": "Sony Interactive Entertainment et Polyphony Digital ont profité des finales mondiales des GT World Series à Tokyo pour lever le voile sur la bande-annonce de la deuxième partie de la mise à jour Spec IV, qui sera disponible le 10 décembre dans Gran Turismo 7.",
+    "publie_le": "2026-12-07T17:05:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
     "id": "a07b98e710636f4e",
     "source": "PC Gamer",
     "type": "presse",
@@ -33,6 +429,17 @@
     "collecte_le": "2026-12-07T17:00:15+00:00"
   },
   {
+    "id": "b5a4ef5dad9d94f6",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "LEGO Reveals New Modular Clock Tower Set Featuring a 3D-Printed Timepiece",
+    "lien": "https://www.ign.com/articles/lego-clock-tower-set-announcement-modular-collection-anniversary",
+    "resume": "LEGO has revealed a new Clock Tower set (#11391) that features a 3D-printed mechanical clock and celebrates 20 years of Modular Buildings.",
+    "publie_le": "2026-12-07T16:32:27+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
     "id": "9150465585712052",
     "source": "Gamekult",
     "type": "presse",
@@ -42,6 +449,28 @@
     "resume": "Explorer une mine aux roches colorées au fil de puzzles match-3, ça n'est pas innovant en soi. Toutefois, le studio Rubarb revisite la formule avec de grosses louches d'horreur, de roguelite et de folie Devolver-compatible. Voici Basalt : The Cursed Vein.",
     "publie_le": "2026-12-07T16:32:00+00:00",
     "collecte_le": "2026-12-07T17:00:15+00:00"
+  },
+  {
+    "id": "c845f956d43b14c5",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 : Est-il possible de vendre les montres de collection ?",
+    "lien": "https://www.jeuxvideo.com/news/2119048/gta-6-est-il-possible-de-vendre-les-montres-de-collection.htm",
+    "resume": "En plus des cartes, des fragments de métorite et des trésors de Kenton dans GTA VI, vous tomberez sur de nombreuses montres à collectionner. Dans ce guide, nous verrons quelle est leur utilité et si vous pouvez tout simplement les vendre.",
+    "publie_le": "2026-12-07T16:30:09+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "80c2f4ddd11698e1",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Harry Potter’s New Professor McGonagall Has a Secret Tribute to Maggie Smith Hidden in Her Costume",
+    "lien": "https://www.ign.com/articles/harry-potters-new-professor-mcgonagall-has-a-secret-tribute-to-maggie-smith-hidden-in-her-costume",
+    "resume": "Janet McTeer says her McGonagall costumes in HBO's Harry Potter series include material from a costume Maggie Smith wore in the original films.",
+    "publie_le": "2026-12-07T16:30:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
   },
   {
     "id": "d18eccb972294764",
@@ -99,6 +528,28 @@
     "collecte_le": "2026-12-07T17:00:15+00:00"
   },
   {
+    "id": "41c10efea05ec2d0",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Un moddeur découvre un mode zombie caché dans GTA 6 : voici ce qu'il faut vraiment en attendre",
+    "lien": "https://www.jeuxvideo.com/news/2119025/un-moddeur-decouvre-un-mode-zombie-cache-dans-gta-6-voici-ce-qu-il-faut-vraiment-en-attendre.htm",
+    "resume": "Une vidéo virale d'un moddeur montre Jason et Lucia dans une ville infestée de zombies dans GTA 6. S'agit-il d'une future extension ou d'un mode caché ? Décryptage d'une découverte fascinante qui cache une réalité technique bien différente.",
+    "publie_le": "2026-12-07T16:15:10+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
+    "id": "59c0e76770a81383",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Harry Potter HBO Show Imagines Dolly Parton and Prince as Possible Secret Wizards",
+    "lien": "https://www.ign.com/articles/harry-potter-hbo-show-imagines-dolly-parton-and-prince-as-secret-wizards",
+    "resume": "Harry Potter's HBO series puts Dolly Parton and Prince posters in Diagon Alley, plus a David Bowie bust, Umbro, Lacoste and electric lights at Hogwarts.",
+    "publie_le": "2026-12-07T16:15:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
+  },
+  {
     "id": "3e597727e09006f0",
     "source": "Gameblog",
     "type": "presse",
@@ -141,6 +592,17 @@
     "resume": "Il est possible de reproduire une version GTA de la tenue Smooth Criminal dans le clip de Michael Jackson !",
     "publie_le": "2026-12-07T16:02:11+00:00",
     "collecte_le": "2026-12-07T17:00:15+00:00"
+  },
+  {
+    "id": "749027f7f1f93309",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Cornet de crêpe DLC The Keepsake Sea : comment préparer cette recette 5 étoiles ?",
+    "lien": "https://www.jeuxvideo.com/news/2119093/cornet-de-crepe-dlc-the-keepsake-sea-comment-preparer-cette-recette-5-etoiles.htm",
+    "resume": "Le Cornet de crêpe est une recette exclusive du dernier DLC de Disney Dreamlight Valley, The Keepsake Sea. Elle peut vous être utile pour faire plaisir à vos villageois ou simplement pour la vendre afin de vous faire quelques pièces. Elle requiert cinq ingrédients : si vous ne savez pas lesquels, suivez...",
+    "publie_le": "2026-12-07T16:00:08+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
   },
   {
     "id": "f78f5f55f9db4578",
@@ -196,6 +658,17 @@
     "resume": "Starting this week, creating an account with XBOX is twice as fast. With new sign-in options, getting started is fast and simple. This is just the start of our work and you should expect more improvements in the new year. Eligible adults can now create a new XBOX account using the Apple or Google account […] The post Faster, Simpler Ways to Sign In with XBOX appeared first on XBOX Wire .",
     "publie_le": "2026-12-07T16:00:00+00:00",
     "collecte_le": "2026-12-07T17:00:15+00:00"
+  },
+  {
+    "id": "3ea2658af31f3600",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "HBO’s Harry Potter: 77 Magical Details and Easter Eggs We Spotted on Set",
+    "lien": "https://www.ign.com/articles/hbo-harry-potter-show-set-visit-details",
+    "resume": "Tour HBO’s Harry Potter TV show set at Leavesden Studios with 77 behind-the-scenes details, Easter eggs, and practical effects from Hogwarts to Diagon Alley.",
+    "publie_le": "2026-12-07T16:00:00+00:00",
+    "collecte_le": "2026-12-07T18:45:02+00:00"
   },
   {
     "id": "c82fa7e54ea80d12",

@@ -242,5 +242,211 @@
       "lien": "https://www.instagram.com/reel/DgqE7iwT6iI/",
       "publie_le": "2026-12-07T18:31:09+00:00"
     }
+  },
+  {
+    "sujet_id": "557587a6b84b",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La prochaine BlizzCon aura lieu en 2028",
+    "sous_titre": "Blizzard fait l'impasse sur l'année prochaine mais détaille son planning pour 2027.",
+    "points": [
+      {
+        "titre": "Le retour en 2028",
+        "texte": "L'événement se tiendra les 18 et 19 novembre 2028 au Anaheim Convention Center en Californie."
+      },
+      {
+        "titre": "Pas de salon en 2027",
+        "texte": "Blizzard fera l'impasse l'an prochain pour éviter d'épuiser ses équipes avec un rythme annuel."
+      },
+      {
+        "titre": "Le retour du Blizzard Showcase",
+        "texte": "Des événements en ligne menés par les développeurs rythmeront la première moitié de 2027."
+      },
+      {
+        "titre": "De grands jeux en route",
+        "texte": "Cette pause permettra de préparer la suite pour Diablo 5 et le nouveau jeu StarCraft."
+      }
+    ],
+    "a_retenir": "Il faudra patienter jusqu'en novembre 2028 pour retrouver la BlizzCon en personne.",
+    "voix": {
+      "couverture": "La prochaine BlizzCon est officiellement datée pour deux mille vingt-huit.",
+      "points": [
+        "Le grand salon se tiendra les dix-huit et dix-neuf novembre deux mille vingt-huit en Californie.",
+        "L'événement fait l'impasse sur l'année prochaine pour ne pas épuiser les équipes.",
+        "Des diffusions en ligne nommées Blizzard Showcase sont prévues dès le premier semestre.",
+        "Cela laissera le temps de préparer les gros projets comme Diablo 5."
+      ],
+      "retenir": "Il faudra donc s'armer de patience avant le retour du salon en personne."
+    },
+    "prononciation": {
+      "BlizzCon": "Blizz-Conne",
+      "Blizzard Showcase": "Blizzard Show-causse",
+      "Diablo 5": "Diablo cinq"
+    },
+    "legende": "La célèbre convention de Blizzard prend une pause pour l'année à venir. L'éditeur a officialisé les dates de la prochaine édition qui se déroulera en novembre 2028 en Californie. \n\nPas de panique pour les fans, des diffusions en ligne baptisées Blizzard Showcase sont prévues dès le premier semestre 2027 pour partager les nouveautés de vos licences préférées. \n\nEt toi, tu penses quoi de cette pause de deux ans ?\n\nSources : Polygon, VGC, Eurogamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #blizzard #blizzcon #diablo #starcraft #worldofwarcraft #overwatch #blizzardentertainment",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/blizzcon-2028-dates-blizzard-entertainment/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/blizzcon-2028-dates-confirmed-as-blizzard-sets-the-stage-for-more-diablo-5-and-world-of-warcraft-news/"
+      }
+    ],
+    "score_tri": 3.84,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-07T18:45:08+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.3,
+    "voix_off": true,
+    "video": "data/videos/557587a6b84b.mp4",
+    "telegram": {
+      "message_id": 644,
+      "envoye_le": "2026-12-07T18:49:47+00:00"
+    }
+  },
+  {
+    "sujet_id": "79144ab12cf0",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Epic Games mise tout sur l'intelligence artificielle",
+    "sous_titre": "La nouvelle saison de Fortnite provoque la colère des joueurs suite à des accusations d'utilisation d'IA.",
+    "points": [
+      {
+        "titre": "Une mise à jour sous le feu des critiques",
+        "texte": "Le lancement du week-end a été éclipsé par des soupçons d'utilisation d'IA pour les skins, les décors et la carte."
+      },
+      {
+        "titre": "Des erreurs visuelles relevées par la communauté",
+        "texte": "Les joueurs ont pointé des incohérences flagrantes, comme des doigts fusionnés sur le personnage de Tomatohead."
+      },
+      {
+        "titre": "La réponse sans filtre de Tim Sweeney",
+        "texte": "Le patron d'Epic Games a confirmé que l'entreprise misait tout sur l'IA pour aller plus vite et faire mieux."
+      }
+    ],
+    "a_retenir": "Malgré la grogne des joueurs, Epic Games assume pleinement son recours massif à l'intelligence artificielle.",
+    "voix": {
+      "couverture": "Epic Games mise tout sur l'intelligence artificielle pour Fortnite.",
+      "points": [
+        "Le lancement du week-end a provoqué la colère des joueurs face à des soupçons d'utilisation d'IA.",
+        "Des incohérences visuelles ont été repérées, comme sur les mains du personnage de Tomatohead.",
+        "Le patron Tim Sweeney a confirmé que l'entreprise utilisera l'IA pour aller plus vite."
+      ],
+      "retenir": "Malgré les critiques, Epic Games fonce tête baissée dans l'intelligence artificielle."
+    },
+    "prononciation": {
+      "Fortnite": "Fortnaïte"
+    },
+    "legende": "Epic Games assume ses choix et ça ne plaît pas à tout le monde. Avec le lancement de la nouvelle saison de Fortnite, de nombreux joueurs ont pointé du doigt la présence d'éléments graphiques générés par intelligence artificielle, allant des décors aux skins en passant par des textures bizarres.\n\nFace aux critiques et aux interrogations en interne, le PDG Tim Sweeney a coupé court aux rumeurs sur les réseaux sociaux. Il a confirmé sans détour que l'entreprise misait tout sur cette technologie pour accélérer ses créations.\n\nEt toi, que penses-tu de l'utilisation de l'intelligence artificielle dans les jeux vidéo ?\n\nSources : IGN, ActuGaming, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Fortnite #EpicGames #TimSweeney #BattleRoyale #PC #PS5 #Xbox",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/tim-sweeney-confirme-quepic-games-mise-tout-sur-lia-apres-avoir-bourre-fortnite-delements-generes-via-cette-technologie-840628/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/fortnite/fortnite-lead-says-ai-use-is-being-discussed-internally-following-backlash-to-new-season-but-ceo-tim-sweeney-isnt-having-it-epic-is-all-in-on-ai/"
+      }
+    ],
+    "score_tri": 3.24,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-07T18:45:08+00:00",
+    "alertes": [
+      "point 1 titre : 41/40 car.",
+      "point 2 titre : 48/40 car."
+    ],
+    "defauts_voix": [],
+    "duree": 28.7,
+    "voix_off": true,
+    "video": "data/videos/79144ab12cf0.mp4",
+    "telegram": {
+      "message_id": 646,
+      "envoye_le": "2026-12-07T18:49:49+00:00"
+    }
+  },
+  {
+    "sujet_id": "652ed8dcedc7",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Du neuf dans Star Wars Galactic Racer",
+    "sous_titre": "Le jeu accueille sa toute première mise à jour majeure et un DLC payant.",
+    "points": [
+      {
+        "titre": "Mise à jour Speed Legends gratuite",
+        "texte": "Elle ajoute deux pilotes cultes tout droit sortis de l'Épisode 1 : Clegg Holdfast et Mawhonic."
+      },
+      {
+        "titre": "Du contenu et des salons privés",
+        "texte": "Huit nouveaux scénarios solos débarquent, ainsi que des salons en ligne pouvant accueillir jusqu'à six joueurs."
+      },
+      {
+        "titre": "Véhicules iconiques en DLC",
+        "texte": "Des vaisseaux inspirés de Solo et de la série The Mandalorian sont maintenant disponibles à l'achat."
+      }
+    ],
+    "a_retenir": "Un patch gratuit bien garni et des véhicules cultes pour prolonger les courses.",
+    "voix": {
+      "couverture": "Star Wars Galactic Racer accueille sa toute première mise à jour majeure !",
+      "points": [
+        "La mise à jour Speed Legends gratuite ajoute les pilotes Clegg Holdfast et Mawhonic.",
+        "Huit scénarios solos et des salons privés pour six joueurs font aussi leur apparition.",
+        "Un premier DLC payant propose des vaisseaux inspirés de Solo et de The Mandalorian."
+      ],
+      "retenir": "Prépare tes moteurs pour foncer sur la piste dès aujourd'hui !"
+    },
+    "prononciation": {
+      "Star Wars Galactic Racer": "Star Wors Galaktik Raceur",
+      "Speed Legends": "Spide Lègendes",
+      "Clegg Holdfast": "Klegg Holdfast",
+      "Mawhonic": "Mawonik",
+      "The Mandalorian": "Ze Mandalorian"
+    },
+    "legende": "La vitesse passe à la vitesse supérieure sur Star Wars Galactic Racer ! La première grosse mise à jour gratuite du jeu, baptisée Speed Legends, vient de débarquer avec son lot de nouveautés bienvenues.\n\nAu programme : deux nouveaux pilotes cultes tout droit sortis de l'Épisode 1, huit scénarios inédits pour le mode solo, ainsi que des salons privés pour jouer entre amis jusqu'à six. Le jeu s'offre aussi une réassignation complète des touches.\n\nSi tu en veux encore plus, le premier DLC payant te permet de piloter des véhicules inspirés du film Solo et de la série The Mandalorian. De quoi relancer les moteurs.\n\nEt toi, tu vas craquer pour ces nouveaux bolides ?\n\nSources : ActuGaming, VGC, Rock Paper Shotgun\n\n#checkpointfr #jeuxvideo #gaming #StarWarsGalacticRacer #FuseGames #TheMandalorian #StarWars #PC #Course",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/le-dlc-de-star-wars-galactic-racer-est-disponible-et-vous-laisse-conduire-des-vehicules-de-la-serie-the-mandalorian-840684/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies"
+      }
+    ],
+    "score_tri": 2.85,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-07T18:45:08+00:00",
+    "alertes": [],
+    "defauts_voix": [
+      "fin coupée"
+    ],
+    "duree": 29.6,
+    "voix_off": true,
+    "video": "data/videos/652ed8dcedc7.mp4",
+    "telegram": {
+      "message_id": 648,
+      "envoye_le": "2026-12-07T18:49:51+00:00"
+    }
   }
 ]

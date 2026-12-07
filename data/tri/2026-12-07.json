@@ -199,5 +199,214 @@
     ],
     "propose_le": "2026-12-07T17:00:21+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "2027",
+      "2028",
+      "5",
+      "announced",
+      "blizzard",
+      "blizzcon",
+      "confirmed",
+      "confirms",
+      "diablo",
+      "event",
+      "return",
+      "year"
+    ],
+    "titre": "BlizzCon Officially Returns in 2028, Blizzard Confirms",
+    "score": 3.84,
+    "nb_sources": 4,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "Polygon",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-07T18:02:31+00:00",
+    "mots_cles": [
+      "diablo",
+      "event",
+      "return",
+      "confirms",
+      "announced",
+      "confirmed",
+      "blizzcon",
+      "2027"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "BlizzCon Officially Returns in 2028, Blizzard Confirms",
+        "lien": "https://www.polygon.com/blizzcon-2028-dates-blizzard-entertainment/",
+        "resume": "BlizzCon 2028 is now officially on the books, Blizzard Entertainment has announced, with new Blizzard Showcase events confirmed for 2027.",
+        "publie_le": "2026-12-07T18:02:31+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Blizzard confirms BlizzCon will return to California in 2028",
+        "lien": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/",
+        "resume": "BlizzCon is skipping 2027; Two major games were announced during the 2026 event",
+        "publie_le": "2026-12-07T18:00:14+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "No BlizzCon in 2027, Blizzard reveals, presumably because it announced Diablo 5 and StarCraft and everything else this year",
+        "lien": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard",
+        "resume": "There'll be no BlizzCon event in 2027, Blizzard has revealed. The next Blizzard fan convention will skip a year and return in 2028 on the weekend of 18th-19th November. Read more",
+        "publie_le": "2026-12-07T18:00:00+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "BlizzCon 2028 dates confirmed as Blizzard sets stage for more Diablo 5 and World of Warcraft news",
+        "lien": "https://www.gamesradar.com/games/blizzcon-2028-dates-confirmed-as-blizzard-sets-the-stage-for-more-diablo-5-and-world-of-warcraft-news/",
+        "resume": "Keeping up with the a two-year schedule, it seems",
+        "publie_le": "2026-12-07T18:00:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-07T18:45:07+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "epic",
+      "fortnite",
+      "says",
+      "sweeney",
+      "tim",
+      "use"
+    ],
+    "titre": "Tim Sweeney confirme qu’Epic Games « mise tout sur l’IA » après avoir bourré Fortnite d’éléments générés via cette technologie",
+    "score": 3.24,
+    "nb_sources": 3,
+    "sources": [
+      "ActuGaming",
+      "GamesRadar",
+      "IGN"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-07T17:24:38+00:00",
+    "mots_cles": [
+      "use",
+      "sweeney",
+      "tim",
+      "epic",
+      "fortnite",
+      "says"
+    ],
+    "articles": [
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
+        "lien": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+        "resume": "Epic Games boss Tim Sweeney has said the developer is \"all in on AI\" after accusations over its use in Fortnite intensified over the weekend.",
+        "publie_le": "2026-12-07T17:24:38+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Tim Sweeney confirme qu’Epic Games « mise tout sur l’IA » après avoir bourré Fortnite d’éléments générés via cette technologie",
+        "lien": "https://www.actugaming.net/tim-sweeney-confirme-quepic-games-mise-tout-sur-lia-apres-avoir-bourre-fortnite-delements-generes-via-cette-technologie-840628/",
+        "resume": "ActuGaming.net Tim Sweeney confirme qu’Epic Games « mise tout sur l’IA » après avoir bourré Fortnite d’éléments générés via cette technologie Fortnite a vécu son plus gros pic ce week-end grâce à son événement Infinité, qui […] L'article Tim Sweeney confirme qu’Epic Games « mise tout sur l’IA » après avoir bourré Fortnite d’éléments générés via cette technologie est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-07T14:25:32+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Fortnite lead says AI use is being \"discussed,\" but CEO Tim Sweeney says \"Epic is all in on AI\"",
+        "lien": "https://www.gamesradar.com/games/fortnite/fortnite-lead-says-ai-use-is-being-discussed-internally-following-backlash-to-new-season-but-ceo-tim-sweeney-isnt-having-it-epic-is-all-in-on-ai/",
+        "resume": "Players are concerned that a number of assets in Fortnite Infinite may have been AI-generated",
+        "publie_le": "2026-12-07T11:56:33+00:00"
+      }
+    ],
+    "propose_le": "2026-12-07T18:45:07+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "dlc",
+      "galactic",
+      "legends",
+      "lobbies",
+      "mandalorian",
+      "private",
+      "racer",
+      "speed",
+      "star",
+      "wars"
+    ],
+    "titre": "Le DLC de Star Wars: Galactic Racer est disponible et vous laisse conduire des véhicules de la série The Mandalorian",
+    "score": 2.85,
+    "nb_sources": 3,
+    "sources": [
+      "ActuGaming",
+      "Rock Paper Shotgun",
+      "VGC"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-07T15:11:49+00:00",
+    "mots_cles": [
+      "private",
+      "mandalorian",
+      "speed",
+      "lobbies",
+      "galactic",
+      "racer",
+      "wars",
+      "legends"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Le DLC de Star Wars: Galactic Racer est disponible et vous laisse conduire des véhicules de la série The Mandalorian",
+        "lien": "https://www.actugaming.net/le-dlc-de-star-wars-galactic-racer-est-disponible-et-vous-laisse-conduire-des-vehicules-de-la-serie-the-mandalorian-840684/",
+        "resume": "ActuGaming.net Le DLC de Star Wars: Galactic Racer est disponible et vous laisse conduire des véhicules de la série The Mandalorian Star Wars: Galactic Racer dispose déjà d’une base bien solide, mais les possibilités d’évolution sont […] L'article Le DLC de Star Wars: Galactic Racer est disponible et vous laisse conduire des véhicules de la série The Mandalorian est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-07T15:11:49+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars Galactic Racer gets free Speed Legends update adding new racers, scenarios and private lobbies",
+        "lien": "https://www.videogameschronicle.com/news/star-wars-galactic-racer-gets-free-speed-legends-update-adding-new-racers-scenarios-and-private-lobbies/",
+        "resume": "Paid DLC including ships inspired by Solo and The Mandalorian has also been added",
+        "publie_le": "2026-12-07T10:27:36+00:00"
+      },
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
+        "lien": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+        "resume": "It's first thing on a Monday morning and the first major Star Wars: Galactic Racer update is what's going scrib doon. Dubbed Speed Legends, the update adds two new playable podracers from that one race in the Phantom Menace, a bunch of new podracing scenarios, and private lobbies in multiplayer. Those three additions are all free, and there are also some extra craft from or inspired by the movies…",
+        "publie_le": "2026-12-07T10:08:30+00:00"
+      }
+    ],
+    "propose_le": "2026-12-07T18:45:07+00:00",
+    "creneau": "actu_soir"
   }
 ]
