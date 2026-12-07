@@ -184,7 +184,7 @@
   },
   {
     "sujet_id": "00bdeb6df11c",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La tenue de Michael Jackson dans GTA VI",
@@ -236,6 +236,11 @@
       "message_id": 639,
       "envoye_le": "2026-12-07T17:06:46+00:00"
     },
-    "decide_le": "2026-12-07T18:07:25+00:00"
+    "decide_le": "2026-12-07T18:07:25+00:00",
+    "instagram": {
+      "media_id": "17960922456260478",
+      "lien": "https://www.instagram.com/reel/DgqE7iwT6iI/",
+      "publie_le": "2026-12-07T18:31:09+00:00"
+    }
   }
 ]
