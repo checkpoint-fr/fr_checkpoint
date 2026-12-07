@@ -385,7 +385,7 @@
   },
   {
     "sujet_id": "652ed8dcedc7",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Du neuf dans Star Wars Galactic Racer",
@@ -449,6 +449,7 @@
     "telegram": {
       "message_id": 648,
       "envoye_le": "2026-12-07T18:49:51+00:00"
-    }
+    },
+    "decide_le": "2026-12-07T19:47:57+00:00"
   }
 ]
