@@ -1,5 +1,533 @@
 [
   {
+    "id": "ad5f353e3acec713",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6’s Biggest Secret Yet Is Tied to a Brand-New Song on Its Techno Station",
+    "lien": "https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/",
+    "resume": "A song on GTA 6’s Circoloco Records channel appears to contain a secret message directing players to a mysterious location",
+    "publie_le": "2026-12-08T18:45:18+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "0b2f7f89b6959543",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Back 4 Blood 2 leaked by SteamDB beta test listing",
+    "lien": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+    "resume": "Just two days before The Game Awards.",
+    "publie_le": "2026-12-08T18:40:38+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "f67a1a8393402ded",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Black Eagle warehouse safe code location in GTA 6",
+    "lien": "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/",
+    "resume": "Here's where to find the Black Eagle warehouse safe code in GTA 6 and how to get the Black Eagle Import M306 TMR rifle",
+    "publie_le": "2026-12-08T18:40:14+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "9596b8a672ef80b2",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
+    "lien": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
+    "resume": "An RCE targeting older Source engine games came to light earlier this week.",
+    "publie_le": "2026-12-08T18:37:04+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "ff91616c236f5306",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Avengers Doomsday Brings Cyclops’ Best Costume and Steve Rogers’ Worst to Marvel Rivals",
+    "lien": "https://www.polygon.com/avengers-doomsday-marvel-rivals-cyclops-steve-rogers-magneto/",
+    "resume": "Marvel Rivals is getting special Avengers Doomsday costumes for Cyclops, Magneto, Steve Rogers, and more in season 11.5",
+    "publie_le": "2026-12-08T18:34:48+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "635994d0866c6f84",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Magic: The Gathering Officially Confirms Star Wars Set Releasing in 2027",
+    "lien": "https://www.polygon.com/magic-the-gathering-star-wars-2027/",
+    "resume": "The release will likely coincide with the launch of a Star Wars D&D crossover",
+    "publie_le": "2026-12-08T18:33:05+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "303cd9c9fa54a6d1",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Dungeons & Dragons Meets Stardew Valley In Brand-New Fantasy RPG",
+    "lien": "https://www.polygon.com/dungeons-dragons-long-rest-tavern-impressions/",
+    "resume": "Dungeons & Dragons: Long Rest Tavern is a cozy game planned for early 2027 that's showing early promise in new Steam demo.",
+    "publie_le": "2026-12-08T18:30:18+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "68d23be1da3b2883",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "All pool table fragment locations in Subnautica 2",
+    "lien": "https://www.polygon.com/subnautica-2-pool-table-locations-fragments-blueprint/",
+    "resume": "Here's where to find the three pool table blueprint fragments in Subnautica 2",
+    "publie_le": "2026-12-08T18:25:04+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "3645ce961a434e3b",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "PlayStation devs have till December 2027 to make their final physical games, according to new report",
+    "lien": "https://www.gamesradar.com/games/playstation-devs-have-until-december-2027-to-make-their-final-physical-games-according-to-new-report/",
+    "resume": "We have a date to put on the gravestone of PlayStation discs",
+    "publie_le": "2026-12-08T18:21:43+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "44a2d8eb9a543cc4",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "PlayStation’s Answer to Spotify Wrapped Officially Drops This Week",
+    "lien": "https://www.polygon.com/playstation-wrap-up-2026-december-10/",
+    "resume": "The PlayStation 2026 Wrap-Up is coming on Dec. 10, letting users see what games they played the most this year.",
+    "publie_le": "2026-12-08T18:18:53+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "46c91249a38d7b37",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The SteelSeries Arctis Gamebuds (Gaming Earbuds) Drops to the Lowest Price Ever for Today Only",
+    "lien": "https://www.ign.com/articles/steelseries-arctis-gamebuds-earbuds-deal-december-2026",
+    "resume": "An excellent gift idea for a PS5, Xbox, or PC gamer who benefits from 360-degree spatial audio.",
+    "publie_le": "2026-12-08T18:10:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "e4aa977ed4ae665d",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Metro 2039's Bilyash Is the Leader of a Children’s Underground Movement | IGN First",
+    "lien": "https://www.ign.com/articles/metro-2039s-bilyash-is-the-leader-of-a-childrens-underground-movement-ign-first",
+    "resume": "In my journey throughout the ruined lands of Metro 2039 as part of our exclusive all-December-long IGN First coverage, one of the more interesting characters I encountered was a foul-mouthed little troublemaker named Bilyash – a perfect example of resistance manifesting in unexpected (and in Bilyash’s case, often hilarious) ways. Today, we bring you a sneak preview of this new character, provided…",
+    "publie_le": "2026-12-08T18:02:12+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "a2921bd8dfa4d89b",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "\"I don't think Telltale management believed\": How The Wolf Among Us survived false starts, sceptical execs and workplace \"madness\"",
+    "lien": "https://www.rockpapershotgun.com/i-dont-think-telltale-management-believed-how-the-wolf-among-us-survived-false-starts-sceptical-execs-and-workplace-madness",
+    "resume": "It’s a summer evening in New York City. The air is thick, the heat is oppressive, and two figures from fairytale are beating the mythical shit out of one another. One is the Woodsman, a onetime hero who’s spent the evening directing his violent, I-used-to-be-somebody anger towards a sex worker, Faith. The other is Bigby Wolf, Fabletown’s sheriff and reformed terroriser of little pigs and girls in…",
+    "publie_le": "2026-12-08T18:00:10+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "42e32f444ef33341",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Quote of the Day by Skyrim and Fallout veteran Bruce Nesmith: \"No a**holes\"",
+    "lien": "https://www.gamesradar.com/games/rpg/quote-of-the-day-by-skyrim-and-fallout-veteran-bruce-nesmith-no-a-holes/",
+    "resume": "\"You needed to be able to say what you needed to say, politely, nicely, and people needed to be able to hear that\"",
+    "publie_le": "2026-12-08T18:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "c32163e52922332f",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The 25 best movies of 2026",
+    "lien": "https://www.gamesradar.com/entertainment/movies/the-25-best-movies-of-2026/",
+    "resume": "The results are in: here are the GamesRadar+ picks for the very best movies of 2026",
+    "publie_le": "2026-12-08T18:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "266a02e352f0a900",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "\"It just blew my mind\": The Odyssey's composer, cinematographer and more on building Christopher Nolan's epic and our film of the year",
+    "lien": "https://www.gamesradar.com/entertainment/fantasy-movies/the-odyssey-making-of-composer-cinematographer-interviews/",
+    "resume": "Year in Review 2026 | Cinematographer Hoyte van Hoytema, composer Ludwig Göransson, editor Jennifer Lame, and more explain the extraordinary work of making an Odyssey",
+    "publie_le": "2026-12-08T18:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "73fe0f15005764c8",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How Mina the Hollower channeled Zelda's spirit into a secret horror game and one of 2026's breakouts",
+    "lien": "https://www.gamesradar.com/games/action/i-often-think-about-it-like-quentin-tarantino-movies-how-mina-the-hollower-channeled-zeldas-spirit-into-a-secret-horror-game-and-one-of-2026s-breakout-adventures/",
+    "resume": "Year in Review 2026 | The developers at Yacht Club Games \"feel so lucky that we could have a game that is successful\"",
+    "publie_le": "2026-12-08T18:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "e198fe5c6ed60a25",
+    "source": "Xbox Wire",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
+    "lien": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+    "resume": "Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming. No console. No game downloads. Just your TV, a controller, and a high-speed internet connection. Buy once. Play on your Samsung TV. If […] The post Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required…",
+    "publie_le": "2026-12-08T18:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "cac19fb78ab7344b",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Obamas’ First Video Game Adaptation Officially Targets One of 2025's Most Underrated Games",
+    "lien": "https://www.polygon.com/obamas-south-of-midnight-tv-show-announced/",
+    "resume": "The Obamas are adapting 2025's South of Midnight into a TV series with Children of Blood and Bone director attached",
+    "publie_le": "2026-12-08T17:58:31+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "40e4b2bb533e0d55",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Want a PS5? These Certified Refurbs Are Your Best Bet Right Now",
+    "lien": "https://www.ign.com/articles/ps5-best-way-to-buy-2026",
+    "resume": "",
+    "publie_le": "2026-12-08T17:52:28+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "1e93f46a3e62a2a1",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "All Neighbors and favorite gifts in Petit Planet",
+    "lien": "https://www.polygon.com/petit-planet-all-neighbors-list-best-favorite-gifts/",
+    "resume": "Here's a list of all the recruitable Neighbors in Petit Planet, along with their favorite gifts to receive.",
+    "publie_le": "2026-12-08T17:51:56+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "6b812bfba915f889",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "New Avengers: Doomsday Figure Reveals the Name of Doctor Doom's Green Latverian Witch",
+    "lien": "https://www.ign.com/articles/new-avengers-doomsday-figure-reveals-the-name-of-doctor-dooms-green-latverian-witch",
+    "resume": "Hot Toys has showcased a new batch of Avengers: Doomsday figures, including revealing the name of Doctor Doom's green witch companion.",
+    "publie_le": "2026-12-08T17:35:18+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "68752cf2581eeb1a",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Just-Discounted Apple AirPods 5 Noise Canceling Earbuds Is the Best Gift Under $100 for an iPhone User",
+    "lien": "https://www.ign.com/articles/apple-airpods-5-noise-canceling-earbuds-deal-december-2026",
+    "resume": "The least expensive AirPods you can get with active noise cancelation.",
+    "publie_le": "2026-12-08T17:35:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "e253d5f71fa3fdc1",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Stage Tour's Kramer Guitar has the clicky strumming bar the Riffmaster is missing, but its fret buttons are another story",
+    "lien": "https://www.gamesradar.com/hardware/gaming-controllers/stage-tour-kramer-guitar-controller-review/",
+    "resume": "The Kramer Guitar controller for Stage Tour is a really solid guitar controller with great build quality and a classy design.",
+    "publie_le": "2026-12-08T17:33:40+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "5cb57469fc40cf08",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Magic the Gathering Is Getting Multiple Star Wars Sets, Starting in 2027",
+    "lien": "https://www.ign.com/articles/magic-the-gathering-is-getting-a-star-wars-crossover-in-2027",
+    "resume": "Magic: The Gathering has been going hard with its crossovers over the last few years, and now, Wizards of the Coast has finally announced the inevitable: Star Wars is coming to MTG.",
+    "publie_le": "2026-12-08T17:33:30+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "d8836371e8a7b342",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "New Pokémon: Wild Card trailer teases a fiery showdown, release window, and a whole lot of Mimikyu",
+    "lien": "https://www.gamesradar.com/entertainment/animation-movies/new-pokemon-wild-card-trailer-teases-a-fiery-showdown-release-window-and-a-whole-lot-of-mimikyu/",
+    "resume": "A cryptic new Pokémon: Wild Card trailer has arrived",
+    "publie_le": "2026-12-08T17:32:11+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "246713eb86c2b5cc",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 Protective Custody walkthrough: Should you proceed or postpone?",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-protective-custody-walkthrough-should-you-proceed-or-postpone/",
+    "resume": "What happens if you proceed or postpone Protective Custody in GTA 6",
+    "publie_le": "2026-12-08T17:32:06+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "c8c8fa7cd96fa999",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "MTG Star Wars revealed for 2027, and it looks like there’s plenty more where that came from",
+    "lien": "https://www.gamesradar.com/tabletop-gaming/mtg-star-wars-is-on-the-way-in-2027-and-it-looks-as-though-this-is-the-first-crossover-of-many/",
+    "resume": "Wizards of the Coast has revealed its latest major crossover, with MTG Star Wars arriving at some point in 2027 and seemingly revolving around the Original Trilogy.",
+    "publie_le": "2026-12-08T17:31:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "c85665416fe7b187",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Porté disparu depuis l'été 2025, Corpse Party 2 est de retour avec une date de sortie et un trailer",
+    "lien": "https://www.gamekult.com/actualite/porte-disparu-depuis-l-ete-2025-corpse-party-2-est-de-retour-avec-une-date-de-sortie-et-un-trailer-3050873375.html",
+    "resume": "On ne voudrait pas trop s'avancer, mais il semblerait que le développement de Corpse Party II : Darkness Distortion ait été un peu plus compliqué que prévu. Repoussé de 2024 à 2025, puis de 2025 à 2026 et finalement de 2026 à 2027, le jeu vient d'obtenir une date de sortie fixée au 22 juillet de l'année prochaine.",
+    "publie_le": "2026-12-08T17:30:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "07ac044fb84ac757",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "RuneScape: Dragonwilds' first big update lets you live out your elven roleplay dreams with some new cosmetics and a snazzy lyre",
+    "lien": "https://www.rockpapershotgun.com/runescape-dragonwilds-first-big-update-lets-you-live-out-your-elven-roleplay-dreams-with-some-new-cosmetics-and-a-snazzy-lyre",
+    "resume": "Don't worry, don't hide it, I know you want to be an elf. I know you saw Lord of the Rings as a child and imprinted our entire identity onto either Legolas or Arwen and never looked back. And look, I can't make that happen for you physically because I don't want to (and for the other, obvious, corporeal reasons). But there's nothing like a bit of roleplaying! Which is exactly what RuneScape:…",
+    "publie_le": "2026-12-08T17:30:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "e6f3680215b49941",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "EA co-founder says \"the game that excites me the most right now is probably ChatGPT\"",
+    "lien": "https://www.gamesradar.com/games/ea-co-founder-says-the-game-that-excites-me-the-most-right-now-is-probably-chatgpt/",
+    "resume": "Bing Gordon says LLMs need to \"figure out how to be more customer-engaging\"",
+    "publie_le": "2026-12-08T17:27:36+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "ccaee826d65cc723",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Today’s Top Deals: Marvel’s Spider-Man 2, SteelSeries Arctis GameBuds, and an Interactive Pikachu",
+    "lien": "https://www.ign.com/articles/best-deals-for-december-8-2026",
+    "resume": "From a 3D printer and gaming PC to streaming and audiobook subscriptions, today’s discounts make for incredible gifts this holiday season.",
+    "publie_le": "2026-12-08T17:25:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "4d1943980c97d91a",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Despite BioWare closure and layoffs, EA co-founder says controversial $55b buyout will work",
+    "lien": "https://www.gamesradar.com/games/despite-bioware-closure-and-layoffs-ea-co-founder-says-controversial-usd55b-buyout-will-work-because-the-publisher-is-getting-owned-by-someone-who-seems-to-love-games-and-has-deep-pockets/",
+    "resume": "There's certainly plenty of money involved",
+    "publie_le": "2026-12-08T17:24:32+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "2d54ca208657d669",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "One of the Weirdest Games of the Last Six Years Is Coming to Apple Arcade",
+    "lien": "https://www.ign.com/articles/one-of-the-weirdest-games-of-the-last-six-years-is-coming-to-apple-arcade",
+    "resume": "Bugsnax is heading to Apple Arcade as Bugsnax+ on January 7, 2027, with no new content. Young Horses also teased its next game.",
+    "publie_le": "2026-12-08T17:21:42+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "858d39567bce74d6",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Indie game where you get drunk with anime girl hits Steam with \"Overwhelmingly Positive\" reviews",
+    "lien": "https://www.gamesradar.com/games/roguelike/indie-game-where-you-drink-with-an-anime-girl-and-throw-up-a-lot-is-steams-latest-banger-boasts-overwhelmingly-positive-reviews-and-a-concurrent-peak-of-over-100k-players/",
+    "resume": "Drunken Goddess Reflux is exactly what it sounds like",
+    "publie_le": "2026-12-08T17:19:51+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "a8a9f35e5fff7fac",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Saros Returns to Its Lowest Price at Amazon ($30)",
+    "lien": "https://www.ign.com/articles/saros-on-sale-december-2026",
+    "resume": "Saros on PS5 is back on sale at Amazon for just $29.97, returning to its lowest price so far at the retailer. This also matches the lowest point we saw it hit during Black Friday sales, which is a whopping 57% off its list price.",
+    "publie_le": "2026-12-08T17:18:58+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "a8aa3ea0b766b738",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "South of Midnight Gets TV Series Produced by Barack and Michelle's Obama Higher Ground Studio",
+    "lien": "https://www.ign.com/articles/south-of-midnight-gets-tv-series-produced-by-barack-and-michelles-obama-higher-ground-studio",
+    "resume": "South of Midnight is getting its very own TV series courtesy of a partnership between developer Compulsion Games and Higher Ground, a media company founded by Barack and Michelle Obama.",
+    "publie_le": "2026-12-08T17:18:50+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "de2e4027cf5a45c1",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The interstellar Godzilla x Kong: Supernova trailer confirms SpaceGodzilla and a features a Kong-turned-bad",
+    "lien": "https://www.gamesradar.com/entertainment/sci-fi-movies/the-interstellar-godzilla-x-kong-supernova-trailer/",
+    "resume": "The Godzilla x Kong: Supernova trailer has arrived",
+    "publie_le": "2026-12-08T17:17:11+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "e06739576f744db9",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Loki writer Michael Waldron confirms he’s directing Nova, a \"thrilling space opera\"",
+    "lien": "https://www.gamesradar.com/entertainment/marvel-movies/loki-writer-michael-waldron-confirms-hes-directing-nova-a-thrilling-space-opera-with-the-best-kind-of-marvel-superhero/",
+    "resume": "Michael Waldron is taking on Nova",
+    "publie_le": "2026-12-08T17:16:45+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "430285c89d5686f6",
+    "source": "ActuGaming",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 se met à jour avec une update qui corrige plusieurs bugs qui pouvaient être bloquants durant certaines missions",
+    "lien": "https://www.actugaming.net/gta-6-se-met-a-jour-avec-une-update-qui-corrige-plusieurs-bugs-qui-pouvaient-etre-bloquants-durant-certaines-missions-840916/",
+    "resume": "ActuGaming.net GTA 6 se met à jour avec une update qui corrige plusieurs bugs qui pouvaient être bloquants durant certaines missions GTA 6 a beau avoir été lancé dans un état relativement stable, Rockstar doit assurer […] L'article GTA 6 se met à jour avec une update qui corrige plusieurs bugs qui pouvaient être bloquants durant certaines missions est disponible sur ActuGaming.net",
+    "publie_le": "2026-12-08T17:15:32+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "0a39bcb2fde137c7",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6: Ten Pin trophy and achievement guide",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-ten-pin-trophy-achievement-guide/",
+    "resume": "How to unlock the Ten Pin trophy and achievement in Grand Theft Auto 6",
+    "publie_le": "2026-12-08T17:11:07+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "482b849f02a9e717",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "These gamer-friendly Hallmark Keepsake collectibles still ship in time for the holidays",
+    "lien": "https://www.gamesradar.com/toys-collectibles/these-gamer-friendly-hallmark-keepsake-collectibles-still-ship-in-time-for-the-holidays/",
+    "resume": "Amazon still has plenty of Hallmark Keepsake ornaments ready to go, inspired by Zelda, Mario, Halo and more.",
+    "publie_le": "2026-12-08T17:10:18+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "02c1dcb21eb05852",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "BAFTA Awards says games that use AI won’t be banned, but ‘the emphasis really is on the human contribution’",
+    "lien": "https://www.videogameschronicle.com/news/bafta-awards-says-games-that-use-ai-wont-be-banned-but-the-emphasis-really-is-on-the-human-contribution/",
+    "resume": "\"BAFTA’s criteria is excellence,\" it tells VGC",
+    "publie_le": "2026-12-08T17:10:13+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "a0b2aabfdbf510a9",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations",
+    "lien": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
+    "resume": "The winners will be announced in April",
+    "publie_le": "2026-12-08T17:10:10+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "ab2327ba5c5ef601",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6: Sneakthief trophy and achievement guide",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-sneakthief-trophy-achievement-guide/",
+    "resume": "How to unlock the Sneakthief trophy and achievement in Grand Theft Auto 6",
+    "publie_le": "2026-12-08T17:09:11+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "2adea5b571ec57fd",
+    "source": "VGC",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6: In The Beginning… trophy and achievement guide",
+    "lien": "https://www.videogameschronicle.com/guide/gta-6-in-the-beginning-trophy-achievement-guide/",
+    "resume": "How to unlock the In The Beginning... trophy and achievement in Grand Theft Auto 6",
+    "publie_le": "2026-12-08T17:06:12+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "594717fa76ad6867",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Grasshopper Manufacture has filed a new trademark for 90s mecha series Remote Control Dandy, which could be a simple renewal or a new mecha game from Suda51",
+    "lien": "https://www.rockpapershotgun.com/grasshopper-manufacture-has-filed-a-new-trademark-for-90s-mecha-series-remote-control-dandy-which-could-be-a-simple-renewal-or-a-new-mecha-game-from-suda51",
+    "resume": "In a genuinely unexpected move, a newly independent Grasshopper Manufacture has filed a trademark for Remote Control Dandy (thanks for translating, Gematsu ) - originally a unique 1999 PS1 game which takes the remote control part of its name seriously. You don't pilot the mecha directly, instead controlling a pilot who is literally remote controlling the mecha, with all the jank and complex…",
+    "publie_le": "2026-12-08T17:03:50+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "e32540b68170cedd",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Avengers: Doomsday Shows Clip Shows the X-Men Studying the Avengers in Early Interaction",
+    "lien": "https://www.ign.com/articles/avengers-doomsday-shows-clip-shows-the-x-men-studying-the-avengers-in-early-interaction",
+    "resume": "Marvel Studios has released yet another new clip from Avengers: Doomsday, this time revealing an extended look at a scene featuring one of the first interactions between X-Men after they meet the Avengers.",
+    "publie_le": "2026-12-08T17:02:36+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
     "id": "efe38dc518326569",
     "source": "VGC",
     "type": "presse",
@@ -44,6 +572,50 @@
     "collecte_le": "2026-12-08T17:01:08+00:00"
   },
   {
+    "id": "047593d6b9b797f7",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Godzilla x Kong: Supernova Director Teases New Cosmic Villain and a Jurassic Park Easter Egg",
+    "lien": "https://www.ign.com/articles/godzilla-x-kong-supernova-director-interview-villain-jurassic-park-easter-egg",
+    "resume": "In a new interview, Godzilla x Kong: Supernova director Grant Sputore played coy about whether the film’s cosmic threat is actually SpaceGodzilla except to say that “it's bad news for Earth.”",
+    "publie_le": "2026-12-08T17:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "c1f5570aa3438ab8",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/",
+    "resume": "Back to making an honest living",
+    "publie_le": "2026-12-08T17:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "188cd0fce1db3e73",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Win a Turtle Beach Headset & Keyboard Bundle worth $340/£260",
+    "lien": "https://www.gamesradar.com/hardware/accessories/win-a-turtle-beach-headset-and-keyboard-bundle-worth-usd340-gbp260/",
+    "resume": "Two winners will receive a FLIP controller and a newly-released Vulcan XP II Air keyboard",
+    "publie_le": "2026-12-08T17:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "ea06f14a681d066a",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Stage Tour review: \"With a huge setlist and clever new modes, I've never been more ready to rock\"",
+    "lien": "https://www.gamesradar.com/games/stage-tour-review/",
+    "resume": "Stage Tour captures the magic of the Guitar Hero days with a fun mix of great music and sweat-inducing challenge.",
+    "publie_le": "2026-12-08T17:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
     "id": "c3c0f86ac5f01d38",
     "source": "Polygon",
     "type": "presse",
@@ -55,6 +627,28 @@
     "collecte_le": "2026-12-08T17:01:08+00:00"
   },
   {
+    "id": "5cbde09a85cf69cd",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Xenoblade Chronicle 3 sur Switch 2 : le mode Chambre des Héros",
+    "lien": "https://www.jeuxvideo.com/videos/2119311/xenoblade-chronicle-3-sur-switch-2-le-mode-chambre-des-heros.htm",
+    "resume": "En plus d'améliorer les caractéristiques techniques (4K et 60 FPS) pour Xenoblade Chronicles 3 en le portant sur Switch 2, Nintendo en profite pour ajouter un nouveau mode : celui de la chambre des héros, dont la boucle de gameplay est bien différente de celle du jeu original.",
+    "publie_le": "2026-12-08T16:58:10+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "3a028ed24bbd8adc",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Famed Comic Book Writer Frank Miller Dead at 69",
+    "lien": "https://www.ign.com/articles/famed-comic-book-writer-frank-miller-dead-at-69",
+    "resume": "Frank Miller, the mind behind legendary comics such as The Dark Knight Returns and Daredevil's Born Again arc, has died at 69 years old.",
+    "publie_le": "2026-12-08T16:56:06+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
     "id": "f7c603e0fab2ad14",
     "source": "Polygon",
     "type": "presse",
@@ -64,6 +658,17 @@
     "resume": "This is a guide listing all of the standout vehicles found in the southern half of Vice City in GTA 6 and where to find them.",
     "publie_le": "2026-12-08T16:48:43+00:00",
     "collecte_le": "2026-12-08T17:01:08+00:00"
+  },
+  {
+    "id": "1bb02896976d59d2",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards",
+    "lien": "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
+    "resume": "Ever since Back 4 Blood stopped receiving new updates all the way back in 2023, we've known that developer Turtle Rock has been working on something new. Well, a closed beta for Back 4 Blood 2 just leaked on SteamDB.",
+    "publie_le": "2026-12-08T16:44:17+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
   },
   {
     "id": "e483faa111b69fe3",
@@ -121,6 +726,17 @@
     "collecte_le": "2026-12-08T17:01:08+00:00"
   },
   {
+    "id": "46f5af926f31be46",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Harry Potter's Paapa Essiedu Teases Snape Refereeing Quidditch in HBO Series",
+    "lien": "https://www.ign.com/articles/harry-potters-paapa-essiedu-teases-snape-refereeing-quidditch-in-hbo-series",
+    "resume": "Paapa Essiedu teases whether Snape will referee Quidditch in HBO's Harry Potter series, and Janet McTeer shares her McGonagall take.",
+    "publie_le": "2026-12-08T16:30:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
     "id": "c60fa92c70a6f427",
     "source": "Polygon",
     "type": "presse",
@@ -165,6 +781,28 @@
     "collecte_le": "2026-12-08T17:01:08+00:00"
   },
   {
+    "id": "d1873d2617f0923a",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "« J'habite au 4 chemin Lara Croft » : les rues qui portent le nom de personnages de jeux vidéo",
+    "lien": "https://www.jeuxvideo.com/news/2119122/j-habite-au-4-chemin-lara-croft-les-rues-qui-portent-le-nom-de-personnages-de-jeux-video.htm",
+    "resume": "De Saragosse à Montreuil, en passant par Varsovie, les icônes de nos consoles quittent peu à peu les écrans pour s'afficher sur les plaques de rue. Décryptage d'un phénomène urbain qui acte l'entrée définitive du jeu vidéo dans notre patrimoine culturel.",
+    "publie_le": "2026-12-08T16:15:09+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
+    "id": "a5cd32619908c919",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Scarface GTA 6 : Où trouver l'arme et la voiture de Tony Montana ?",
+    "lien": "https://www.jeuxvideo.com/news/2119284/scarface-gta-6-ou-trouver-l-arme-et-la-voiture-de-tony-montana.htm",
+    "resume": "Léonida est un vivier inépuisable d'easter-eggs en tout genre. Comme on pouvait s'en douter, un petit événement de GTA VI est dédié à l'un des films cultes qui a inspiré le scénario de GTA Vice City : voici où le trouver et comment le déclencher.",
+    "publie_le": "2026-12-08T16:15:08+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
     "id": "ec7250dbae0a1b36",
     "source": "GamesRadar",
     "type": "presse",
@@ -185,6 +823,17 @@
     "resume": "CD Projekt Red has improved mod support on consoles too",
     "publie_le": "2026-12-08T16:11:48+00:00",
     "collecte_le": "2026-12-08T17:01:08+00:00"
+  },
+  {
+    "id": "5b082b32bd912053",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Hot-dog de bateau pirate DLC The Keepsake Sea : comment préparer cette recette 4 étoiles ?",
+    "lien": "https://www.jeuxvideo.com/news/2119291/hot-dog-de-bateau-pirate-dlc-the-keepsake-sea-comment-preparer-cette-recette-4-etoiles.htm",
+    "resume": "Le Hot-dog de bateau pirate est une recette inédite du nouveau DLC de Disney Dreamlight Valley, The Keepsake Sea. Si vous cherchez à la préparer sans savoir comment faire, voilà tout ce qu'il y a à savoir pour la recette.",
+    "publie_le": "2026-12-08T16:08:40+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
   },
   {
     "id": "4b8d6abf0ecc1065",
@@ -209,6 +858,17 @@
     "collecte_le": "2026-12-08T17:01:08+00:00"
   },
   {
+    "id": "22c794fe22923687",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Fallout Shelter: The Experiment Trailer Reveals the Dwellers of Vaults 66 and 99 in New Game Show",
+    "lien": "https://www.ign.com/articles/fallout-shelter-the-experiment-trailer-reveals-the-dwellers-of-vaults-66-and-99-in-new-game-show",
+    "resume": "Prime Video has revealed the first trailer for Fallout Shelter: The Experiment, a new reality game show based on Bethesda's hit franchise.",
+    "publie_le": "2026-12-08T16:04:54+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
+  },
+  {
     "id": "4b024320fd9b4dbb",
     "source": "Polygon",
     "type": "presse",
@@ -229,6 +889,17 @@
     "resume": "What a year for video games! 2026 has been packed with awesome releases like Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and of course, Grand Theft Auto VI, among many others. To celebrate and look back at the year, we’re launching PlayStation 2026 Wrap-Up this week, with the experience set […]",
     "publie_le": "2026-12-08T16:00:04+00:00",
     "collecte_le": "2026-12-08T17:01:08+00:00"
+  },
+  {
+    "id": "9075212a8afba4ff",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How Hogwarts Legacy Inspired HBO’s New Harry Potter Show",
+    "lien": "https://www.ign.com/articles/harry-potter-hbo-series-hogwarts-legacy-connection",
+    "resume": "Harry Potter's HBO showrunner and cast reveal their ties to Hogwarts Legacy, from meeting the game's designers to a massive set that feels like an open world.",
+    "publie_le": "2026-12-08T16:00:00+00:00",
+    "collecte_le": "2026-12-08T18:46:08+00:00"
   },
   {
     "id": "9bdb24d10f2893a5",

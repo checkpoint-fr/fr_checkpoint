@@ -376,5 +376,184 @@
       "envoye_le": "2026-12-08T17:07:21+00:00"
     },
     "decide_le": "2026-12-08T17:57:05+00:00"
+  },
+  {
+    "sujet_id": "a1005b7e554d",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "SpongeBob et Garfield débarquent dans un jeu façon Animal Crossing",
+    "sous_titre": "Nickelodeon annonce Cozy Adventures, un jeu de simulation de vie prévu pour le printemps 2027.",
+    "points": [
+      {
+        "titre": "Un grand campe chaleureux",
+        "texte": "Après qu'un monstre ait détruit le camp Nick, tu dois aider les personnages cultes de la chaîne à tout reconstruire."
+      },
+      {
+        "titre": "Des têtes connues partout",
+        "texte": "Retrouve Bob l'éponge, Avatar, les Tortues Ninja ou encore Garfield au fil de tes explorations et de tes quêtes."
+      },
+      {
+        "titre": "Fabrication et coopération",
+        "texte": "Au programme : cuisine, artisanat, récolte de matériaux, fabrication de meubles et mini-jeux en coopération locale jusqu'à quatre."
+      }
+    ],
+    "a_retenir": "Sortie prévue au printemps 2027 sur Nintendo Switch, Nintendo Switch 2, PlayStation 5, Xbox Series X et PC.",
+    "voix": {
+      "couverture": "SpongeBob et Garfield arrivent dans un tout nouveau jeu façon Animal Crossing !",
+      "points": [
+        "Tu devras reconstruire le camp Nick après son grand saccage.",
+        "Retrouve tes héros préférés dans des zones à explorer.",
+        "Fabrique des objets et joue en coopération locale."
+      ],
+      "retenir": "Sortie prévue au printemps deux mille vingt-sept sur toutes les plateformes."
+    },
+    "prononciation": {
+      "SpongeBob": "Spoundje-Bob"
+    },
+    "legende": "Les héros de notre enfance débarquent dans un jeu de simulation de vie bien cosy ! 🏕️ Nickelodeon Cozy Adventures vient d'être officialisé et propose de croiser SpongeBob, Garfield ou encore Korra dans un univers à retaper entièrement. Au programme : exploration, pêche à la méduse, cuisine, fabrication de meubles et même du multijoueur local pour partager l'aventure. De quoi faire de l'œil aux amateurs du genre. 🎮\n\nEt toi, tu as hâte de découvrir ce nouveau jeu ? ✨\n\nSources : Polygon, PlayStation Blog\n\n#checkpointfr #jeuxvideo #gaming #NickelodeonCozyAdventures #Nickelodeon #SpongeBob #Garfield #PlayStation5 #XboxSeriesX #NintendoSwitch #PC",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/nickelodeon-cozy-adventures-game-trailer-reveal/"
+      },
+      {
+        "nom": "PlayStation Blog",
+        "lien": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/"
+      }
+    ],
+    "score_tri": 2.82,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-08T18:46:14+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.3,
+    "voix_off": true,
+    "video": "data/videos/a1005b7e554d.mp4",
+    "telegram": {
+      "message_id": 671,
+      "envoye_le": "2026-12-08T18:56:30+00:00"
+    }
+  },
+  {
+    "sujet_id": "52df092659b7",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Back 4 Blood 2 vient de fuiter sur Steam",
+    "sous_titre": "Une bêta fermée a été repérée dans la base de données de Valve juste avant les Game Awards",
+    "points": [
+      {
+        "titre": "Une bêta fermée listée",
+        "texte": "D'après SteamDB, une page pour un test de bêta fermée de Back 4 Blood 2 est apparue en ligne, repérée sur les réseaux par l'internaute Wario64."
+      },
+      {
+        "titre": "Nom et visuel ajoutés",
+        "texte": "La fiche existait depuis le 17 novembre, mais son titre officiel et son illustration principale n'ont été intégrés que le 7 décembre."
+      },
+      {
+        "titre": "Le retour de Turtle Rock ?",
+        "texte": "Le studio n'est pas encore mentionné sur la page, mais Turtle Rock Studios avait stoppé le suivi du premier volet en 2023 pour plancher sur un nouveau projet."
+      }
+    ],
+    "a_retenir": "Une annonce surprise pourrait avoir lieu lors de la cérémonie des Game Awards.",
+    "voix": {
+      "couverture": "Back 4 Blood 2 vient de fuiter sur PC juste avant les Game Awards.",
+      "points": [
+        "Une bêta fermée du jeu est apparue dans la base de données de SteamDB.",
+        "Le nom et le visuel officiel du projet ont été ajoutés le sept décembre.",
+        "Turtle Rock Studios avait justement arrêté le suivi du premier épisode pour créer un nouveau jeu."
+      ],
+      "retenir": "Une révélation officielle pourrait avoir lieu d'ici quelques jours."
+    },
+    "prononciation": {
+      "Back 4 Blood": "Bak for Bleud",
+      "SteamDB": "Stime DéBé",
+      "The Game Awards": "Ze Guème Aouordz",
+      "Game Awards": "Guème Aouordz",
+      "Turtle Rock Studios": "Teurtel Rok Stioudiôz"
+    },
+    "legende": "Les zombies coopératifs semblent prêts à faire leur grand retour ! 🧟‍♂️\n\nÀ seulement deux jours de la cérémonie des Game Awards, une fuite vient d'apparaître sur la base de données SteamDB. Une fiche intitulée Back 4 Blood 2 Closed Beta Test a été repérée avec son visuel officiel, laissant présager une annonce imminente.\n\nTurtle Rock Studios avait mis un terme au suivi du premier jeu début 2023 pour se consacrer à leur production suivante. Si le développeur n'est pas explicitement cité sur la page, le timing paraît idéal pour un premier reveal officiel.\n\nTu as envie de replonger dans ce jeu de tir coopératif face aux zombies ?\n\nSources : PC Gamer, IGN\n\n#checkpointfr #jeuxvideo #gaming #back4blood #back4blood2 #turtlerockstudios #thegameawards #steamdb #coopgames #fps",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards"
+      }
+    ],
+    "score_tri": 1.99,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-08T18:46:14+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.1,
+    "voix_off": true,
+    "video": "data/videos/52df092659b7.mp4",
+    "telegram": {
+      "message_id": 673,
+      "envoye_le": "2026-12-08T18:56:32+00:00"
+    }
+  },
+  {
+    "sujet_id": "00e5716fbd09",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Valve désactive le mode en ligne de Portal 2 sur Steam",
+    "sous_titre": "Une mise à jour surprise bloque la recherche de partenaires face à une faille critique",
+    "points": [
+      {
+        "titre": "La fin du mode coop en ligne",
+        "texte": "Valve a entièrement désactivé le système de recherche de partenaires en ligne sur la version Steam du jeu."
+      },
+      {
+        "titre": "Une menace de faille de sécurité",
+        "texte": "Cette décision intervient après des alertes sur Discord concernant une faille d'exécution de code à distance visant les jeux sous moteur Source."
+      },
+      {
+        "titre": "Un correctif minimaliste",
+        "texte": "La dernière mise à jour évoque de simples corrections de sécurité, sans préciser quand le mode en ligne sera rétabli."
+      }
+    ],
+    "a_retenir": "Valve coupe le mode en ligne de Portal 2 sur Steam pour contrer une potentielle faille de sécurité.",
+    "voix": {
+      "couverture": "Valve vient de désactiver le mode en ligne de Portal 2 sur Steam.",
+      "points": [
+        "La recherche de partenaires en ligne a été entièrement coupée par le studio.",
+        "Des alertes visaient une faille de sécurité touchant les vieux jeux du moteur Source.",
+        "La dernière mise à jour reste très discrète sur un éventuel retour du mode coopératif."
+      ],
+      "retenir": "Il faudra patienter avant de retrouver le mode en ligne de Portal 2 sur PC."
+    },
+    "prononciation": {
+      "Portal 2": "Portale Deux",
+      "Steam": "Stime"
+    },
+    "legende": "Coup dur pour les fans de coopération sur PC ! Valve vient de prendre une décision radicale en désactivant la recherche de partenaires en ligne sur Portal 2 via Steam.\n\nCette mesure fait suite à des avertissements lancés sur Discord par des modérateurs concernant une faille de type RCE touchant les anciens jeux tournant sur le moteur Source. Même si Valve reste discret dans ses notes de mise à jour, la prudence est donc de mise pour protéger les joueurs.\n\nPour l'instant, aucune date de retour n'a été communiquée par le studio, et le problème semble principalement cibler la version PC. Et toi, tu jouais encore au mode coop de ce jeu ?\n\nSources : PC Gamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Portal2 #Valve #Steam #PC #ValveSoftware #Coop",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/platformer/valve-disables-portal-2-co-op-matchmaking-amid-source-engine-hacking-scare/"
+      }
+    ],
+    "score_tri": 1.98,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-08T18:46:14+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.3,
+    "voix_off": true,
+    "video": "data/videos/00e5716fbd09.mp4",
+    "telegram": {
+      "message_id": 675,
+      "envoye_le": "2026-12-08T18:56:34+00:00"
+    }
   }
 ]

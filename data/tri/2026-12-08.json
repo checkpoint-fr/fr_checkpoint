@@ -319,5 +319,160 @@
     ],
     "propose_le": "2026-12-08T17:01:13+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "adventures",
+      "cozy",
+      "garfield",
+      "nickelodeon",
+      "spongebob"
+    ],
+    "titre": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+    "score": 2.82,
+    "nb_sources": 2,
+    "sources": [
+      "PlayStation Blog",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-08T15:02:10+00:00",
+    "mots_cles": [
+      "nickelodeon",
+      "garfield",
+      "spongebob",
+      "cozy",
+      "adventures"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Animal Crossing Is Officially Getting Some Competition From Nickelodeon and Spongebob",
+        "lien": "https://www.polygon.com/nickelodeon-cozy-adventures-game-trailer-reveal/",
+        "resume": "Nickelodeon Cozy Adventures is a new Animal Crossing competitor starring SpongeBob, Korra, and Garfield as villagers",
+        "publie_le": "2026-12-08T15:02:10+00:00"
+      },
+      {
+        "source": "PlayStation Blog",
+        "type": "officiel",
+        "langue": "en",
+        "titre": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+        "lien": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
+        "resume": "Have you ever wanted to hang out with Nickelodeon characters from iconic franchises including SpongeBob, Avatar the Last Airbender, TMNT, and Garfield? Well, that’s what Nickelodeon Cozy Adventures is all about! A bright, colorful and cozy journey awaits, where you and your favorite Nickelodeon characters come together in an all-new camp experience. You’ll begin this […]",
+        "publie_le": "2026-12-08T13:30:15+00:00"
+      }
+    ],
+    "propose_le": "2026-12-08T18:46:13+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "2",
+      "4",
+      "awards",
+      "back",
+      "beta",
+      "blood",
+      "steamdb"
+    ],
+    "titre": "Back 4 Blood 2 leaked by SteamDB beta test listing",
+    "score": 1.99,
+    "nb_sources": 2,
+    "sources": [
+      "IGN",
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-08T18:40:38+00:00",
+    "mots_cles": [
+      "steamdb",
+      "beta",
+      "blood",
+      "awards",
+      "back",
+      "4",
+      "2"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Back 4 Blood 2 leaked by SteamDB beta test listing",
+        "lien": "https://www.pcgamer.com/games/fps/back-4-blood-2-leaked-by-steamdb-beta-test-listing/",
+        "resume": "Just two days before The Game Awards.",
+        "publie_le": "2026-12-08T18:40:38+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Back 4 Blood 2 Closed Beta Leaks on SteamDB, Right Before The Game Awards",
+        "lien": "https://www.ign.com/articles/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the-game-awards",
+        "resume": "Ever since Back 4 Blood stopped receiving new updates all the way back in 2023, we've known that developer Turtle Rock has been working on something new. Well, a closed beta for Back 4 Blood 2 just leaked on SteamDB.",
+        "publie_le": "2026-12-08T16:44:17+00:00"
+      }
+    ],
+    "propose_le": "2026-12-08T18:46:13+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "2",
+      "disables",
+      "engine",
+      "matchmaking",
+      "portal",
+      "source",
+      "valve"
+    ],
+    "titre": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
+    "score": 1.98,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-08T18:37:04+00:00",
+    "mots_cles": [
+      "disables",
+      "matchmaking",
+      "engine",
+      "source",
+      "valve",
+      "portal",
+      "2"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
+        "lien": "https://www.pcgamer.com/games/puzzle/valve-disables-portal-2s-find-a-friend-matchmaking-and-it-sure-looks-like-a-newly-discovered-source-engine-exploit-is-to-blame/",
+        "resume": "An RCE targeting older Source engine games came to light earlier this week.",
+        "publie_le": "2026-12-08T18:37:04+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Valve disables Portal 2 co-op matchmaking amid Source engine hacking scare",
+        "lien": "https://www.gamesradar.com/games/platformer/valve-disables-portal-2-co-op-matchmaking-amid-source-engine-hacking-scare/",
+        "resume": "Better safe than sorry",
+        "publie_le": "2026-12-07T21:01:02+00:00"
+      }
+    ],
+    "propose_le": "2026-12-08T18:46:13+00:00",
+    "creneau": "actu_soir"
   }
 ]
