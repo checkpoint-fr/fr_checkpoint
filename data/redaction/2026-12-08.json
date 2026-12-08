@@ -190,5 +190,183 @@
       "envoye_le": "2026-12-08T10:01:45+00:00"
     },
     "decide_le": "2026-12-08T11:05:43+00:00"
+  },
+  {
+    "sujet_id": "ef659a938851",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Ton bilan PlayStation 2026 est dispo",
+    "sous_titre": "Découvre tes stats de jeu, tes trophées et ton temps passé sur PS4 et PS5.",
+    "points": [
+      {
+        "titre": "Un récap complet",
+        "texte": "Retrouve tes jeux les plus joués, tes genres favoris, ton nombre total d'heures et tes trophées obtenus cette année."
+      },
+      {
+        "titre": "De nouvelles stats",
+        "texte": "Observe la croissance de ta bibliothèque de jeux et accède à un Panthéon de tes meilleurs jeux depuis deux mille dix-neuf."
+      },
+      {
+        "titre": "Des récompenses exclusives",
+        "texte": "Termine l'expérience pour débloquer un avatar unique et ta carte récapitulative à partager."
+      }
+    ],
+    "a_retenir": "Il faut avoir joué au moins dix heures pour y accéder avant le huit janvier.",
+    "voix": {
+      "couverture": "Ton bilan PlayStation 2026 est enfin disponible.",
+      "points": [
+        "Retrouve tes jeux favoris, tes heures de jeu et tes trophées.",
+        "Découvre l'évolution de ta bibliothèque et tes anciens classements.",
+        "Obtiens un avatar exclusif en terminant ton bilan."
+      ],
+      "retenir": "Pense à le consulter avant le huit janvier."
+    },
+    "prononciation": {},
+    "legende": "Le moment est venu de faire le point sur tes sessions de l'année écoulée.\n\nPlayStation lance son bilan annuel pour toutes les personnes qui possèdent un compte et ont joué sur console.\n\nTu pourras y voir tes statistiques détaillées, tes moments forts et récupérer un avatar inédit en terminant le parcours.\n\nEt toi, tu as passé combien d'heures sur tes jeux cette année ?\n\nSources : PlayStation Blog\n\n#checkpointfr #jeuxvideo #gaming #PlayStation #PS5 #PS4 #Sony #PlayStationPlus #Trophees",
+    "sources": [
+      {
+        "nom": "PlayStation Blog",
+        "lien": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/"
+      }
+    ],
+    "score_tri": 2.36,
+    "creneau": "gta6",
+    "redige_le": "2026-12-08T17:01:13+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 22.4,
+    "voix_off": true,
+    "video": "data/videos/ef659a938851.mp4",
+    "telegram": {
+      "message_id": 662,
+      "envoye_le": "2026-12-08T17:07:18+00:00"
+    }
+  },
+  {
+    "sujet_id": "d6cf694480e1",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Une nouvelle mise à jour pour GTA VI",
+    "sous_titre": "Rockstar déploie le patch 930.087.001 sur PS5 et Xbox Series X/S.",
+    "points": [
+      {
+        "titre": "Correction des sauvegardes",
+        "texte": "Le patch s'attaque encore aux bugs d'autosave qui posent problème depuis la sortie du jeu."
+      },
+      {
+        "titre": "Missions bloquées",
+        "texte": "Plusieurs missions majeures comme Fully Catered, Power Play et The Cartel Heist sont enfin réparées."
+      },
+      {
+        "titre": "Poids de la mise à jour",
+        "texte": "Le fichier pèse environ six cents mégaoctets sur PlayStation 5 et près d'un gigaoctet et demi sur Xbox."
+      }
+    ],
+    "a_retenir": "Rockstar continue de corriger les soucis techniques de GTA VI avec ce nouveau patch correctif.",
+    "voix": {
+      "couverture": "Une nouvelle mise à jour vient de tomber pour GTA VI.",
+      "points": [
+        "Le patch corrige enfin les fichus bugs de sauvegarde automatique.",
+        "Plusieurs missions bloquées sont réparées pour éviter de perdre ta progression.",
+        "La mise à jour pèse environ six cents mégaoctets sur PlayStation 5."
+      ],
+      "retenir": "Rockstar continue de peaufiner son jeu avec ce nouveau correctif."
+    },
+    "prononciation": {
+      "Fully Catered": "Fouli Katéred",
+      "Power Play": "Paoueur Plé",
+      "The Cartel Heist": "Ze Kartel Heïste"
+    },
+    "legende": "Rockstar ne lâche rien et sort déjà un nouveau patch correctif pour GTA VI sur consoles de salon. Cette mise à jour numéro 930.087.001 vise principalement à régler les soucis de sauvegarde automatique qui agacent les joueurs depuis le lancement. Elle corrige aussi des blocages de progression dans des missions importantes. \n\nLes équipes continuent de stabiliser le jeu après de précédentes mises à jour déployées fin novembre. Le fichier est déjà disponible au téléchargement sur PlayStation 5 et Xbox Series X/S.\n\nEt toi, tu as rencontré des bugs de sauvegarde sur GTA VI ?\n\nSources : Eurogamer, VGC\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #Rockstar #PlayStation5 #XboxSeriesX #Action #OpenWorld",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/"
+      }
+    ],
+    "score_tri": 1.53,
+    "creneau": "gta6",
+    "redige_le": "2026-12-08T17:01:13+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.7,
+    "voix_off": true,
+    "video": "data/videos/d6cf694480e1.mp4",
+    "telegram": {
+      "message_id": 664,
+      "envoye_le": "2026-12-08T17:07:19+00:00"
+    }
+  },
+  {
+    "sujet_id": "a16b365ee1da",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Ananta se dévoile dans un trailer de gameplay",
+    "sous_titre": "Le jeu d'action en monde ouvert de NetEase se montre à l'approche de sa sortie",
+    "points": [
+      {
+        "titre": "Une sortie en janvier 2027",
+        "texte": "Ananta sortira le 15 janvier 2027 sur PC, PS5, iOS et Android. Ce jeu d'action gratuit est développé par Naked Rain pour NetEase Games."
+      },
+      {
+        "titre": "Quatre personnages jouables",
+        "texte": "Tu pourras incarner quatre profils de policiers : le Captain, Taffy, Richie et Seymour, chacun avec ses propres capacités de combat."
+      },
+      {
+        "titre": "Un grand monde ouvert urbain",
+        "texte": "Le titre te permettra d'explorer librement Nova City et Chongxiao à moto, à vélo, en camion ou en jet-ski, et de profiter de nombreuses activités."
+      }
+    ],
+    "a_retenir": "Ananta sera disponible gratuitement dès le 15 janvier 2027 sur PC, consoles et mobiles.",
+    "voix": {
+      "couverture": "Découvre huit minutes de gameplay pour Ananta, le nouveau monde ouvert gratuit.",
+      "points": [
+        "Le jeu sortira le quinze janvier deux mille vingt-sept sur PC, PlayStation cinq, iOS et Android.",
+        "Tu pourras incarner quatre personnages différents avec leurs propres mécaniques de combat.",
+        "Il sera possible d'explorer deux grandes villes et de participer à de nombreuses activités."
+      ],
+      "retenir": "Ananta débarquera gratuitement dès le début de l'année prochaine."
+    },
+    "prononciation": {
+      "Ananta": "Ananta",
+      "NetEase": "Nette-Isse",
+      "Naked Rain": "Néked Ré-ine",
+      "Nova City": "Nova Siti",
+      "Chongxiao": "Chong-chiao",
+      "Captain": "Capitène",
+      "Taffy": "Taffi",
+      "Richie": "Richie",
+      "Seymour": "Seymour"
+    },
+    "legende": "Le futur jeu d'action en monde ouvert Ananta refait parler de lui à l'approche de son lancement. NetEase vient de diffuser une longue vidéo montrant huit minutes de gameplay pour présenter son univers urbain au design inspiré des animes.\n\nCe jeu gratuit propose d'incarner quatre policiers aux styles variés dans les villes de Nova City et Chongxiao. Entre combats au corps-à-corps, exploration libre et activités du quotidien, le titre se positionne comme une alternative intrigante.\n\nEt toi, tu as prévu de tester Ananta lors de sa sortie ?\n\nSources : Gameblog, JV\n\n#checkpointfr #jeuxvideo #gaming #Ananta #NetEase #PC #PS5 #Android #iOS #Action #RPG",
+    "sources": [
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/gta-6-ananta-gameplay-728469?utm_source=RSS"
+      },
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2119043/open-world-gratuit-a-la-gta-la-nouvelle-video-de-8-minutes-d-ananta-montre-toutes-les-possibilites-de-ce-jeu-au-design-cartoon.htm"
+      }
+    ],
+    "score_tri": 1.39,
+    "creneau": "gta6",
+    "redige_le": "2026-12-08T17:01:13+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.2,
+    "voix_off": true,
+    "video": "data/videos/a16b365ee1da.mp4",
+    "telegram": {
+      "message_id": 666,
+      "envoye_le": "2026-12-08T17:07:21+00:00"
+    }
   }
 ]
