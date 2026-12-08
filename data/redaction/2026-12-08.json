@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "7bcfd57eeee0",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La fin deja pour Assassin's Creed Black Flag Resynced",
@@ -60,7 +60,12 @@
       "message_id": 653,
       "envoye_le": "2026-12-08T10:01:41+00:00"
     },
-    "decide_le": "2026-12-08T11:05:05+00:00"
+    "decide_le": "2026-12-08T11:05:05+00:00",
+    "instagram": {
+      "media_id": "18110936462372768",
+      "lien": "https://www.instagram.com/reel/Dgr5v4OJxlg/",
+      "publie_le": "2026-12-08T11:31:54+00:00"
+    }
   },
   {
     "sujet_id": "558e27bfd30e",
