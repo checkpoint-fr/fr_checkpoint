@@ -64,7 +64,7 @@
   },
   {
     "sujet_id": "558e27bfd30e",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Valorant passe par la case film d animation avec Fortiche",
@@ -119,11 +119,12 @@
     "telegram": {
       "message_id": 655,
       "envoye_le": "2026-12-08T10:01:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T11:05:41+00:00"
   },
   {
     "sujet_id": "40316e4b1755",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Rayman Legends Retold cache un message anti‑IA",
@@ -182,6 +183,7 @@
     "telegram": {
       "message_id": 657,
       "envoye_le": "2026-12-08T10:01:45+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T11:05:43+00:00"
   }
 ]
