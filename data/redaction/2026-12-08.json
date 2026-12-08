@@ -193,7 +193,7 @@
   },
   {
     "sujet_id": "ef659a938851",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Ton bilan PlayStation 2026 est dispo",
@@ -242,7 +242,12 @@
       "message_id": 662,
       "envoye_le": "2026-12-08T17:07:18+00:00"
     },
-    "decide_le": "2026-12-08T17:57:34+00:00"
+    "decide_le": "2026-12-08T17:57:34+00:00",
+    "instagram": {
+      "media_id": "17918081388472656",
+      "lien": "https://www.instagram.com/reel/Dgsp0zvBfPe/",
+      "publie_le": "2026-12-08T18:32:01+00:00"
+    }
   },
   {
     "sujet_id": "d6cf694480e1",
