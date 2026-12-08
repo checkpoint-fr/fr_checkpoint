@@ -305,7 +305,7 @@
   },
   {
     "sujet_id": "a16b365ee1da",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Ananta se dévoile dans un trailer de gameplay",
@@ -367,6 +367,7 @@
     "telegram": {
       "message_id": 666,
       "envoye_le": "2026-12-08T17:07:21+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T17:57:05+00:00"
   }
 ]
