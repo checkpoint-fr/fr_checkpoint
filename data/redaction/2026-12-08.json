@@ -246,7 +246,7 @@
   },
   {
     "sujet_id": "d6cf694480e1",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Une nouvelle mise à jour pour GTA VI",
@@ -302,7 +302,8 @@
     "telegram": {
       "message_id": 664,
       "envoye_le": "2026-12-08T17:07:19+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T17:57:37+00:00"
   },
   {
     "sujet_id": "a16b365ee1da",
