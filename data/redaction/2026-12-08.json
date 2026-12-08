@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "7bcfd57eeee0",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La fin deja pour Assassin's Creed Black Flag Resynced",
@@ -59,7 +59,8 @@
     "telegram": {
       "message_id": 653,
       "envoye_le": "2026-12-08T10:01:41+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T11:05:05+00:00"
   },
   {
     "sujet_id": "558e27bfd30e",
