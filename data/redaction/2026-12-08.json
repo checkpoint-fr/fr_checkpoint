@@ -438,7 +438,7 @@
   },
   {
     "sujet_id": "52df092659b7",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Back 4 Blood 2 vient de fuiter sur Steam",
@@ -496,7 +496,8 @@
     "telegram": {
       "message_id": 673,
       "envoye_le": "2026-12-08T18:56:32+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T21:27:32+00:00"
   },
   {
     "sujet_id": "00e5716fbd09",
