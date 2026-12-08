@@ -379,7 +379,7 @@
   },
   {
     "sujet_id": "a1005b7e554d",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "SpongeBob et Garfield débarquent dans un jeu façon Animal Crossing",
@@ -434,7 +434,12 @@
       "message_id": 671,
       "envoye_le": "2026-12-08T18:56:30+00:00"
     },
-    "decide_le": "2026-12-08T21:27:26+00:00"
+    "decide_le": "2026-12-08T21:27:26+00:00",
+    "instagram": {
+      "media_id": "18118863143049744",
+      "lien": "https://www.instagram.com/reel/Dgs-D_YSb1S/",
+      "publie_le": "2026-12-08T21:28:59+00:00"
+    }
   },
   {
     "sujet_id": "52df092659b7",
@@ -501,7 +506,7 @@
   },
   {
     "sujet_id": "00e5716fbd09",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Valve désactive le mode en ligne de Portal 2 sur Steam",
@@ -556,6 +561,7 @@
     "telegram": {
       "message_id": 675,
       "envoye_le": "2026-12-08T18:56:34+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T21:27:37+00:00"
   }
 ]
