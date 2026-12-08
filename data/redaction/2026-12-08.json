@@ -379,7 +379,7 @@
   },
   {
     "sujet_id": "a1005b7e554d",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "SpongeBob et Garfield débarquent dans un jeu façon Animal Crossing",
@@ -433,7 +433,8 @@
     "telegram": {
       "message_id": 671,
       "envoye_le": "2026-12-08T18:56:30+00:00"
-    }
+    },
+    "decide_le": "2026-12-08T21:27:26+00:00"
   },
   {
     "sujet_id": "52df092659b7",
