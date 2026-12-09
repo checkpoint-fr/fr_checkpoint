@@ -57,7 +57,7 @@
     "defauts_voix": [],
     "duree": 31.2,
     "voix_off": true,
-    "video": "data/videos/4ddfca2c8864.mp4",
+    "video": "",
     "telegram": {
       "message_id": 580,
       "envoye_le": "2026-12-05T09:39:44+00:00"
@@ -126,7 +126,7 @@
     "defauts_voix": [],
     "duree": 33.5,
     "voix_off": true,
-    "video": "data/videos/56c1714cc6bb.mp4",
+    "video": "",
     "telegram": {
       "message_id": 582,
       "envoye_le": "2026-12-05T09:39:46+00:00"
@@ -219,7 +219,7 @@
     "defauts_voix": [],
     "duree": 26.4,
     "voix_off": true,
-    "video": "data/videos/b8850bae636e.mp4",
+    "video": "",
     "telegram": {
       "message_id": 588,
       "envoye_le": "2026-12-05T17:13:45+00:00"
@@ -290,7 +290,7 @@
     "defauts_voix": [],
     "duree": 36.1,
     "voix_off": true,
-    "video": "data/videos/7a42519a7646.mp4",
+    "video": "",
     "telegram": {
       "message_id": 590,
       "envoye_le": "2026-12-05T17:13:47+00:00"
@@ -348,7 +348,7 @@
     "defauts_voix": [],
     "duree": 30.4,
     "voix_off": true,
-    "video": "data/videos/4098caa94faa.mp4",
+    "video": "",
     "telegram": {
       "message_id": 592,
       "envoye_le": "2026-12-05T17:13:49+00:00"
@@ -401,7 +401,7 @@
     "defauts_voix": [],
     "duree": 25.4,
     "voix_off": true,
-    "video": "data/videos/5c3585544a7d.mp4",
+    "video": "",
     "telegram": {
       "message_id": 594,
       "envoye_le": "2026-12-05T17:20:51+00:00"
@@ -462,7 +462,7 @@
     "defauts_voix": [],
     "duree": 31.4,
     "voix_off": true,
-    "video": "data/videos/581bb33f0ed2.mp4",
+    "video": "",
     "telegram": {
       "message_id": 596,
       "envoye_le": "2026-12-05T17:20:53+00:00"
@@ -518,7 +518,7 @@
     "defauts_voix": [],
     "duree": 29.7,
     "voix_off": true,
-    "video": "data/videos/3ab766ed20c3.mp4",
+    "video": "",
     "telegram": {
       "message_id": 598,
       "envoye_le": "2026-12-05T17:20:56+00:00"
@@ -584,7 +584,7 @@
     "defauts_voix": [],
     "duree": 29.0,
     "voix_off": true,
-    "video": "data/videos/1948d9f0ae24.mp4",
+    "video": "",
     "telegram": {
       "message_id": 603,
       "envoye_le": "2026-12-05T18:51:35+00:00"
@@ -644,7 +644,7 @@
     "defauts_voix": [],
     "duree": 29.4,
     "voix_off": true,
-    "video": "data/videos/66231ba2c94c.mp4",
+    "video": "",
     "telegram": {
       "message_id": 605,
       "envoye_le": "2026-12-05T18:51:38+00:00"
