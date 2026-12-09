@@ -688,7 +688,7 @@
   },
   {
     "sujet_id": "7a6c44d09186",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le studio de Batman Arkham Shadow renaît en indépendant",
@@ -759,7 +759,8 @@
     "telegram": {
       "message_id": 710,
       "envoye_le": "2026-12-09T18:56:01+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:25:56+00:00"
   },
   {
     "sujet_id": "145aeeb28f8e",
