@@ -838,7 +838,7 @@
   },
   {
     "sujet_id": "991700909244",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les jeux du PlayStation Plus Extra et Premium de decembre",
@@ -899,7 +899,12 @@
       "message_id": 714,
       "envoye_le": "2026-12-09T18:56:06+00:00"
     },
-    "decide_le": "2026-12-09T20:25:37+00:00"
+    "decide_le": "2026-12-09T20:25:37+00:00",
+    "instagram": {
+      "media_id": "17916499464482482",
+      "lien": "https://www.instagram.com/reel/Dgvb9mJT8Mq/",
+      "publie_le": "2026-12-09T20:28:34+00:00"
+    }
   },
   {
     "sujet_id": "888edf018bd2",
@@ -1613,7 +1618,7 @@
   },
   {
     "sujet_id": "849a9b4de783",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Injustice 3 leak : artworks et images en avance",
@@ -1665,6 +1670,7 @@
     "telegram": {
       "message_id": 744,
       "envoye_le": "2026-12-09T19:23:08+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:27:50+00:00"
   }
 ]
