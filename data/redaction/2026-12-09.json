@@ -522,7 +522,7 @@
   },
   {
     "sujet_id": "d015ebd8a935",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI : faut-il tuer ou épargner Kyle",
@@ -578,7 +578,12 @@
       "message_id": 700,
       "envoye_le": "2026-12-09T17:25:57+00:00"
     },
-    "decide_le": "2026-12-09T20:22:39+00:00"
+    "decide_le": "2026-12-09T20:22:39+00:00",
+    "instagram": {
+      "media_id": "17969838945249144",
+      "lien": "https://www.instagram.com/reel/DgvbZ7Ot6F7/",
+      "publie_le": "2026-12-09T20:23:53+00:00"
+    }
   },
   {
     "sujet_id": "b8ef0b92c74f",
@@ -630,7 +635,7 @@
   },
   {
     "sujet_id": "3847b5c7bfc2",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Terminer GTA VI sans tuer personne est possible",
@@ -678,7 +683,8 @@
     "telegram": {
       "message_id": 704,
       "envoye_le": "2026-12-09T17:26:00+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:22:51+00:00"
   },
   {
     "sujet_id": "7a6c44d09186",
