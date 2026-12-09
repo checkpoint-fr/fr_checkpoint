@@ -1491,7 +1491,7 @@
   },
   {
     "sujet_id": "52b941e88095",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Une mise a jour mysterieuse relance les rumeurs sur Persona 6",
@@ -1545,7 +1545,8 @@
     "telegram": {
       "message_id": 740,
       "envoye_le": "2026-12-09T19:23:05+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:27:41+00:00"
   },
   {
     "sujet_id": "7c7d18204b4e",
