@@ -764,7 +764,7 @@
   },
   {
     "sujet_id": "145aeeb28f8e",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Le jeu de collection DokeV sort enfin de son silence",
@@ -833,7 +833,8 @@
     "telegram": {
       "message_id": 712,
       "envoye_le": "2026-12-09T18:56:04+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:01+00:00"
   },
   {
     "sujet_id": "991700909244",
