@@ -183,5 +183,493 @@
     "creneau": "actu",
     "redige_le": "2026-12-09T09:31:11+00:00",
     "alertes": []
+  },
+  {
+    "sujet_id": "daa5bae4e8f2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Joue a GTA VI sur ta tele Samsung sans console",
+    "sous_titre": "Microsoft et Samsung s'associent pour lancer le cloud gaming sur les TV connectees",
+    "points": [
+      {
+        "titre": "Du cloud gaming sans console",
+        "texte": "Il est desormais possible de lancer GTA VI directement sur certains modeles de televisions Samsung via Xbox Cloud Gaming, sans avoir besoin d'une console."
+      },
+      {
+        "titre": "Pas besoin de racheter le jeu",
+        "texte": "Si tu possedes deja une copie du jeu, tu n'as pas besoin de repasser a la caisse. Les nouveaux joueurs peuvent l'acheter directement depuis l'application Xbox de la tele."
+      },
+      {
+        "titre": "Le materiel requis",
+        "texte": "Cette fonctionnalite est disponible sur les modeles Samsung sortis a partir de deux mille vingt et un. Il est conseille d'avoir une connexion d'au moins vingt mégabits par seconde."
+      }
+    ],
+    "a_retenir": "Tu peux desormais jouer a GTA VI sur ta tele Samsung sans console grace au cloud gaming.",
+    "voix": {
+      "couverture": "Tu peux enfin jouer a GTA VI sur ta tele Samsung sans console !",
+      "points": [
+        "Le jeu arrive sur les televisions connectees grace a Xbox Cloud Gaming.",
+        "Si tu possedes dejà le titre, tu n'as pas besoin de le racheter.",
+        "Il te faut juste un ecran compatible sorti a partir de deux mille vingt et un et une bonne connexion."
+      ],
+      "retenir": "Une manette, une tele et c'est parti pour le cloud gaming."
+    },
+    "prononciation": {},
+    "legende": "Grande nouvelle pour tous les joueurs qui n'ont pas de console sous la main. Microsoft vient d'annoncer l'arrivee de GTA VI sur les televisions connectees Samsung grace au cloud gaming. Une premiere qui permet de profiter du titre directement depuis son ecran, sans telechargement ni materiel supplementaire.\n\nSi tu possedes deja le jeu, bonne nouvelle : tu n'as pas besoin de l'acheter une seconde fois. Il te suffit de lancer l'application Xbox sur ta tele compatible pour commencer a jouer. Pour les autres, l'achat est directement disponible via l'application.\n\nEt toi, tu comptes tester GTA VI sur ta television ? 🎮📺🔥\n\nSources : Eurogamer, Xbox Wire\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #Samsung #Xbox #CloudGaming #RockstarGames #SmartTV",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming"
+      },
+      {
+        "nom": "Xbox Wire",
+        "lien": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+      }
+    ],
+    "score_tri": 2.56,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:00:07+00:00",
+    "alertes": [],
+    "defauts_voix": [
+      "3 mots sautés"
+    ],
+    "duree": 24.2,
+    "voix_off": true,
+    "video": "data/videos/daa5bae4e8f2.mp4",
+    "telegram": {
+      "message_id": 686,
+      "envoye_le": "2026-12-09T17:10:41+00:00"
+    }
+  },
+  {
+    "sujet_id": "ec5a3a44b83d",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Les debats sur le couple de GTA VI etonnent Rockstar",
+    "sous_titre": "Le studio s'attendait a tout, mais pas a cette reaction precise sur Jason et Lucia",
+    "points": [
+      {
+        "titre": "Une romance au coeur de l'histoire",
+        "texte": "Au debut du jeu, Jason et Lucia veulent etre ensemble et leur relation prend une place importante dans l'aventure."
+      },
+      {
+        "titre": "Trouver le bon equilibre",
+        "texte": "Rockstar voulait eviter d'imposer cette romance aux joueurs ou de creer des situations irritantes avec un partenaire envahissant."
+      },
+      {
+        "titre": "Une reaction inattendue",
+        "texte": "Le studio n'avait jamais pense que certains joueurs rejetteraient le jeu a cause de cette relation virtuelle."
+      }
+    ],
+    "a_retenir": "Rockstar a ete surpris par les critiques sur la relation entre Jason et Lucia dans GTA VI.",
+    "voix": {
+      "couverture": "Les developpeurs de GTA VI ne s'attendaient vraiment pas a cette reaction sur le couple.",
+      "points": [
+        "Au debut du jeu, Jason et Lucia veulent absolument rester ensemble.",
+        "Le studio voulait eviter d'imposer une relation lourde ou agacante pour les joueurs.",
+        "Rockstar reconnait n'avoir jamais anticipe ce debat sur la romance virtuelle."
+      ],
+      "retenir": "Le studio avoue avoir ete surpris par ces reactions inattendues."
+    },
+    "prononciation": {},
+    "legende": "La communication autour de GTA VI ne cesse de faire parler. Parmi les nombreuses reactions des joueurs depuis la sortie, une polemique particuliere a fortement surpris les equipes de Rockstar. Le co-directeur du studio revient sur les debats inattendus nes de la relation entre les deux protagonistes.\n\nLe studio s'attendait a bon nombre de controverses habituelles avec cette franchise. Pourtant, c'est bien l'idee de vivre une relation virtuelle avec un partenaire qui a le plus surpris les developpeurs face aux critiques de certains joueurs.\n\nEt toi, que penses-tu du couple forme par Jason et Lucia ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #JasonEtLucia #ActualiteJeuxVideo #JeuxVideo #PlayStation5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-knew-people-would-say-thats-not-my-gta-in-response-to-grand-theft-auto-6s-relationship-but-you-cant-listen-to-too-much-of-it/"
+      }
+    ],
+    "score_tri": 0.96,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:00:07+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.1,
+    "voix_off": true,
+    "video": "data/videos/ec5a3a44b83d.mp4",
+    "telegram": {
+      "message_id": 688,
+      "envoye_le": "2026-12-09T17:10:43+00:00"
+    }
+  },
+  {
+    "sujet_id": "fc0b09085474",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Une fausse animation de GTA VI pioche du plagiat et de l'intelligence artificielle",
+    "sous_titre": "Une vidéo montrant Jason et Lucia s'avère être une création générative volée à un artiste",
+    "points": [
+      {
+        "titre": "Un carton sur les réseaux",
+        "texte": "Une animation mettant en scène Jason et Lucia a explosé sur Twitter avec plus de trois millions de vues, avant de cartonner sur Instagram."
+      },
+      {
+        "titre": "Du plagiat par intelligence artificielle",
+        "texte": "La vidéo est en réalité un vol d'une animation originale signée par l'artiste Darent Z Art, modifiée par de l'intelligence artificielle générative."
+      },
+      {
+        "titre": "Une prise de conscience",
+        "texte": "De nombreux internautes expriment leur choc de ne pas avoir repéré immédiatement la supercherie, témoignant des progrès trompeurs de ces outils."
+      }
+    ],
+    "a_retenir": "Cette polémique rappelle la difficulté grandissante à distinguer la vraie création artistique du contenu généré.",
+    "voix": {
+      "couverture": "Une fausse animation de GTA VI piège des millions de spectateurs",
+      "points": [
+        "La vidéo montre les deux héros dans une scène qui a cumulé trois millions de vues sur Twitter.",
+        "Il s'agit en réalité d'un vol de création artistique passé par les outils d'intelligence artificielle.",
+        "Beaucoup d'internautes s'inquiètent de la difficulté croissante à repérer ces fausses images."
+      ],
+      "retenir": "Cette affaire montre que le faux contenu devient de plus en plus difficile à dénicher."
+    },
+    "prononciation": {},
+    "legende": "Une fausse animation de GTA VI fait beaucoup parler sur les réseaux sociaux. La vidéo, qui montre les deux protagonistes dans une situation surprenante, a cumulé des millions de vues avant d'être démasquée.\n\nIl s'agit en fait d'un plagiat utilisant de l'intelligence artificielle générative à partir du travail d'un artiste. De nombreux internautes ont avoué avoir eu du mal à repérer la supercherie, tant le résultat est trompeur.\n\nEt toi, arrives-tu à repérer facilement les contenus générés par intelligence artificielle ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #JasonetLucia #Rockstar #IntelligenceArtificielle #Art #Internet #Polémique",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/a-stolen-gta-6-animation-has-become-a-flashpoint-for-hard-to-spot-gen-ai-slop/"
+      }
+    ],
+    "score_tri": 0.95,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:00:07+00:00",
+    "alertes": [
+      "accroche : 82/70 car."
+    ],
+    "defauts_voix": [],
+    "duree": 29.4,
+    "voix_off": true,
+    "video": "data/videos/fc0b09085474.mp4",
+    "telegram": {
+      "message_id": 690,
+      "envoye_le": "2026-12-09T17:10:45+00:00"
+    }
+  },
+  {
+    "sujet_id": "a219325c8045",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le code du coffre de Chatfield Storage & Logistics dans GTA VI",
+    "sous_titre": "Trouve le code secret et les récompenses cachées dans cette zone de GTA VI",
+    "points": [
+      {
+        "titre": "Emplacement du coffre",
+        "texte": "Le coffre se trouve dans le bureau surélevé près de la route sur Waxman Island."
+      },
+      {
+        "titre": "Trouver le bon code",
+        "texte": "Ignore les fausses plaques d'immatriculation et inspecte l'ordinateur portable dans le conteneur rouge au nord-est. Le code est le 5800."
+      },
+      {
+        "titre": "Butin et récompenses",
+        "texte": "À l'intérieur du coffre, tu récupères environ six mille dollars, ainsi que le pistolet silencieux Quarter Mile ES9 et le véhicule Progen Purple Drank Emerus."
+      }
+    ],
+    "a_retenir": "Utilise le code 5800 pour piller le coffre en toute discrétion dans GTA VI.",
+    "voix": {
+      "couverture": "Trouve le code du coffre de Chatfield Storage et Logistics dans GTA VI",
+      "points": [
+        "Le coffre t attend dans le bureau surélevé de Waxman Island.",
+        "Ne cherche pas sur les fausses plaques, le bon code cinq mille huit cents est sur un ordinateur.",
+        "Tu gagnes six mille dollars, une arme unique et un véhicule rare."
+      ],
+      "retenir": "Pille cette zone en mode discrétion grâce à ce code."
+    },
+    "prononciation": {
+      "Chatfield Storage & Logistics": "Tchatfilde Storange et Lodjistiks",
+      "Waxman Island": "Wouaxman Aïlande",
+      "Quarter Mile ES9": "Quorteure Maïle Ès-Neuf",
+      "Progen Purple Drank Emerus": "Prodjen Peurpeul Dranke Émerusse"
+    },
+    "legende": "Besoin d'un coup de pouce pour piller discrètement le site de Chatfield Storage & Logistics dans GTA VI ? \n\nOublie les faux codes et dirige-toi directement vers le conteneur rouge au nord-est pour trouver l'indice sur un ordinateur portable. Le code 5800 te permettra d'ouvrir le coffre situé dans le bureau surélevé et de repartir avec six mille dollars en cash.\n\nEn explorant la zone, tu pourras aussi mettre la main sur le pistolet silencieux Quarter Mile ES9 et le véhicule Progen Purple Drank Emerus.\n\nEt toi, tu as déjà réussi ce braquage ? 🎮\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #Leonida #Guide #Astuce #PlayStation5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-chatfield-storage-logistics-safe-code-location-grand-theft-auto/"
+      }
+    ],
+    "score_tri": 0.93,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:11:10+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.2,
+    "voix_off": true,
+    "video": "data/videos/a219325c8045.mp4",
+    "telegram": {
+      "message_id": 693,
+      "envoye_le": "2026-12-09T17:18:48+00:00"
+    }
+  },
+  {
+    "sujet_id": "2cec72355beb",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Ton bilan PlayStation 2026 est enfin dispo",
+    "sous_titre": "Découvre ton temps de jeu et tes statistiques de l'année",
+    "points": [
+      {
+        "titre": "Le récap de ton année",
+        "texte": "Rends-toi sur wrapup.playstation.com avec ton compte PSN pour voir tes jeux préférés, tes trophées et tes heures."
+      },
+      {
+        "titre": "Les nouveautés de l'édition 2026",
+        "texte": "Sony ajoute l'évolution de ta bibliothèque, des stats communautaires et un Hall of Fame qui remonte jusqu'en 2019."
+      },
+      {
+        "titre": "Des récompenses à débloquer",
+        "texte": "En allant au bout du récap, tu obtiens un avatar exclusif et une carte à partager avec tes amis."
+      }
+    ],
+    "a_retenir": "Tu as jusqu'au 8 janvier 2027 pour consulter ton bilan et voir si GTA VI domine ton classement.",
+    "voix": {
+      "couverture": "Ton bilan PlayStation deux mille vingt-six est enfin disponible sur le net",
+      "points": [
+        "Connecte ton compte sur le site officiel pour retrouver tes statistiques et tes trophées",
+        "Cette année, découvre ton évolution mensuelle et un Hall of Fame rétro",
+        "Termine le parcours pour récupérer ton avatar exclusif et ta carte de profil"
+      ],
+      "retenir": "Tu as jusqu'au huit janvier pour profiter de ton récapitulatif"
+    },
+    "prononciation": {
+      "Resident Evil Requiem": "Rézident Évile Rékouiem",
+      "Control Resonant": "Kontrol Rézonannte"
+    },
+    "legende": "Sony vient de lancer le bilan PlayStation de l'année 2026. C'est le moment idéal pour comparer ton temps de jeu avec tes potes et voir quels titres ont rythmé tes sessions ces derniers mois. Entre les sorties du printemps et l'arrivée récente de GTA VI, tes stats risquent d'être intéressantes. Tu peux dès maintenant te connecter sur le site officiel pour découvrir ton récapitulatif complet, débloquer un avatar exclusif et partager ta carte.\n\nAttention, les données continuent d'être mises à jour jusqu'au 8 janvier prochain, donc n'hésite pas à y retourner pendant les vacances si tu enchaînes les missions. Dis-nous tout dans les commentaires : combien d'heures de jeu tu penses afficher au total cette année ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #PlayStation #PS5 #GTA6 #ResidentEvil #Sony",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/09/wrap-up-playstation-2026/"
+      }
+    ],
+    "score_tri": 0.93,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:11:10+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.3,
+    "voix_off": true,
+    "video": "data/videos/2cec72355beb.mp4",
+    "telegram": {
+      "message_id": 695,
+      "envoye_le": "2026-12-09T17:18:50+00:00"
+    }
+  },
+  {
+    "sujet_id": "a0bd0a228b73",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La British Heart Foundation utilise GTA VI pour enseigner le massage cardiaque",
+    "sous_titre": "Une scène marquante du jeu sert à sensibiliser le public au sauvetage de vies.",
+    "points": [
+      {
+        "titre": "Une association s'empare de GTA VI",
+        "texte": "La British Heart Foundation utilise une scène du jeu pour promouvoir l'apprentissage des gestes de premier secours."
+      },
+      {
+        "titre": "Apprendre à sauver des vies",
+        "texte": "L'association britannique montre comment un moment fort de GTA VI permet de sensibiliser les joueurs au massage cardiaque."
+      },
+      {
+        "titre": "Le jeu vidéo au service de la santé",
+        "texte": "Cette initiative originale utilise la culture pop pour encourager le public à se former aux urgences médicales."
+      }
+    ],
+    "a_retenir": "GTA VI sert d'outil pédagogique inattendu pour apprendre les gestes qui sauvent.",
+    "voix": {
+      "couverture": "La British Heart Foundation utilise GTA VI pour enseigner les gestes qui sauvent",
+      "points": [
+        "Une association se sert du jeu pour parler de santé",
+        "Une scène marquante est utilisée pour apprendre le massage cardiaque",
+        "Une belle façon de lier culture pop et premiers secours"
+      ],
+      "retenir": "GTA VI devient un outil inattendu pour sauver des vies"
+    },
+    "prononciation": {},
+    "legende": "Quand le jeu vidéo rencontre la réalité de la santé, cela donne des initiatives pour le moins surprenantes. La British Heart Foundation a décidé de s'appuyer sur l'un des moments marquants de GTA VI pour sensibiliser le grand public à l'importance du massage cardiaque et des gestes de premier secours.\n\nUne façon habile de détourner la pop culture pour la mettre au service d'une cause vitale et rappeler que les réflexes salvateurs s'apprennent partout. Et toi, tu imagines ton jeu préféré servir à ce genre de campagne ? Dis-le-nous en commentaire !\n\nSources : IGN\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #BritishHeartFoundation",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/the-british-heart-foundation-gta-6-cpr"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:11:10+00:00",
+    "alertes": [
+      "accroche : 78/70 car."
+    ],
+    "defauts_voix": [],
+    "duree": 22.6,
+    "voix_off": true,
+    "video": "data/videos/a0bd0a228b73.mp4",
+    "telegram": {
+      "message_id": 697,
+      "envoye_le": "2026-12-09T17:19:49+00:00"
+    }
+  },
+  {
+    "sujet_id": "d015ebd8a935",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "GTA VI : faut-il tuer ou épargner Kyle",
+    "sous_titre": "Ce choix lors d'une quête secondaire réserve une surprise monstrueuse et des récompenses différentes",
+    "points": [
+      {
+        "titre": "Une quête dès le chapitre 2",
+        "texte": "Au Starlet Motel, une affiche mène à la ferme McKittrick, où Kyle te demande de traiter ses champs en avion puis de récupérer des produits chimiques."
+      },
+      {
+        "titre": "Un bonus permanent d'endurance",
+        "texte": "En évitant de perdre de l'argent auprès du dealer, Kyle te donne une fraise mutante à manger, augmentant définitivement ton endurance."
+      },
+      {
+        "titre": "Une mutation en monstre rouge",
+        "texte": "Dans l'ultime mission « ... Buddy? », Kyle s'est transformé en colosse rouge et se retrouve assiégé par des soldats armés."
+      },
+      {
+        "titre": "Le choix final",
+        "texte": "Abattre Kyle rapporte 5 000 dollars, mais toucher son corps t'écrase. Le sauver permet de le regarder triompher des troupes."
+      }
+    ],
+    "a_retenir": "Tuer Kyle rapporte 5 000 dollars, mais l'épargner permet de le laisser écraser l'escouade militaire",
+    "voix": {
+      "couverture": "Dans GTA VI, un choix de quête transforme un fermier en monstre.",
+      "points": [
+        "Dès le chapitre deux, une affiche au motel te mène chez Kyle.",
+        "Ses produits chimiques t'offrent une fraise qui augmente ton endurance de façon permanente.",
+        "Plus tard, Kyle mute en géant rouge assiégé par des soldats.",
+        "L'abattre rapporte cinq mille dollars, mais tu peux aussi le laisser massacrer l'armée."
+      ],
+      "retenir": "Choisis bien entre cette prime en cash et la survie du mutant."
+    },
+    "prononciation": {
+      "Kyle": "Kaïle"
+    },
+    "legende": "D'après un guide publié par Polygon, GTA VI cacherait une quête secondaire particulièrement délirante baptisée « ... Buddy? ». Tout commence au chapitre 2 avec Kyle McKittrick, un fermier du comté de Kelly.\n\nAprès avoir récupéré des substances chimiques et mangé une fraise mutante qui augmente ton endurance de façon permanente, Kyle se transforme en une créature géante assiégée par des militaires.\n\nLe joueur doit alors trancher : l'éliminer pour empocher 5 000 dollars, ou l'épargner et le regarder décimer l'escouade armée.\n\nEt toi, tu choisirais l'argent ou tu laisserais vivre ce monstre ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #GTA #OpenWorld #ActionAventure #PS5 #XboxSeries",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-kill-or-spare-kyle-mckittrick-hulk/"
+      }
+    ],
+    "score_tri": 0.89,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:19:54+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.9,
+    "voix_off": true,
+    "video": "data/videos/d015ebd8a935.mp4",
+    "telegram": {
+      "message_id": 700,
+      "envoye_le": "2026-12-09T17:25:57+00:00"
+    }
+  },
+  {
+    "sujet_id": "b8ef0b92c74f",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le chapitre deux de GTA VI a failli commencer d'une autre façon",
+    "sous_titre": "Rockstar a révélé les premiers plans de cette partie du jeu",
+    "points": [
+      {
+        "titre": "Des débuts totalement différents",
+        "texte": "Rockstar a révélé que le chapitre deux de GTA VI a initialement démarré sur une idée complètement autre que celle qu'on verra."
+      },
+      {
+        "titre": "Les secrets de fabrication",
+        "texte": "Le studio partage ainsi les coulisses de son développement et ce qui était prévu à l'origine pour l'histoire."
+      }
+    ],
+    "a_retenir": "Le studio a dévoilé comment le chapitre deux de GTA VI devait commencer avant de changer de cap.",
+    "voix": {
+      "couverture": "Le chapitre deux de GTA VI a failli commencer d une autre façon",
+      "points": [
+        "Rockstar a révélé que le chapitre deux de GTA VI a connu un tout autre début",
+        "Le studio partage ainsi les coulisses et les plans d origine de cette aventure"
+      ],
+      "retenir": "Le studio a dévoilé les premiers plans originaux du chapitre deux de GTA VI"
+    },
+    "prononciation": {},
+    "legende": "Tu te demandes ce que Rockstar avait en tête pour la suite de GTA VI ? Le studio vient de lâcher une info intéressante sur les coulisses du développement. On apprend que le fameux chapitre deux de l'aventure a failli prendre une direction totalement inattendue avant d'être réécrit. Les équipes partagent ainsi les secrets des premières versions du jeu. Et toi, tu as hâte de découvrir cette histoire ? Dis-le-moi en commentaire !\n\nSources : IGN\n\n#checkpointfr #jeuxvideo #gaming #GTA #RockstarGames #JeuxVideo #ActuGaming",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/gta-6-chapter-2-originally-started-very-differently-rockstar-reveals"
+      }
+    ],
+    "score_tri": 0.88,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:19:54+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 21.0,
+    "voix_off": true,
+    "video": "data/videos/b8ef0b92c74f.mp4",
+    "telegram": {
+      "message_id": 702,
+      "envoye_le": "2026-12-09T17:25:58+00:00"
+    }
+  },
+  {
+    "sujet_id": "3847b5c7bfc2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Terminer GTA VI sans tuer personne est possible",
+    "sous_titre": "Boucler l'aventure pacifiquement dans un monde de chaos semble presque impossible, mais c'est faisable.",
+    "points": [
+      {
+        "titre": "Un run totalement pacifiste",
+        "texte": "Il est possible de finir GTA VI sans éliminer la moindre personne durant ton aventure."
+      },
+      {
+        "titre": "Un défi presque impossible",
+        "texte": "Dans une saga célèbre pour son chaos total, réussir à ne tuer personne relève du véritable exploit."
+      },
+      {
+        "titre": "À l'opposé du chaos habituel",
+        "texte": "Cette approche montre une manière complètement différente de vivre l'histoire du jeu."
+      }
+    ],
+    "a_retenir": "Finir GTA VI sans tuer personne est un défi presque impossible mais totalement réalisable.",
+    "voix": {
+      "couverture": "Tu peux terminer GTA VI sans tuer la moindre personne.",
+      "points": [
+        "Finir l'aventure principale sans éliminer qui que ce soit est désormais tout à fait faisable.",
+        "Un vrai défi dans une franchise pourtant réputée pour son chaos total.",
+        "Cette approche totalement différente montre une autre manière de vivre l'histoire du jeu."
+      ],
+      "retenir": "Un défi pacifiste presque impossible mais totalement réalisable dans GTA VI."
+    },
+    "prononciation": {},
+    "legende": "Terminer GTA VI sans verser la moindre goutte de sang, c'est faisable ! 🕊️\n\nAlors que la franchise est connue pour son chaos permanent et ses fusillades explosives, réussir à boucler toute l'aventure sans tuer qui que ce soit semblait presque impossible. Pourtant, ce défi pacifiste est bel et bien réalisable pour les joueurs les plus patients.\n\nUne approche totalement différente pour parcourir l'histoire sans faire de victimes en chemin.\n\nEt toi, tu tenteras de finir le jeu en mode pacifiste ?\n\nSources : JV\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #playstation5 #xboxseries #mondeouvert #actionaventure",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/videos/chroniques/2119434/vous-pouvez-finir-gta-6-sans-tuer-qui-que-ce-soit.htm"
+      }
+    ],
+    "score_tri": 0.87,
+    "creneau": "gta6",
+    "redige_le": "2026-12-09T17:19:54+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.9,
+    "voix_off": true,
+    "video": "data/videos/3847b5c7bfc2.mp4",
+    "telegram": {
+      "message_id": 704,
+      "envoye_le": "2026-12-09T17:26:00+00:00"
+    }
   }
 ]
