@@ -186,7 +186,7 @@
   },
   {
     "sujet_id": "daa5bae4e8f2",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Joue a GTA VI sur ta tele Samsung sans console",
@@ -245,7 +245,7 @@
   },
   {
     "sujet_id": "ec5a3a44b83d",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les debats sur le couple de GTA VI etonnent Rockstar",
@@ -298,7 +298,7 @@
   },
   {
     "sujet_id": "fc0b09085474",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Une fausse animation de GTA VI pioche du plagiat et de l'intelligence artificielle",
@@ -353,7 +353,7 @@
   },
   {
     "sujet_id": "a219325c8045",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le code du coffre de Chatfield Storage & Logistics dans GTA VI",
@@ -411,7 +411,7 @@
   },
   {
     "sujet_id": "2cec72355beb",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Ton bilan PlayStation 2026 est enfin dispo",
@@ -467,7 +467,7 @@
   },
   {
     "sujet_id": "a0bd0a228b73",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La British Heart Foundation utilise GTA VI pour enseigner le massage cardiaque",
@@ -522,7 +522,7 @@
   },
   {
     "sujet_id": "d015ebd8a935",
-    "statut": "publie",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI : faut-il tuer ou épargner Kyle",
@@ -587,7 +587,7 @@
   },
   {
     "sujet_id": "b8ef0b92c74f",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le chapitre deux de GTA VI a failli commencer d'une autre façon",
@@ -635,7 +635,7 @@
   },
   {
     "sujet_id": "3847b5c7bfc2",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Terminer GTA VI sans tuer personne est possible",
