@@ -353,7 +353,7 @@
   },
   {
     "sujet_id": "a219325c8045",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le code du coffre de Chatfield Storage & Logistics dans GTA VI",
@@ -406,7 +406,8 @@
     "telegram": {
       "message_id": 693,
       "envoye_le": "2026-12-09T17:18:48+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:22:31+00:00"
   },
   {
     "sujet_id": "2cec72355beb",
