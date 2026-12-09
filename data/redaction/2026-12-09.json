@@ -1033,7 +1033,7 @@
   },
   {
     "sujet_id": "51e81798bc34",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Salt and Sacrilege annonce le grand retour des bases du premier jeu",
@@ -1088,7 +1088,8 @@
     "telegram": {
       "message_id": 722,
       "envoye_le": "2026-12-09T19:07:16+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:25+00:00"
   },
   {
     "sujet_id": "f159fa6d48ff",
