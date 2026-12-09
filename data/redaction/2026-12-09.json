@@ -969,7 +969,7 @@
   },
   {
     "sujet_id": "0a03d59a41ac",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Valve va enfin au procès pour abus de position dominante sur Steam",
@@ -1028,7 +1028,8 @@
     "telegram": {
       "message_id": 720,
       "envoye_le": "2026-12-09T19:07:14+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:16+00:00"
   },
   {
     "sujet_id": "51e81798bc34",
