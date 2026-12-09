@@ -1353,7 +1353,7 @@
   },
   {
     "sujet_id": "8454eb65f8e2",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Twin Peaks va enfin avoir droit a un vrai jeu video officiel",
@@ -1420,7 +1420,8 @@
     "telegram": {
       "message_id": 735,
       "envoye_le": "2026-12-09T19:18:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:56+00:00"
   },
   {
     "sujet_id": "b034169b9961",
