@@ -1550,7 +1550,7 @@
   },
   {
     "sujet_id": "7c7d18204b4e",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Injustice 3 leak : artworks et images en avance",
@@ -1608,7 +1608,8 @@
     "telegram": {
       "message_id": 742,
       "envoye_le": "2026-12-09T19:23:07+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:27:45+00:00"
   },
   {
     "sujet_id": "849a9b4de783",
