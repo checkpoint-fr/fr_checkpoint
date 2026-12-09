@@ -522,7 +522,7 @@
   },
   {
     "sujet_id": "d015ebd8a935",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI : faut-il tuer ou épargner Kyle",
@@ -577,7 +577,8 @@
     "telegram": {
       "message_id": 700,
       "envoye_le": "2026-12-09T17:25:57+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:22:39+00:00"
   },
   {
     "sujet_id": "b8ef0b92c74f",
