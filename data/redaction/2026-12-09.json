@@ -836,7 +836,7 @@
   },
   {
     "sujet_id": "991700909244",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les jeux du PlayStation Plus Extra et Premium de decembre",
@@ -896,7 +896,8 @@
     "telegram": {
       "message_id": 714,
       "envoye_le": "2026-12-09T18:56:06+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:25:37+00:00"
   },
   {
     "sujet_id": "888edf018bd2",
