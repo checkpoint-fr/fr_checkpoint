@@ -903,7 +903,7 @@
   },
   {
     "sujet_id": "888edf018bd2",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un jeu Fallout officiel avec des chats sort de nulle part sur Steam",
@@ -964,7 +964,8 @@
     "telegram": {
       "message_id": 718,
       "envoye_le": "2026-12-09T19:04:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:10+00:00"
   },
   {
     "sujet_id": "0a03d59a41ac",
