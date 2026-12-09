@@ -61,7 +61,7 @@
   },
   {
     "sujet_id": "1f9fbd2d1ac6",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "L'anime Ghost of Tsushima se dévoile",
@@ -120,7 +120,8 @@
     "telegram": {
       "message_id": 681,
       "envoye_le": "2026-12-09T09:40:10+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T11:01:11+00:00"
   },
   {
     "sujet_id": "878fae474f60",
