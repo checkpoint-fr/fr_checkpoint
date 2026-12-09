@@ -671,5 +671,972 @@
       "message_id": 704,
       "envoye_le": "2026-12-09T17:26:00+00:00"
     }
+  },
+  {
+    "sujet_id": "7a6c44d09186",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le studio de Batman Arkham Shadow renaît en indépendant",
+    "sous_titre": "Après sa fermeture par Meta, l'équipe de Camouflaj fait son grand retour",
+    "points": [
+      {
+        "titre": "Un retour inattendu",
+        "texte": "Fermé en janvier par Meta lors de vagues de licenciements, le studio Camouflaj reprend son indépendance grâce à son fondateur Ryan Payton."
+      },
+      {
+        "titre": "Une équipe solide",
+        "texte": "L'équipe réformée compte aujourd'hui une trentaine de salariés et a récupéré le nom ainsi que les technologies du studio."
+      },
+      {
+        "titre": "Déjà un nouveau projet",
+        "texte": "Le studio indépendant prépare le portage sur le casque de Meta du jeu de puzzle Lumines Arise, prévu pour le quatorze décembre."
+      },
+      {
+        "titre": "Un signal fort pour la VR",
+        "texte": "Cette résurrection apporte une lueur d'espoir pour le marché de la réalité virtuelle après une année particulièrement difficile."
+      }
+    ],
+    "a_retenir": "Camouflaj s'en sort et revient en indépendant avec un nouveau jeu prévu pour le quatorze décembre.",
+    "voix": {
+      "couverture": "Le studio derrière Batman Arkham Shadow renaît de ses cendres en indépendant",
+      "points": [
+        "Fermé par Meta en janvier, le studio Camouflaj reprend finalement son indépendance.",
+        "L'équipe compte déjà une trentaine de membres et a récupéré ses technologies.",
+        "Leur prochain jeu, le portage de Lumines Arise, sortira le quatorze décembre."
+      ],
+      "retenir": "Une excellente nouvelle pour l'avenir de la réalité virtuelle."
+    },
+    "prononciation": {
+      "Camouflaj": "Camoufladj",
+      "Lumines Arise": "Lumines Arkaïz"
+    },
+    "legende": "\n\nSources : GamesRadar, Gamekult, VGC, ActuGaming, IGN\n\n#checkpointfr #jeuxvideo #gaming #Camouflaj #BatmanArkhamShadow #MetaQuest #VR #RealiteVirtuelle #LuminesArise #Meta",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/hardware/vr/metas-laid-off-game-devs-from-batman-arkham-shadow-and-iron-man-vr-have-reformed-an-independent-studio-thats-making-a-vr-game-for-you-guessed-it-the-meta-quest-3/"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/malgre-la-purge-des-studios-de-vr-chez-meta-camouflaj-batman-arkham-shadow-renait-de-ses-cendres-3050873387.html"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/le-studio-camouflaj-batman-arkham-shadow-renait-de-ses-cendres-apres-sa-fermeture-840947/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta"
+      }
+    ],
+    "score_tri": 4.94,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T18:48:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.1,
+    "voix_off": true,
+    "video": "data/videos/7a6c44d09186.mp4",
+    "telegram": {
+      "message_id": 710,
+      "envoye_le": "2026-12-09T18:56:01+00:00"
+    }
+  },
+  {
+    "sujet_id": "145aeeb28f8e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Le jeu de collection DokeV sort enfin de son silence",
+    "sous_titre": "Cinq ans après sa dernière apparition, le projet de Pearl Abyss se montre enfin en vidéo",
+    "points": [
+      {
+        "titre": "Un vrai trailer de gameplay",
+        "texte": "Pearl Abyss diffusera une vidéo complète de gameplay le seize décembre prochain."
+      },
+      {
+        "titre": "Absence remarquée",
+        "texte": "Le jeu ne sera finalement pas présenté lors de la cérémonie des Game Awards."
+      },
+      {
+        "titre": "Une sortie lointaine",
+        "texte": "DokeV abandonne son statut de MMORPG et vise désormais une sortie vers deux mille vingt-huit."
+      },
+      {
+        "titre": "Capture de créatures",
+        "texte": "Le titre se présente comme un jeu d'action et d'aventure en monde ouvert axé sur la collection."
+      }
+    ],
+    "a_retenir": "Il faudra encore s'armer de patience pour découvrir ce concurrent de Pokémon en monde ouvert.",
+    "voix": {
+      "couverture": "DokeV refait enfin surface après cinq ans d'absence",
+      "points": [
+        "Une présentation complète du gameplay est programmée pour le seize décembre",
+        "Le titre ne sera pas présent sur la scène des Game Awards",
+        "Le studio vise désormais une sortie aux alentours de deux mille vingt-huit",
+        "Il s'agit d'un jeu en monde ouvert centré sur la collection de créatures"
+      ],
+      "retenir": "Il faudra encore patienter pour explorer ce grand monde ouvert"
+    },
+    "prononciation": {
+      "DokeV": "Dokévi",
+      "Pearl Abyss": "Peurle Abysse",
+      "The Game Awards": "Ze Guime Awordze"
+    },
+    "legende": "Cinq ans après sa première apparition qui avait marqué les esprits, DokeV refait enfin parler de lui. Le studio Pearl Abyss a diffusé un court teaser pour préparer le terrain avant une présentation de gameplay complète prévue le seize décembre prochain. Initialement pensé comme un jeu massivement multijoueur, le titre a évolué pour devenir un jeu d'action et d'aventure en monde ouvert orienté vers la collection de créatures. Si sa sortie est espérée pour deux mille vingt-huit, ce retour en met plein les yeux. Et toi, tu as hâte d'en voir plus ?\n\nSources : Polygon, GamesRadar, IGN, ActuGaming\n\n#checkpointfr #jeuxvideo #gaming #DokeV #PearlAbyss #CrimsonDesert #PC #PlayStation #Xbox",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/pokemon-competitor-doke-v-pearl-abyss-gameplay-teaser-reveal/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/open-world/after-5-years-pokemon-like-dokev-reemerges-as-pearl-abyss-promises-a-proper-gameplay-reveal-for-its-next-open-world-game-after-crimson-desert/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/crimson-desert-dev-teases-dokev-gameplay-2026"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/dokev-devrait-manquer-les-game-awards-mais-le-jeu-de-pearl-abyss-crimson-desert-donnera-des-nouvelles-le-16-decembre-841031/"
+      }
+    ],
+    "score_tri": 4.3,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T18:48:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.1,
+    "voix_off": true,
+    "video": "data/videos/145aeeb28f8e.mp4",
+    "telegram": {
+      "message_id": 712,
+      "envoye_le": "2026-12-09T18:56:04+00:00"
+    }
+  },
+  {
+    "sujet_id": "991700909244",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Les jeux du PlayStation Plus Extra et Premium de decembre",
+    "sous_titre": "Astro Bot, Mass Effect Legendary Edition et Dynasty Warriors: Origins debarquent",
+    "points": [
+      {
+        "titre": "Astro Bot",
+        "texte": "Pars explorer plus de cinquante planetes pour retrouver ton equipage disperse aux quatre coins de la galaxie."
+      },
+      {
+        "titre": "Mass Effect Legendary Edition",
+        "texte": "Retrouve la trilogie culte avec du contenu solo et plus de quarante extensions incluses."
+      },
+      {
+        "titre": "Dynasty Warriors: Origins et LEGO Party!",
+        "texte": "Affronte des armees gigantesques dans des batailles epiques ou profite d'un jeu de fete jouable jusqu'a quatre."
+      },
+      {
+        "titre": "Le catalogue Premium",
+        "texte": "Les jeux Ratchet & Clank et Tetris Forever rejoignent le palier Superieur des abonnements."
+      }
+    ],
+    "a_retenir": "Tous ces jeux seront disponibles des le quinze decembre pour les abonnes.",
+    "voix": {
+      "couverture": "De gros jeux arrivent dans le catalogue PlayStation Plus pour le mois de decembre",
+      "points": [
+        "Astro Bot t'emmene explorer plus de cinquante planetes pour retrouver ton equipage.",
+        "Retrouve la celebre trilogie Mass Effect avec tous ses contenus additionnels.",
+        "Affronte des milliers d'ennemis dans Dynasty Warriors Origins et amuse toi sur LEGO Party.",
+        "Le palier Premium accueillera aussi Ratchet et Clank ainsi que Tetris Forever."
+      ],
+      "retenir": "Cette nouvelle selection sera disponible des le quinze decembre sur ta console."
+    },
+    "prononciation": {
+      "Mass Effect Legendary Edition": "Masse Effeckte Légendary Édition",
+      "Dynasty Warriors: Origins": "Dinaïsti Ouoriorze Origineuze"
+    },
+    "legende": "La selection de decembre du PlayStation Plus se montre enfin avec des titres XXL pour finir l'annee en beaute. Tu vas pouvoir sauver l'equipage d'Astro Bot, replonger dans l'immense trilogie galactique de Shepard ou te frotter aux batailles survoltees de Dynasty Warriors. Des ajouts parfaits pour occuper tes longues soirees d'hiver au coin du feu. Et toi, quel jeu vas-tu lancer en premier ? 🎮✨\n\nSources : ActuGaming, PlayStation Blog\n\n#checkpointfr #jeuxvideo #gaming #PlayStationPlus #PS5 #AstroBot #MassEffect #DynastyWarriors #LEGO #Sony",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/playstation-plus-extra-premium-voici-la-liste-des-jeux-en-decembre-avec-astro-bot-dynasty-warriors-origins-et-dautres-841230/"
+      },
+      {
+        "nom": "PlayStation Blog",
+        "lien": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/"
+      }
+    ],
+    "score_tri": 3.66,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T18:48:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.9,
+    "voix_off": true,
+    "video": "data/videos/991700909244.mp4",
+    "telegram": {
+      "message_id": 714,
+      "envoye_le": "2026-12-09T18:56:06+00:00"
+    }
+  },
+  {
+    "sujet_id": "888edf018bd2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Un jeu Fallout officiel avec des chats sort de nulle part sur Steam",
+    "sous_titre": "Découvre A Wasteland Full of Cats, le spin-off félin de Bethesda disponible dès maintenant",
+    "points": [
+      {
+        "titre": "Un jeu de cherche et trouve",
+        "texte": "Développé par Devcats, le jeu te demande de retrouver des chats cachés dans des lieux cultes de la franchise comme Megaton ou New Vegas."
+      },
+      {
+        "titre": "Pour la bonne cause",
+        "texte": "Bethesda reverse ses revenus sur les ventes jusqu'à concurrence de deux cent cinquante mille dollars à l'association Dallas Pets Alive."
+      },
+      {
+        "titre": "Une mise à jour pour les animaux",
+        "texte": "Cette sortie accompagne la mise à jour World Pets de Fallout 76 et un événement spécial sur Fallout Shelter."
+      }
+    ],
+    "a_retenir": "Trouve tous les chats dans les décors de la saga et soutiens les refuges pour animaux.",
+    "voix": {
+      "couverture": "Un nouveau jeu Fallout avec des chats est disponible dès aujourd'hui sur Steam.",
+      "points": [
+        "Retrouve des chats cachés partout dans les décors de la franchise avec A Wasteland Full of Cats.",
+        "Bethesda reverse ses revenus de vente jusqu'à deux cent cinquante mille dollars à un refuge pour animaux.",
+        "Une mise à jour spéciale animaux débarque aussi sur Fallout 76 et sur Fallout Shelter."
+      ],
+      "retenir": "Pars à la recherche de tous les félins perdus dans les terres désolées."
+    },
+    "prononciation": {
+      "A Wasteland Full of Cats": "E Weustland Foul of Cats",
+      "Devcats": "Devcats",
+      "Fallout": "Follout",
+      "Megaton": "mégatonne"
+    },
+    "legende": "Tu cherchais une raison originale de replonger dans l'univers de Fallout ? Bethesda vient de sortir un spin-off inattendu sur Steam entièrement dédié aux chats.\n\nIntitulé A Wasteland Full of Cats et conçu par le studio Devcats, ce jeu de cherche et trouve te propose de dénicher des petits félins un peu partout dans les environnements de la licence, de Megaton jusqu'à New Vegas. L'éditeur verse ses revenus jusqu'à deux cent cinquante mille dollars à une association texane de sauvetage animal.\n\nCette sortie s'inscrit dans une vague thématique autour des animaux de compagnie, incluant des nouveautés sur Fallout 76 et Fallout Shelter. \n\nEt toi, tu vas sauver tous ces chats dans les terres désolées ?\n\nSources : Rock Paper Shotgun, IGN, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #Fallout #Bethesda #Steam #PC #Indie #Devcats",
+    "sources": [
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/"
+      }
+    ],
+    "score_tri": 2.76,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T18:56:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.4,
+    "voix_off": true,
+    "video": "data/videos/888edf018bd2.mp4",
+    "telegram": {
+      "message_id": 718,
+      "envoye_le": "2026-12-09T19:04:43+00:00"
+    }
+  },
+  {
+    "sujet_id": "0a03d59a41ac",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Valve va enfin au procès pour abus de position dominante sur Steam",
+    "sous_titre": "Le studio Wolfire Games fait plier le géant du PC après près de six ans de bataille judiciaire",
+    "points": [
+      {
+        "titre": "Une plainte de longue date",
+        "texte": "Déposé en avril 2021 par le studio Wolfire Games, le dossier accuse Valve de monopoliser le marché du jeu PC et de prélever une commission jugée excessive."
+      },
+      {
+        "titre": "Un procès avec jury prévu",
+        "texte": "Après des années de procédures et plus de sept cents documents échangés, un procès avec jury a enfin été fixé pour mai deux mille vingt-sept."
+      },
+      {
+        "titre": "Des accusations lourdes",
+        "texte": "L'affaire est devenue un recours collectif, reprochant notamment à Valve d'étouffer la concurrence et d'imposer des règles strictes sur les prix des clés."
+      }
+    ],
+    "a_retenir": "Valve risque gros dans ce procès historique qui pourrait enfin bousculer le monopole de Steam sur PC.",
+    "voix": {
+      "couverture": "Valve va enfin devoir s'expliquer devant un tribunal dans son procès pour monopole sur Steam.",
+      "points": [
+        "Déposée en avril deux mille vingt-et-un par Wolfire Games, la plainte vise la commission jugée excessive de la plateforme.",
+        "Après des années de procédure, un procès avec jury a enfin été fixé pour mai deux mille vingt-sept.",
+        "Le dossier est devenu un recours collectif qui reproche à Valve d'étouffer la concurrence sur le marché PC."
+      ],
+      "retenir": "Ce procès historique pourrait bien redessiner les règles du géant du jeu vidéo sur ordinateur."
+    },
+    "prononciation": {
+      "Wolfire Games": "Woulfaïre Guéms",
+      "Steam": "Stime"
+    },
+    "legende": "C'est un feuilleton judiciaire qui dure depuis des années et qui s'apprête enfin à passer à la vitesse supérieure. Le studio Wolfire Games avait attaqué Valve en justice en 2021, accusant la plateforme de profiter de sa position dominante pour imposer des règles strictes et une commission trop élevée aux développeurs. \n\nL'affaire a pris une toute autre ampleur en devenant un recours collectif, impliquant potentiellement tous ceux ayant vendu des jeux sur le store depuis des années. Après des milliers de pages de documents et des auditions marquantes, le procès devant un jury a enfin été programmé.\n\nEt toi, tu penses que Steam abuse de sa position ? Raconte-nous tout dans les commentaires.\n\nSources : PC Gamer, Rock Paper Shotgun, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Valve #Steam #PC #WolfireGames #GabeNewell #Overgrowth #EpicGamesStore",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date/"
+      }
+    ],
+    "score_tri": 2.62,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T18:56:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 32.9,
+    "voix_off": true,
+    "video": "data/videos/0a03d59a41ac.mp4",
+    "telegram": {
+      "message_id": 720,
+      "envoye_le": "2026-12-09T19:07:14+00:00"
+    }
+  },
+  {
+    "sujet_id": "51e81798bc34",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Salt and Sacrilege annonce le grand retour des bases du premier jeu",
+    "sous_titre": "Ska Studios a officialisé le troisième épisode de sa célèbre franchise soulslike en 2D",
+    "points": [
+      {
+        "titre": "Un retour aux sources assumé",
+        "texte": "Après un second épisode plus mitigé, ce troisième opus revient à un vaste monde interconnecté et bourré de secrets."
+      },
+      {
+        "titre": "Coop et cross-play total",
+        "texte": "L'aventure sera jouable entièrement à deux, en local comme en ligne, avec du cross-play entre toutes les plateformes."
+      },
+      {
+        "titre": "Sortie prévue en 2027",
+        "texte": "Le titre sortira sur PC via Steam, PlayStation 5, Xbox Series et Nintendo Switch 2."
+      }
+    ],
+    "a_retenir": "Salt and Sacrilege espère reconquérir les fans de la première heure dès 2027.",
+    "voix": {
+      "couverture": "Salt and Sacrilege officialise le grand retour des bases du premier épisode",
+      "points": [
+        "Le studio abandonne les choix décriés du second volet pour un monde interconnecté",
+        "Le jeu propose une cooperation totale en local et en ligne avec du cross-play",
+        "La sortie est fixée a deux mille vingt sept sur PC, consoles et Switch deux"
+      ],
+      "retenir": "Ce nouvel épisode veut reconquérir les fans de la première heure"
+    },
+    "prononciation": {
+      "Salt and Sacrilege": "Solte anne Sakrilidj",
+      "Ska Studios": "Ska Stoudios"
+    },
+    "legende": "La saga inspirée de Dark Souls s'apprête à faire son grand retour avec un troisième épisode très attendu. Annoncé lors du Day of the Devs, Salt and Sacrilege veut corriger le tir après un second volet qui avait divisé les joueurs.\n\nAu programme : un monde ouvert interconnecté, des sanctuaires habités par des fantômes, des options de personnalisation poussées et une coopération complète en local ou en ligne avec du cross-play.\n\nEt toi, tu as hâte de replonger dans cet univers sombre ?\n\nSources : ActuGaming, Polygon\n\n#checkpointfr #jeuxvideo #gaming #SaltAndSacrilege #SkaStudios #Soulslike #PC #PS5 #XboxSeries #Switch2 #IndieGame",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/salt-and-sacrilege-cette-suite-de-salt-and-sanctuary-revient-aux-sources-du-soulslike-2d-et-sortira-en-2027-840876/"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/salt-and-sacrilege-announced-day-of-the-devs-co-op-crossplay/"
+      }
+    ],
+    "score_tri": 2.4,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T18:56:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.2,
+    "voix_off": true,
+    "video": "data/videos/51e81798bc34.mp4",
+    "telegram": {
+      "message_id": 722,
+      "envoye_le": "2026-12-09T19:07:16+00:00"
+    }
+  },
+  {
+    "sujet_id": "f159fa6d48ff",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La premiere bande-annonce officielle de Sonic the Hedgehog 4 est arrivee",
+    "sous_titre": "Le celebre herisson bleu revient au cinema avec un voyage dans le temps",
+    "points": [
+      {
+        "titre": "Une sortie prevue en mars 2027",
+        "texte": "Paramount Pictures et Sega lancent le film le 19 mars 2027 au cinema, avec une premiere diffusion prevue dans les salles IMAX."
+      },
+      {
+        "titre": "Voyage dans le temps et nouveaux venus",
+        "texte": "Sonic, Tails, Knuckles, Shadow et l'arrivee d'Amy Rose combattent le Docteur Robotnik et Metal Sonic a travers differentes epoques."
+      },
+      {
+        "titre": "Un enorme succes au box-office",
+        "texte": "La trilogie precedente a totalise plus de 1,2 milliard de dollars de recettes mondiales depuis les debutages du tout premier film."
+      }
+    ],
+    "a_retenir": "Sonic the Hedgehog 4 sortira le 19 mars 2027 au cinema.",
+    "voix": {
+      "couverture": "La premiere bande-annonce de Sonic the Hedgehog 4 vient d'etre de voilee.",
+      "points": [
+        "Le film sortira le dix-neuf mars deux mille vingt-sept au cinema.",
+        "Sonic et ses amis voyagent dans le temps pour arreter le Docteur Robotnik.",
+        "La trilogie a deja rapporte plus d'un milliard de dollars dans le monde."
+      ],
+      "retenir": "Prepare-toi pour une nouvelle aventure explosive au cinema."
+    },
+    "prononciation": {},
+    "legende": "Le celebre herisson de Sega s'apprête a faire son grand retour sur grand ecran avec une aventure totalement inedite. Paramount Pictures et Sega ont devoile les toute premieres images de ce nouveau long-métrage.\n\nAu programme : un voyage a travers le temps pour affronter a nouveau le Docteur Robotnik et sa nouvelle creation, Metal Sonic. Le film accueillera egalement de nouveaux personnages comme Amy Rose, incarnee vocalement par Kristen Bell.\n\nEt toi, tu as hate de retrouver Sonic au cinema ?\n\nSources : VGC, IGN, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Sonic #Sega #Paramount #Cinema #Film #AmyRose #Shadow",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/first-trailer-for-sonic-the-hedgehog-4-revealed"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/live-action-movies/sonic-4-trailer/"
+      }
+    ],
+    "score_tri": 2.27,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:07:22+00:00",
+    "alertes": [
+      "accroche : 72/70 car."
+    ],
+    "defauts_voix": [],
+    "duree": 23.6,
+    "voix_off": true,
+    "video": "data/videos/f159fa6d48ff.mp4",
+    "telegram": {
+      "message_id": 725,
+      "envoye_le": "2026-12-09T19:11:23+00:00"
+    }
+  },
+  {
+    "sujet_id": "271c4bdd5282",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Les modeurs de Cyberpunk 2077 entrent officiellement dans les credits",
+    "sous_titre": "CD Projekt Red met a l'honneur les createurs de contenu dans sa derniere mise a jour.",
+    "points": [
+      {
+        "titre": "Une mise a jour discrète",
+        "texte": "La mise a jour deux point cinquante et un apporte des ameliorations mais cache une surprise dans ses credits."
+      },
+      {
+        "titre": "Dix-huit noms ajoutes",
+        "texte": "Dix-huit modeurs ayant aide sur les bases, les outils ou la documentation ont ete integres par les developpeurs."
+      },
+      {
+        "titre": "Un hommage public",
+        "texte": "Le directeur du jeu Pawel Sasko a partage cette belle initiative sur les reseaux sociaux pour remercier la communaute."
+      }
+    ],
+    "a_retenir": "CD Projekt Red remercie enfin les modeurs les plus devoues en les integrant directement dans les credits du jeu.",
+    "voix": {
+      "couverture": "Les modeurs de Cyberpunk 2077 entrent enfin dans les credits officiels du jeu",
+      "points": [
+        "La mise a jour deux point cinquante et un cache une belle surprise.",
+        "Dix-huit createurs y recoivent une place de choix pour leur travail.",
+        "Le studio met ainsi a l honneur la communaute et ses precieux outils."
+      ],
+      "retenir": "Une belle recompense pour les fans les plus investis sur le jeu."
+    },
+    "prononciation": {
+      "Cyberpunk 2077": "Saïbeur-Pounque de mille soixante-dix",
+      "CD Projekt Red": "Cé-Dé Proïecte Redde",
+      "Pawel Sasko": "Pavel Saszko"
+    },
+    "legende": "C'est une belle reconnaissance pour la communaute du jeu de CD Projekt Red ! Avec la derniere mise a jour, le studio polonais a choisi d'ajouter dix-huit noms de modeurs directement dans les credits officiels.\n\nUne attention particuliere reperee par Pawel Sasko pour saluer le travail monumental realise sur les outils, les fondations et la documentation.\n\nEt toi, tu utilises des mods sur tes jeux ? 🎮\n\nSources : Polygon, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Cyberpunk2077 #CDProjektRed #PCGaming #Mods #RPG",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/cyberpunk-2077-cd-projekt-red-adds-modders-to-credits/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/cyberpunk/cd-projekt-red-honors-cyberpunk-2077s-most-dedicated-and-deserving-modders-by-putting-their-names-in-the-rpgs-credits/"
+      }
+    ],
+    "score_tri": 2.0,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:07:22+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 22.9,
+    "voix_off": true,
+    "video": "data/videos/271c4bdd5282.mp4",
+    "telegram": {
+      "message_id": 728,
+      "envoye_le": "2026-12-09T19:12:22+00:00"
+    }
+  },
+  {
+    "sujet_id": "5c7db876d01a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Path of Exile 2 passe en version 1.0 et devient gratuit",
+    "sous_titre": "Après deux ans d'accès anticipé, le hack and slash sort enfin le 11 décembre.",
+    "points": [
+      {
+        "titre": "Lancement en free-to-play",
+        "texte": "La version 1.0 débarque le vendredi 11 décembre et ouvre le jeu gratuitement à tout le monde. Les possesseurs actuels peuvent déjà le pré-télécharger."
+      },
+      {
+        "titre": "Deux classes et la fin de campagne",
+        "texte": "Les actes 5 et 6 arrivent pour clore l'histoire principale. Deux nouvelles classes font aussi leur entrée : l'Ombre et le Duelliste, avec chacune deux ascendances."
+      },
+      {
+        "titre": "Ligue inédite et endgame allégé",
+        "texte": "La nouvelle ligue Conquerors of Wraeclast te permettra de lever une armée. Le studio Grinding Gear Games en profite aussi pour réduire la durée de l'histoire du endgame."
+      },
+      {
+        "titre": "Un patch note gargantuesque",
+        "texte": "La note de mise à jour dépasse les 36 000 mots. Elle apporte notamment le changement de commande à la volée entre manette et clavier."
+      }
+    ],
+    "a_retenir": "Path of Exile 2 sort le 11 décembre en free-to-play avec ses deux derniers actes et deux classes.",
+    "voix": {
+      "couverture": "Path of Exile 2 sort enfin d'accès anticipé le 11 décembre en devenant gratuit !",
+      "points": [
+        "La version 1.0 arrive ce vendredi et ouvre le jeu gratuitement à tout le monde.",
+        "Tu découvriras les deux derniers actes de la campagne et les classes Ombre et Duelliste.",
+        "La nouvelle ligue Conquerors of Wraeclast te laissera même commander ta propre armée sur l'Atlas.",
+        "Le patch note dépasse les 36 000 mots et permet d'alterner manette et clavier instantanément."
+      ],
+      "retenir": "Rendez-vous le 11 décembre pour plonger gratuitement dans la version 1.0."
+    },
+    "prononciation": {
+      "Path of Exile": "Passe of Égzaïl",
+      "Conquerors of Wraeclast": "Konnkeureurs of Rayklaste",
+      "Atlas": "Atlasse"
+    },
+    "legende": "C'est le grand jour pour Grinding Gear Games ! Après deux ans passés en accès anticipé, Path of Exile 2 lance sa version 1.0 ce vendredi 11 décembre, avec un patch note monstrueux de plus de 36 000 mots.\n\nLe hack and slash devient officiellement gratuit pour tous. Pour l'occasion, tu vas pouvoir découvrir les actes 5 et 6 de la campagne, deux classes supplémentaires (l'Ombre et le Duelliste) ainsi qu'une toute nouvelle ligue, Conquerors of Wraeclast, qui te permet de lever ta propre armée.\n\nLe studio a aussi écouté les retours pour retoucher l'Atlas et raccourcir l'histoire du endgame. Tu penses te lancer dans l'aventure dès ce week-end ?\n\nSources : Polygon, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #pathofexile2 #poe2 #grindinggeargames #actionrpg #hackandslash #pcgaming #freetoplay",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/path-of-exile-2-poe2-update-1-0-full-release-time-est-pdt/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/"
+      }
+    ],
+    "score_tri": 1.99,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:07:22+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 34.7,
+    "voix_off": true,
+    "video": "data/videos/5c7db876d01a.mp4",
+    "telegram": {
+      "message_id": 730,
+      "envoye_le": "2026-12-09T19:12:31+00:00"
+    }
+  },
+  {
+    "sujet_id": "01646c2a60ea",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La serie Twin Peaks va avoir droit a son propre jeu video",
+    "sous_titre": "Un jeu d'horreur retro inspire de Resident Evil et Dino Crisis",
+    "points": [
+      {
+        "titre": "Une histoire entre les saisons 2 et 3",
+        "texte": "Le jeu suit l'agent Dale Cooper coince dans la Lodge Noire, qui tente de comprendre ce qui lui est arrive ainsi qu'a Laura Palmer."
+      },
+      {
+        "titre": "Une esthetique de l'epoque PlayStation 1",
+        "texte": "Le titre mise sur un style lo-fi en vue isometrique, avec des enquetes, des enigmes et des phases dans la celebre Salle Rouge."
+      },
+      {
+        "titre": "Le retour de tout le casting et des lieux cultes",
+        "texte": "Tu pourras croiser tous les visages familiers de la serie et visiter des endroits iconiques comme le Double R Diner."
+      },
+      {
+        "titre": "Validé par le co-createur",
+        "texte": "Le projet a recu la benediction de Mark Frost, qui suit sa progression depuis des annees. Aucune date de sortie n'est encore annoncee."
+      }
+    ],
+    "a_retenir": "Le jeu sortira sur PC, PS5, Xbox Series et Switch 2.",
+    "voix": {
+      "couverture": "La serie Twin Peaks se prepare a faire son arrivee en jeu video.",
+      "points": [
+        "L'histoire se place entre les saisons deux et trois avec l'agent Dale Cooper.",
+        "Le jeu propose une ambiance retro inspiree des classiques de l'epoque PlayStation un.",
+        "Tu retrouveras tous les personnages et les lieux cultes de la serie televisee.",
+        "Le co-createur de la serie valide deja le projet."
+      ],
+      "retenir": "Il sortira sur PC, PlayStation cinq, Xbox Series et Switch deux."
+    },
+    "prononciation": {
+      "Twin Peaks": "Touin Pikse",
+      "Radical Forge": "Radical Forge",
+      "PMStudios": "Pi-Em Studioze",
+      "Resident Evil": "Rézident Ivil",
+      "Dino Crisis": "Dino Craïzisse"
+    },
+    "legende": "La celebre serie de Mark Frost et David Lynch s'apprête a débarquer sur nos machines dans une adaptation officielle au style retro inattendu. Entre enquêtes, combats et séquences étranges dans la Salle Rouge, les fans replongeront dans l'ambiance si particuliere de la ville. Le projet a d'ailleurs reçu le feu vert officiel du co-créateur de la série, qui valide le travail des studios en charge du développement. Les joueurs retrouveront l'intégralité du casting et les décors cultes de la série télévisée. Et toi, tu as hâte d'explorer la Lodge Noire en jeu ?\n\nSources : Eurogamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #TwinPeaks #RadicalForge #PMStudios #PC #PS5 #XboxSeries #Switch2 #SurvivalHorror",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/twin-peaks-the-game-announced"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/horror/were-getting-a-twin-peaks-horror-game-with-ps1-graphics-inspired-by-resident-evil-and-dino-crisis-and-it-has-co-creator-mark-frosts-seal-of-approval/"
+      }
+    ],
+    "score_tri": 2.0,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:12:37+00:00",
+    "alertes": [
+      "point 3 titre : 48/40 car."
+    ],
+    "defauts_voix": [],
+    "duree": 28.8,
+    "voix_off": true,
+    "video": "data/videos/01646c2a60ea.mp4",
+    "telegram": {
+      "message_id": 733,
+      "envoye_le": "2026-12-09T19:18:41+00:00"
+    }
+  },
+  {
+    "sujet_id": "8454eb65f8e2",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Twin Peaks va enfin avoir droit a un vrai jeu video officiel",
+    "sous_titre": "L'agent Dale Cooper reprend du service dans une aventure inedite",
+    "points": [
+      {
+        "titre": "Une histoire entre la saison deux et trois",
+        "texte": "Le jeu se deroule coince dans la Black Lodge. Tu incarnes l'agent Dale Cooper qui tente de reconstruire ses souvenirs et ce qui est arrive a Laura Palmer."
+      },
+      {
+        "titre": "Du detective et de l'horreur",
+        "texte": "Le titre melange enquete en vue isometrique et sequences de type point and click. Les createurs citent Resident Evil et Dino Crisis comme inspirations."
+      },
+      {
+        "titre": "Une esthetique retro unique",
+        "texte": "Le studio mise sur des graphismes en basse resolution inspires des jeux des annees quatre-vingt-dix. Tu pourras croiser tout le casting de la serie culte."
+      },
+      {
+        "titre": "Sortie prevue sur consoles et PC",
+        "texte": "Le jeu sortira sur PlayStation 5, Xbox Series, Switch 2, Steam et l'Epic Games Store. Il est developpe par Observer Interactive et PM Studios."
+      }
+    ],
+    "a_retenir": "Un jeu video officiel Twin Peaks arrive enfin pour replonger dans l'univers mysterieux de David Lynch.",
+    "voix": {
+      "couverture": "Twin Peaks va enfin avoir droit a un vrai jeu video officiel",
+      "points": [
+        "Tu incarnes l'agent Dale Cooper coince dans la Black Lodge entre la saison deux et trois.",
+        "Le jeu melange enquete et horreur avec des inspirations comme Resident Evil.",
+        "Le tout adopte un style retro en basse resolution inspire des annees quatre-vingt-dix.",
+        "Il sortira sur PC et consoles avec le studio Observer Interactive."
+      ],
+      "retenir": "Prepare toi a replonger dans les mysteres de cette ville culte."
+    },
+    "prononciation": {
+      "Observer Interactive": "Obzerveur Interactive",
+      "PM Studios": "Pi-Em Studioz",
+      "Black Lodge": "Blake Lodj",
+      "Dale Cooper": "Dale Coupoûre",
+      "Laura Palmer": "Lo-ra Palmeur",
+      "Resident Evil": "Rezident Évil",
+      "Dino Crisis": "Dino Craïzisse"
+    },
+    "legende": "La celebre serie de David Lynch s'apprête a vivre une nouvelle vie en pixel art. Annonce lors de l'evenement Day of the Devs, Twin Peaks the Game vient d'officialiser son arrivee prochaine sur consoles et PC. Aux commandes de l'agent Dale Cooper, tu vas explorer des lieux iconiques tout en cherchant a comprendre les mysteres de la Black Lodge.\n\nEntre enquetes, enigmes et clins d'œil a l'oeuvre originale, les developpeurs promettent de capturer l'ambiance si particuliere de la serie. Une belle surprise pour les fans qui attendaient une adaptation digne de ce nom depuis de nombreuses annees.\n\nEt toi, tu as hate d'explorer la Black Lodge manette en main ?\n\nSources : Polygon, VGC\n\n#checkpointfr #jeuxvideo #gaming #TwinPeaks #ObserverInteractive #PMStudios #PlayStation5 #XboxSeries #NintendoSwitch #Steam #SurvivalHorror",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/twin-peaks-game-announced/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/"
+      }
+    ],
+    "score_tri": 1.79,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:12:37+00:00",
+    "alertes": [
+      "point 1 titre : 42/40 car."
+    ],
+    "defauts_voix": [],
+    "duree": 30.8,
+    "voix_off": true,
+    "video": "data/videos/8454eb65f8e2.mp4",
+    "telegram": {
+      "message_id": 735,
+      "envoye_le": "2026-12-09T19:18:43+00:00"
+    }
+  },
+  {
+    "sujet_id": "b034169b9961",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Sony fixe une date limite pour les disques physiques sur PlayStation",
+    "sous_titre": "Les éditeurs ont jusqu'au premier décembre deux mille vingt-sept pour commander des disques",
+    "points": [
+      {
+        "titre": "La fin des disques",
+        "texte": "Sony arrêtera la production de disques physiques pour les jeux PlayStation à partir de janvier deux mille vingt-huit."
+      },
+      {
+        "titre": "La date limite",
+        "texte": "Selon un mémo interne, les éditeurs ont jusqu'au premier décembre deux mille vingt-sept pour passer leurs dernières commandes."
+      },
+      {
+        "titre": "Des exceptions prévues",
+        "texte": "Les jeux commandés avant cette date pourront toujours sortir en physique au début de l'année deux mille vingt-huit."
+      },
+      {
+        "titre": "Le choix du tout numérique",
+        "texte": "Cette décision fait suite à la baisse des ventes physiques, qui ne représentaient que trois pour cent des ventes en deux mille vingt-quatre."
+      }
+    ],
+    "a_retenir": "Le virage vers le tout numérique se précise pour Sony avec cette échéance fixée à fin deux mille vingt-sept.",
+    "voix": {
+      "couverture": "Sony fixe une date limite pour les disques sur PlayStation",
+      "points": [
+        "Sony va arrêter la production de disques physiques pour ses jeux dès janvier deux mille vingt-huit.",
+        "Les éditeurs ont jusqu'au premier décembre deux mille vingt-sept pour commander les derniers disques.",
+        "Les jeux commandés avant cette date pourront quand même sortir en physique au début de l'année suivante.",
+        "Une décision justifiée par la chute des ventes physiques, qui ne pèsent plus que trois pour cent."
+      ],
+      "retenir": "Le passage au tout numérique se rapproche à grand pas pour la marque."
+    },
+    "prononciation": {},
+    "legende": "La transition vers le tout numérique prend une tournure concrète pour la marque. Sony a fixé une date butoir pour la production de jeux en format physique sur ses consoles, marquant un tournant historique pour les joueurs attachés aux boîtiers. Malgré une forte contestation de la communauté en ligne, l'entreprise maintient son cap en s'appuyant sur l'évolution des habitudes de consommation, où le dématérialisé domine largement le marché actuel.\n\nDes solutions alternatives pourraient voir le jour pour les boutiques, comme des boîtes contenant uniquement des codes de téléchargement, à l'image de pratiques déjà observées pour certains titres majeurs. Les derniers jeux physiques pourront ainsi arriver dans les rayons au début de l'année deux mille vingt-huit si les éditeurs respectent le calendrier imposé par le constructeur.\n\nEt toi, tu achètes encore tes jeux en format physique ? Dis-le-moi en commentaire !\n\nSources : Eurogamer, Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming #PlayStation #Sony #PS5 #JeuxVideo #ActualiteGaming",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs"
+      }
+    ],
+    "score_tri": 1.71,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:12:37+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.4,
+    "voix_off": true,
+    "video": "data/videos/b034169b9961.mp4",
+    "telegram": {
+      "message_id": 737,
+      "envoye_le": "2026-12-09T19:18:45+00:00"
+    }
+  },
+  {
+    "sujet_id": "52b941e88095",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Une mise a jour mysterieuse relance les rumeurs sur Persona 6",
+    "sous_titre": "La page Steam du jeu a recu de nouveaux ajouts juste avant The Game Awards",
+    "points": [
+      {
+        "titre": "Des mouvements sur Steam",
+        "texte": "La page du jeu a recu ses premieres modifications depuis sa presentation en juin dernier, selon des joueurs."
+      },
+      {
+        "titre": "Un indice pour la ceremonie",
+        "texte": "Ces changements de fichiers sur le backend alimentent l'espoir d'une bande-annonce lors de la ceremonie."
+      },
+      {
+        "titre": "Un concert prevu",
+        "texte": "Un show musical special pour les trente ans de la licence est deja programme pour l'evenement."
+      }
+    ],
+    "a_retenir": "Reponse cette semaine pour savoir si le jeu montre enfin du gameplay.",
+    "voix": {
+      "couverture": "La page Steam de Persona 6 vient de bouger et les fans s'enflamment.",
+      "points": [
+        "De nouveaux fichiers ont ete ajoutes sur la plateforme pour la premiere fois depuis juin.",
+        "Ces mouvements relancent les rumeurs d'une bande annonce lors de la ceremonie.",
+        "Un concert special pour les trente ans de la licence est aussi au programme."
+      ],
+      "retenir": "Reponse cette semaine pour savoir si le jeu se montre enfin."
+    },
+    "prononciation": {
+      "Persona 6": "Persona Six"
+    },
+    "legende": "La page Steam du jeu s'est reveillee et les fans s'enflamment. Des modifications discretes ont ete reperees sur le backend de la plateforme juste avant la grande ceremonie. Entre les indices en ligne et la，《une performance musicale speciale pour celebrer l'anniversaire de la licence, l'attente est a son comble pour en voir plus. Et toi, tu esperes une vraie bande-annonce cette semaine ?\n\nSources : Polygon, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Persona6 #Atlus #Steam #JRPG #PC #PlayStation #Nintendo #Xbox",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/persona-6-steam-update-the-game-awards-2026-reveal-rumor/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/persona/persona-6-trailer-hopes-hit-all-time-high-as-steam-updates-convince-fans-the-jrpg-will-make-an-appearance-at-the-game-awards/"
+      }
+    ],
+    "score_tri": 1.66,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:18:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 22.9,
+    "voix_off": true,
+    "video": "data/videos/52b941e88095.mp4",
+    "telegram": {
+      "message_id": 740,
+      "envoye_le": "2026-12-09T19:23:05+00:00"
+    }
+  },
+  {
+    "sujet_id": "7c7d18204b4e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Injustice 3 leak : artworks et images en avance",
+    "sous_titre": "De nouvelles fuites dévoilent des visuels et un synopsis inédits juste avant une potentielle annonce",
+    "points": [
+      {
+        "titre": "Des fuites massives en ligne",
+        "texte": "Des visuels, des images de jeu et une description officielle ont fuité sur les réseaux sociaux avant d'être supprimés."
+      },
+      {
+        "titre": "Un casting familier et nouveau",
+        "texte": "Batman, Superman et Batwoman apparaissent dans ces captures, avec un costume mécanique inédit pour le chevalier de la nuit."
+      },
+      {
+        "titre": "Une annonce imminente",
+        "texte": "Ces fuites relancent fortement les rumeurs d'une présentation officielle lors de la cérémonie des Game Awards."
+      }
+    ],
+    "a_retenir": "Neuf ans après le deuxième épisode, la licence DC pourrait enfin officialiser son grand retour.",
+    "voix": {
+      "couverture": "Injustice trois vient de fuiter en ligne avec des images et un synopsis complets.",
+      "points": [
+        "Des visuels et des captures d'écran inédits ont circulé sur les réseaux sociaux avant d'être supprimés.",
+        "Batman, Superman et Batwoman apparaissent dans cette suite avec un nouveau costume mécanique.",
+        "Ces fuites massives relancent toutes les attentes autour d'une présentation lors des Game Awards."
+      ],
+      "retenir": "Neuf ans après le dernier épisode, la célèbre licence de combat pourrait enfin se montrer."
+    },
+    "prononciation": {
+      "Injustice 3": "Injustice trois",
+      "NetherRealm": "Nethere-Relm",
+      "Batman": "Bat-manNE",
+      "Superman": "Syouper-manNE",
+      "Batwoman": "Bat-ouomane"
+    },
+    "legende": "La licence de jeux de combat inspirée de l'univers DC fait parler d'elle avec une série de fuites inattendues. Des visuels inédits, des captures d'écran et même un synopsis officiel ont brièvement circulé sur internet avant d'être retirés à la suite de demandes de suppression pour droits d'auteur. \n\nCes documents partagés en avance mentionnent une suite directe centrée sur le conflit persistant entre Superman et Batman. Une entrée repérée sur Steam renforce également l'idée d'un projet en cours chez NetherRealm Studios. \n\nSi ces éléments fuites se révèlent authentiques, une présentation officielle pourrait bien intervenir très rapidement lors de la cérémonie des Game Awards. Et toi, tu attends ce retour avec impatience ?\n\nSources : Polygon, VGC\n\n#checkpointfr #jeuxvideo #gaming #Injustice3 #NetherRealm #DCComics #Batman #Superman #FightingGame #TheGameAwards",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/"
+      }
+    ],
+    "score_tri": 1.56,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:18:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.5,
+    "voix_off": true,
+    "video": "data/videos/7c7d18204b4e.mp4",
+    "telegram": {
+      "message_id": 742,
+      "envoye_le": "2026-12-09T19:23:07+00:00"
+    }
+  },
+  {
+    "sujet_id": "849a9b4de783",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Injustice 3 leak : artworks et images en avance",
+    "sous_titre": "Des images et un synopsis du jeu de NetherRealm Studios ont fuité avant les Game Awards",
+    "points": [
+      {
+        "titre": "Des images en fuite",
+        "texte": "Des visuels et le key art du jeu ont fuité en ligne avant d'être retirés suite à des plaintes pour droit d'auteur."
+      },
+      {
+        "titre": "Batman et Superman au centre",
+        "texte": "Le synopsis évoque un Superman instaurant un contrôle absolu et un Batman menant une résistance pour libérer le monde."
+      },
+      {
+        "titre": "Batwoman au casting",
+        "texte": "Les images montrent aussi la présence de Batwoman et une direction artistique avec des costumes plus traditionnels."
+      }
+    ],
+    "a_retenir": "Rendez-vous aux Game Awards pour savoir si cette fuite se confirme officiellement.",
+    "voix": {
+      "couverture": "Injustice 3 victime d'une fuite massive juste avant les Game Awards",
+      "points": [
+        "Des images et le key art du jeu ont fait le tour de la toile avant d'être retirés.",
+        "Le synopsis montre un Superman cherchant un contrôle absolu face au Batman de la résistance.",
+        "Batwoman serait de la partie avec une direction artistique plus classique pour les costumes."
+      ],
+      "retenir": "Il faudra suivre les Game Awards pour savoir si cette annonce se concrétise enfin."
+    },
+    "prononciation": {},
+    "legende": "Des images de Injustice 3 viennent de fuiter sur Internet, dix ans après le deuxième épisode. Partagés par un leakeur connu, ces visuels ont rapidement été retirés suite à des plaintes pour droits d'auteur, ce qui relance l'espoir des fans. Le synopsis évoque un affrontement entre le Superman tyrannique et le Batman de la résistance, avec l'apparition remarquée de Batwoman. Ces éléments seront-ils officialisés lors des Game Awards ? \n\nEt toi, tu attends l'annonce de ce troisième volet ?\n\nSources : ActuGaming, Gameblog\n\n#checkpointfr #jeuxvideo #gaming #Injustice3 #NetherRealm #DC #WarnerBros #GameAwards #FightingGame",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/injustice-3-est-victime-dune-nouvelle-fuite-avec-des-images-qui-semblent-bien-reelles-840966/"
+      },
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/game-awards-2026-injustice-3-leaks-images-key-art-728520?utm_source=RSS"
+      }
+    ],
+    "score_tri": 1.49,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-09T19:18:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.9,
+    "voix_off": true,
+    "video": "data/videos/849a9b4de783.mp4",
+    "telegram": {
+      "message_id": 744,
+      "envoye_le": "2026-12-09T19:23:08+00:00"
+    }
   }
 ]

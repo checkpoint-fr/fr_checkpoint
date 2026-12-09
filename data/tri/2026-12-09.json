@@ -673,5 +673,878 @@
     ],
     "propose_le": "2026-12-09T17:19:54+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "arkham",
+      "batman",
+      "camouflaj",
+      "meta",
+      "shadow",
+      "studio"
+    ],
+    "titre": "Malgré la purge des studios de VR chez Meta, Camouflaj (Batman : Arkham Shadow) renaît de ses cendres",
+    "score": 4.94,
+    "nb_sources": 5,
+    "sources": [
+      "ActuGaming",
+      "Gamekult",
+      "GamesRadar",
+      "IGN",
+      "VGC"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-09T16:56:48+00:00",
+    "mots_cles": [
+      "meta",
+      "camouflaj",
+      "arkham",
+      "shadow",
+      "studio",
+      "batman"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Meta's laid off game devs from Batman: Arkham Shadow have restructured into an independent studio",
+        "lien": "https://www.gamesradar.com/hardware/vr/metas-laid-off-game-devs-from-batman-arkham-shadow-and-iron-man-vr-have-reformed-an-independent-studio-thats-making-a-vr-game-for-you-guessed-it-the-meta-quest-3/",
+        "resume": "Laid off developers from Arkham Shadow and Iron Man VR have restructured and are making a VR game for the Quest 3, so gaming on Quest might not be dead afterall",
+        "publie_le": "2026-12-09T16:56:48+00:00"
+      },
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Malgré la purge des studios de VR chez Meta, Camouflaj (Batman : Arkham Shadow) renaît de ses cendres",
+        "lien": "https://www.gamekult.com/actualite/malgre-la-purge-des-studios-de-vr-chez-meta-camouflaj-batman-arkham-shadow-renait-de-ses-cendres-3050873387.html",
+        "resume": "Pour la réalité virtuelle, 2026 a été une véritable année noire, ponctuée par le fermeture de nombreux studios, dont l'écurie interne de Meta. Cependant, le studio Camouflaj (Batman : Arkham Shadow) a réussi à survivre et revient aujourd'hui en indépendant.",
+        "publie_le": "2026-12-09T13:19:00+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "After Meta laid off most of its staff, Batman Arkham Shadow studio Camouflaj is now indie and releasing Lumines Arise VR",
+        "lien": "https://www.videogameschronicle.com/news/after-meta-laid-off-most-of-its-staff-batman-arkham-shadow-studio-camouflaj-is-now-indie-and-releasing-lumines-arise-vr/",
+        "resume": "The Quest 3 version of the puzzle game is out next week",
+        "publie_le": "2026-12-09T11:08:59+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Le studio Camouflaj (Batman Arkham Shadow) renaît de ses cendres après sa fermeture",
+        "lien": "https://www.actugaming.net/le-studio-camouflaj-batman-arkham-shadow-renait-de-ses-cendres-apres-sa-fermeture-840947/",
+        "resume": "ActuGaming.net Le studio Camouflaj (Batman Arkham Shadow) renaît de ses cendres après sa fermeture L’industrie va mal, mais ce n’est rien en comparaison au secteur bien précis des studios […] L'article Le studio Camouflaj (Batman Arkham Shadow) renaît de ses cendres après sa fermeture est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-09T09:42:21+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Batman: Arkham Shadow, Iron Man VR Developer Camouflaj Returns After Splitting from Meta",
+        "lien": "https://www.ign.com/articles/batman-arkham-shadow-iron-man-vr-developer-camouflaj-returns-after-splitting-from-meta",
+        "resume": "Batman: Arkham Shadow developer Camouflaj is back in action as it has split from Meta to become an independent studio.",
+        "publie_le": "2026-12-08T22:02:23+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T18:48:11+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "abyss",
+      "awards",
+      "crimson",
+      "desert",
+      "dev",
+      "dokev",
+      "gameplay",
+      "pearl",
+      "pokemon",
+      "reemerges",
+      "reveal",
+      "years"
+    ],
+    "titre": "DokeV devrait manquer les Game Awards, mais le jeu de Pearl Abyss (Crimson Desert) donnera des nouvelles le 16 décembre",
+    "score": 4.3,
+    "nb_sources": 4,
+    "sources": [
+      "ActuGaming",
+      "GamesRadar",
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-09T18:00:47+00:00",
+    "mots_cles": [
+      "dev",
+      "reemerges",
+      "crimson",
+      "desert",
+      "gameplay",
+      "dokev",
+      "abyss",
+      "pearl"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Crimson Desert Dev’s Pokémon Competitor Officially Comes Out of Hiding",
+        "lien": "https://www.polygon.com/pokemon-competitor-doke-v-pearl-abyss-gameplay-teaser-reveal/",
+        "resume": "Pokémon competitor DokeV, from Crimson Desert developer Pearl Abyss, sets gameplay reveal for right after The Game Awards",
+        "publie_le": "2026-12-09T18:00:47+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "After 5 years, Pokemon-like DokeV reemerges as Pearl Abyss promises a proper \"gameplay reveal\"",
+        "lien": "https://www.gamesradar.com/games/open-world/after-5-years-pokemon-like-dokev-reemerges-as-pearl-abyss-promises-a-proper-gameplay-reveal-for-its-next-open-world-game-after-crimson-desert/",
+        "resume": "DokeV seems to still be targeting a 2028 launch",
+        "publie_le": "2026-12-09T17:08:04+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Crimson Desert Dev's Cutesy Open World Creature Collecting Game DokeV Reemerges With Gameplay Teaser Reveal",
+        "lien": "https://www.ign.com/articles/crimson-desert-dev-teases-dokev-gameplay-2026",
+        "resume": "Pearl Abyss is almost ready to show more of DokeV, its cutesy open world creature collecting sim it announced seven years ago, but it won’t be at The Game Awards. The Crimson Desert developer put out a little teaser ahead of a full gameplay trailer coming later this month.",
+        "publie_le": "2026-12-09T16:39:16+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "DokeV devrait manquer les Game Awards, mais le jeu de Pearl Abyss (Crimson Desert) donnera des nouvelles le 16 décembre",
+        "lien": "https://www.actugaming.net/dokev-devrait-manquer-les-game-awards-mais-le-jeu-de-pearl-abyss-crimson-desert-donnera-des-nouvelles-le-16-decembre-841031/",
+        "resume": "ActuGaming.net DokeV devrait manquer les Game Awards, mais le jeu de Pearl Abyss (Crimson Desert) donnera des nouvelles le 16 décembre Pearl Abyss avait récemment fait la promesse que DokeV referait surface avant la fin de […] L'article DokeV devrait manquer les Game Awards, mais le jeu de Pearl Abyss (Crimson Desert) donnera des nouvelles le 16 décembre est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-09T15:41:52+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T18:48:11+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "astro",
+      "bot",
+      "dynasty",
+      "origins",
+      "warriors"
+    ],
+    "titre": "PlayStation Plus Extra/Premium : Voici la liste des jeux en décembre avec Astro Bot, Dynasty Warriors: Origins, et d’autres",
+    "score": 3.66,
+    "nb_sources": 2,
+    "sources": [
+      "ActuGaming",
+      "PlayStation Blog"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-09T17:16:22+00:00",
+    "mots_cles": [
+      "warriors",
+      "dynasty",
+      "origins",
+      "astro",
+      "bot"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "PlayStation Plus Extra/Premium : Voici la liste des jeux en décembre avec Astro Bot, Dynasty Warriors: Origins, et d’autres",
+        "lien": "https://www.actugaming.net/playstation-plus-extra-premium-voici-la-liste-des-jeux-en-decembre-avec-astro-bot-dynasty-warriors-origins-et-dautres-841230/",
+        "resume": "ActuGaming.net PlayStation Plus Extra/Premium : Voici la liste des jeux en décembre avec Astro Bot, Dynasty Warriors: Origins, et d’autres À l’heure de préparer les cadeaux à mettre sous le sapin, il peut être judicieux […] L'article PlayStation Plus Extra/Premium : Voici la liste des jeux en décembre avec Astro Bot, Dynasty Warriors: Origins, et d’autres est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-09T17:16:22+00:00"
+      },
+      {
+        "source": "PlayStation Blog",
+        "type": "officiel",
+        "langue": "en",
+        "titre": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
+        "lien": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
+        "resume": "This month, explore a myriad of memorable planets in search of Astro’s lost crew in Astro Bot, control the outcome of every mission, every relationship, every battle, and even the fate of the galaxy itself in Mass Effect Legendary Edition, or experience exhilarating 1 vs 1,000 action as you face the rush of massive armies […]",
+        "publie_le": "2026-12-09T16:30:34+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T18:48:11+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "bethesda",
+      "cats",
+      "fallout",
+      "full",
+      "hidden",
+      "object",
+      "off",
+      "spin",
+      "wasteland"
+    ],
+    "titre": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas",
+    "score": 2.76,
+    "nb_sources": 3,
+    "sources": [
+      "IGN",
+      "PC Gamer",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T17:30:00+00:00",
+    "mots_cles": [
+      "spin",
+      "object",
+      "bethesda",
+      "cats",
+      "hidden",
+      "wasteland",
+      "fallout",
+      "full"
+    ],
+    "articles": [
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas",
+        "lien": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
+        "resume": "A Bethesda-sanctioned Fallout spin-off game about finding cats hidden in various wasteland scenes has arrived on Steam, having been produced via a collaboration between the Microsoft-owned behemoth and feline-focused hidden-object adventure makers Devcats. It's called A Wasteland Full of Cats, and is about spotting rogue moggies nestled in the corners of various Fallout locations, from Megaton to…",
+        "publie_le": "2026-12-09T17:30:00+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "A Wasteland Full of Cats Is an Official Fallout Hidden-Object Game Promoting the Adoption and Rescue of Cats — and It's Out Now on Steam",
+        "lien": "https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
+        "resume": "Bethesda has released A Wasteland Full of Cats on Steam. It’s an official Fallout hidden-object game designed to promote the adoption and rescue of cats while raising money for Dallas Pets Alive, a nonprofit animal rescue organization Bethesda has worked with since 2015.",
+        "publie_le": "2026-12-09T16:00:08+00:00"
+      },
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+        "lien": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
+        "resume": "A Wasteland Full of Cats is here.",
+        "publie_le": "2026-12-09T16:00:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T18:56:11+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "against",
+      "court",
+      "going",
+      "lawsuit",
+      "monopoly",
+      "trial",
+      "valve"
+    ],
+    "titre": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+    "score": 2.62,
+    "nb_sources": 3,
+    "sources": [
+      "GamesRadar",
+      "PC Gamer",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T16:37:02+00:00",
+    "mots_cles": [
+      "monopoly",
+      "lawsuit",
+      "court",
+      "trial",
+      "valve",
+      "against",
+      "going"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+        "lien": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
+        "resume": "A snail's pace.",
+        "publie_le": "2026-12-09T16:37:02+00:00"
+      },
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "After half a decade in the making, the antitrust lawsuit against Valve over their alleged Steam monopoly is getting put to trial next year",
+        "lien": "https://www.rockpapershotgun.com/after-half-a-decade-in-the-making-the-antitrust-lawsuit-against-valve-over-their-alleged-steam-monopoly-is-getting-put-to-trial-next-year",
+        "resume": "Valve sure have been in the news a lot for reasons I'm sure they're not entirely happy about, huh? And here they are once again, this time over a lawsuit. You may remember that back in 2021, Overgrowth developer Wolfire Games filed an antitrust suit against Valve . It was initially dismissed , though later granted permission to move forwards , and in 2024 it morphed into a class action lawsuit .…",
+        "publie_le": "2026-12-09T12:30:00+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Valve is officially going to court: monopoly lawsuit against Steam maker gets trial date",
+        "lien": "https://www.gamesradar.com/games/valve-is-officially-going-to-court-monopoly-lawsuit-against-steam-maker-gets-trial-date/",
+        "resume": "Valve was accused of suppressing competition and exploiting its dominance in 2021",
+        "publie_le": "2026-12-08T22:06:01+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T18:56:11+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "2027",
+      "day",
+      "devs",
+      "sacrilege",
+      "salt",
+      "soulslike"
+    ],
+    "titre": "Salt and Sacrilege : Cette suite de Salt and Sanctuary revient aux sources du soulslike 2D et sortira en 2027",
+    "score": 2.4,
+    "nb_sources": 2,
+    "sources": [
+      "ActuGaming",
+      "Polygon"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-09T18:15:18+00:00",
+    "mots_cles": [
+      "salt",
+      "sacrilege",
+      "soulslike",
+      "day",
+      "devs",
+      "2027"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Salt and Sacrilege : Cette suite de Salt and Sanctuary revient aux sources du soulslike 2D et sortira en 2027",
+        "lien": "https://www.actugaming.net/salt-and-sacrilege-cette-suite-de-salt-and-sanctuary-revient-aux-sources-du-soulslike-2d-et-sortira-en-2027-840876/",
+        "resume": "ActuGaming.net Salt and Sacrilege : Cette suite de Salt and Sanctuary revient aux sources du soulslike 2D et sortira en 2027 Le Day of the Devs, vitrine indé de Double Fine et iam8bit organisée en marge […] L'article Salt and Sacrilege : Cette suite de Salt and Sanctuary revient aux sources du soulslike 2D et sortira en 2027 est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-09T18:15:18+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "A Cult Classic Soulslike Series Officially Returns in 2027 With Full Co-Op and Crossplay",
+        "lien": "https://www.polygon.com/salt-and-sacrilege-announced-day-of-the-devs-co-op-crossplay/",
+        "resume": "Ska Studios announced Salt and Sacrilege, the third game in the Dark Souls-inspired series, during today’s Day of the Devs presentation.",
+        "publie_le": "2026-12-09T18:01:05+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T18:56:11+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "4",
+      "amy",
+      "hedgehog",
+      "sonic",
+      "through",
+      "time",
+      "travel"
+    ],
+    "titre": "The official Sonic the Hedgehog 4 movie trailer shows Sonic, Tails, Amy, Knuckles and Shadow travelling through time",
+    "score": 2.27,
+    "nb_sources": 3,
+    "sources": [
+      "GamesRadar",
+      "IGN",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T14:19:12+00:00",
+    "mots_cles": [
+      "amy",
+      "hedgehog",
+      "travel",
+      "through",
+      "sonic",
+      "4",
+      "time"
+    ],
+    "articles": [
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "The official Sonic the Hedgehog 4 movie trailer shows Sonic, Tails, Amy, Knuckles and Shadow travelling through time",
+        "lien": "https://www.videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time/",
+        "resume": "The fourth Sonic movie is set to release in March",
+        "publie_le": "2026-12-09T14:19:12+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "First Trailer For Sonic The Hedgehog 4 Revealed",
+        "lien": "https://www.ign.com/articles/first-trailer-for-sonic-the-hedgehog-4-revealed",
+        "resume": "The first trailer for Sonic the Hedgehog 4 just dropped, revaling the main cast of characters and a time travel plot.",
+        "publie_le": "2026-12-09T14:06:41+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Sonic and Amy travel through time to avert doomsday in first Sonic 4 trailer",
+        "lien": "https://www.gamesradar.com/entertainment/live-action-movies/sonic-4-trailer/",
+        "resume": "Team Sonic go to the Wild West in Sonic 4's trailer",
+        "publie_le": "2026-12-09T14:04:20+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:07:21+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "2077",
+      "credits",
+      "cyberpunk",
+      "latest",
+      "modders",
+      "rpg"
+    ],
+    "titre": "Cyberpunk 2077's Latest Update Finally Gives Modders Their Credit",
+    "score": 2.0,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T19:06:35+00:00",
+    "mots_cles": [
+      "credits",
+      "modders",
+      "2077",
+      "cyberpunk",
+      "rpg",
+      "latest"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Cyberpunk 2077's Latest Update Finally Gives Modders Their Credit",
+        "lien": "https://www.polygon.com/cyberpunk-2077-cd-projekt-red-adds-modders-to-credits/",
+        "resume": "CD Projekt Red is honoring modders by adding them to Cyberpunk 2077's credits in RPG's latest patch.",
+        "publie_le": "2026-12-09T19:06:35+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Cyberpunk 2077's \"most dedicated and deserving modders\" now have their names in the RPG's credits",
+        "lien": "https://www.gamesradar.com/games/cyberpunk/cd-projekt-red-honors-cyberpunk-2077s-most-dedicated-and-deserving-modders-by-putting-their-names-in-the-rpgs-credits/",
+        "resume": "They were quietly added in the latest update",
+        "publie_le": "2026-12-09T17:18:26+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:07:21+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "0",
+      "1",
+      "2",
+      "exile",
+      "path"
+    ],
+    "titre": "Path of Exile 2 update 1.0 release time in your time zone",
+    "score": 1.99,
+    "nb_sources": 2,
+    "sources": [
+      "PC Gamer",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T19:01:22+00:00",
+    "mots_cles": [
+      "path",
+      "exile",
+      "0",
+      "1",
+      "2"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Path of Exile 2 update 1.0 release time in your time zone",
+        "lien": "https://www.polygon.com/path-of-exile-2-poe2-update-1-0-full-release-time-est-pdt/",
+        "resume": "Here's when path fo Exile 2 update 1.0 releases in different time zones and what to expect from the game's full release.",
+        "publie_le": "2026-12-09T19:01:22+00:00"
+      },
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Path of Exile 2's 1.0 patch notes are 36,000 words long: Here's what you need to know before launch",
+        "lien": "https://www.pcgamer.com/games/rpg/path-of-exile-2s-1-0-patch-notes-are-36-000-words-long-heres-what-you-need-to-know-before-launch/",
+        "resume": "Grinding Gear Games is preparing the action RPG to finally leave early access later this week.",
+        "publie_le": "2026-12-08T21:46:07+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:07:21+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "crisis",
+      "dino",
+      "evil",
+      "getting",
+      "inspired",
+      "peaks",
+      "resident",
+      "twin"
+    ],
+    "titre": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+    "score": 2.0,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T19:12:10+00:00",
+    "mots_cles": [
+      "dino",
+      "crisis",
+      "evil",
+      "resident",
+      "getting",
+      "peaks",
+      "twin",
+      "inspired"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Twin Peaks is getting a video game adaptation inspired by Dino Crisis and Resident Evil",
+        "lien": "https://www.eurogamer.net/twin-peaks-the-game-announced",
+        "resume": "Almost ten years after Twin Peaks: The Return gave us perhaps the most extraordinary 18 hours of television ever made, Mark Frost and David Lynch's seminal TV series is being turned into a retro-inspired video game. Read more",
+        "publie_le": "2026-12-09T19:12:10+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "We're getting a Twin Peaks horror game with PS1 graphics inspired by Resident Evil and Dino Crisis",
+        "lien": "https://www.gamesradar.com/games/horror/were-getting-a-twin-peaks-horror-game-with-ps1-graphics-inspired-by-resident-evil-and-dino-crisis-and-it-has-co-creator-mark-frosts-seal-of-approval/",
+        "resume": "\"That game you like is coming back in style\"",
+        "publie_le": "2026-12-09T17:58:01+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:12:36+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "david",
+      "lynch",
+      "peaks",
+      "twin"
+    ],
+    "titre": "Twin Peaks Is Finally Getting an Official Video Game",
+    "score": 1.79,
+    "nb_sources": 2,
+    "sources": [
+      "Polygon",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T17:19:02+00:00",
+    "mots_cles": [
+      "david",
+      "lynch",
+      "peaks",
+      "twin"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Twin Peaks Is Finally Getting an Official Video Game",
+        "lien": "https://www.polygon.com/twin-peaks-game-announced/",
+        "resume": "David Lynch's Twin Peaks is getting a game adaptation from Observer Interactive and PM Studios.",
+        "publie_le": "2026-12-09T17:19:02+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "An official Twin Peaks video game is in development for PC and consoles",
+        "lien": "https://www.videogameschronicle.com/news/an-official-twin-peaks-video-game-is-in-development-for-pc-and-consoles/",
+        "resume": "Twin Peaks the Game will be set between Season 2 and 3 of David Lynch's iconic TV show",
+        "publie_le": "2026-12-09T17:18:01+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:12:36+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "2027",
+      "2028",
+      "developers",
+      "discs",
+      "given",
+      "physical",
+      "production",
+      "publishers",
+      "reportedly",
+      "sony",
+      "until"
+    ],
+    "titre": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+    "score": 1.71,
+    "nb_sources": 3,
+    "sources": [
+      "Eurogamer",
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T09:31:00+00:00",
+    "mots_cles": [
+      "physical",
+      "developers",
+      "publishers",
+      "given",
+      "until",
+      "discs",
+      "2028",
+      "reportedly"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away",
+        "lien": "https://www.eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+        "resume": "Sony has reportedly given publishers and developers until 1st December 2027 to order discs for new PlayStation games, after which, games are expected to be available digitally only. Read more",
+        "publie_le": "2026-12-09T09:31:00+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "PlayStation Officially Sets Final Deadline for Physical Game Discs",
+        "lien": "https://www.polygon.com/sony-ps5-physical-discs-ending-deadline/",
+        "resume": "Sony has set a cutoff date for physical game discs production, cementing a digital-only future for 2028 and beyond.",
+        "publie_le": "2026-12-08T21:55:21+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "PlayStation Gives Publishers Until December 1, 2027 to Submit Orders for Physical Game Discs",
+        "lien": "https://www.ign.com/articles/playstation-gives-publishers-until-december-1-2027-to-submit-orders-for-physical-game-discs",
+        "resume": "Sony has reportedly given game developers until December 1, 2027 to submit their orders for physical discs before ending production in early 2028.",
+        "publie_le": "2026-12-08T20:33:25+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:12:36+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "6",
+      "awards",
+      "fans",
+      "hopes",
+      "persona"
+    ],
+    "titre": "Persona 6 Shows Signs of Life Days Before Rumored Game Awards Reveal",
+    "score": 1.66,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T16:05:28+00:00",
+    "mots_cles": [
+      "persona",
+      "hopes",
+      "6",
+      "fans",
+      "awards"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Persona 6 Shows Signs of Life Days Before Rumored Game Awards Reveal",
+        "lien": "https://www.polygon.com/persona-6-steam-update-the-game-awards-2026-reveal-rumor/",
+        "resume": "Persoan 6's Steam page receives its first update in months just before The Game Awards 2026 and fans are getting their hopes up for some big news",
+        "publie_le": "2026-12-09T16:05:28+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Persona 6 trailer hopes hit high as Steam updates convince fans of appearance at The Game Awards",
+        "lien": "https://www.gamesradar.com/games/persona/persona-6-trailer-hopes-hit-all-time-high-as-steam-updates-convince-fans-the-jrpg-will-make-an-appearance-at-the-game-awards/",
+        "resume": "Anything at all would be great, Atlus",
+        "publie_le": "2026-12-09T11:53:45+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:18:51+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "3",
+      "awards",
+      "injustice",
+      "leaked",
+      "reveal"
+    ],
+    "titre": "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
+    "score": 1.56,
+    "nb_sources": 2,
+    "sources": [
+      "Polygon",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-09T14:59:56+00:00",
+    "mots_cles": [
+      "leaked",
+      "injustice",
+      "reveal",
+      "3",
+      "awards"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
+        "lien": "https://www.polygon.com/injustice-3-leaks-netherrealm-studios-dc-the-game-awards-2026/",
+        "resume": "NetherRealm's next fighting game, DC superhero brawler Injustice 3, has leaked ahead of a The Game Awards 2026 reveal.",
+        "publie_le": "2026-12-09T14:59:56+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards",
+        "lien": "https://www.videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards/",
+        "resume": "Reports last year suggested a third Injustice game was in development",
+        "publie_le": "2026-12-09T12:54:55+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:18:51+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "images",
+      "netherrealm",
+      "prochain",
+      "semblent",
+      "victime"
+    ],
+    "titre": "Injustice 3 est victime d’une nouvelle fuite avec des images qui semblent bien réelles",
+    "score": 1.49,
+    "nb_sources": 2,
+    "sources": [
+      "ActuGaming",
+      "Gameblog"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-09T14:12:46+00:00",
+    "mots_cles": [
+      "semblent",
+      "victime",
+      "prochain",
+      "netherrealm",
+      "images"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Injustice 3 est victime d’une nouvelle fuite avec des images qui semblent bien réelles",
+        "lien": "https://www.actugaming.net/injustice-3-est-victime-dune-nouvelle-fuite-avec-des-images-qui-semblent-bien-reelles-840966/",
+        "resume": "ActuGaming.net Injustice 3 est victime d’une nouvelle fuite avec des images qui semblent bien réelles NetherRealm est bien moins secret à propos du prochain Mortal Kombat que lorsqu’il s’agit d’Injustice […] L'article Injustice 3 est victime d’une nouvelle fuite avec des images qui semblent bien réelles est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-09T14:12:46+00:00"
+      },
+      {
+        "source": "Gameblog",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Game Awards 2026 : l'une des grandes surprises aurait leaké avec plusieurs images, et les fans n'attendaient que ça depuis près de 10 ans",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/game-awards-2026-injustice-3-leaks-images-key-art-728520?utm_source=RSS",
+        "resume": "Après des mois de rumeurs, les choses semblent enfin se préciser pour le prochain jeu de NetherRealm Studios, victime de nouveaux leaks juste avant les Game Awards 2026.",
+        "publie_le": "2026-12-09T09:24:18+00:00"
+      }
+    ],
+    "propose_le": "2026-12-09T19:18:51+00:00",
+    "creneau": "actu_soir"
   }
 ]
