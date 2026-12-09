@@ -297,7 +297,7 @@
   },
   {
     "sujet_id": "fc0b09085474",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Une fausse animation de GTA VI pioche du plagiat et de l'intelligence artificielle",
@@ -347,7 +347,8 @@
     "telegram": {
       "message_id": 690,
       "envoye_le": "2026-12-09T17:10:45+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:15:21+00:00"
   },
   {
     "sujet_id": "a219325c8045",
