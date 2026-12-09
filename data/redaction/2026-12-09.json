@@ -1425,7 +1425,7 @@
   },
   {
     "sujet_id": "b034169b9961",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Sony fixe une date limite pour les disques physiques sur PlayStation",
@@ -1486,7 +1486,8 @@
     "telegram": {
       "message_id": 737,
       "envoye_le": "2026-12-09T19:18:45+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:27:37+00:00"
   },
   {
     "sujet_id": "52b941e88095",
