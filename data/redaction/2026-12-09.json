@@ -186,7 +186,7 @@
   },
   {
     "sujet_id": "daa5bae4e8f2",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Joue a GTA VI sur ta tele Samsung sans console",
@@ -240,7 +240,8 @@
     "telegram": {
       "message_id": 686,
       "envoye_le": "2026-12-09T17:10:41+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:19:50+00:00"
   },
   {
     "sujet_id": "ec5a3a44b83d",
