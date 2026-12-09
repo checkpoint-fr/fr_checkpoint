@@ -466,7 +466,7 @@
   },
   {
     "sujet_id": "a0bd0a228b73",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La British Heart Foundation utilise GTA VI pour enseigner le massage cardiaque",
@@ -516,7 +516,8 @@
     "telegram": {
       "message_id": 697,
       "envoye_le": "2026-12-09T17:19:49+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:21:00+00:00"
   },
   {
     "sujet_id": "d015ebd8a935",
