@@ -1156,7 +1156,7 @@
   },
   {
     "sujet_id": "271c4bdd5282",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les modeurs de Cyberpunk 2077 entrent officiellement dans les credits",
@@ -1212,7 +1212,8 @@
     "telegram": {
       "message_id": 728,
       "envoye_le": "2026-12-09T19:12:22+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:34+00:00"
   },
   {
     "sujet_id": "5c7db876d01a",
