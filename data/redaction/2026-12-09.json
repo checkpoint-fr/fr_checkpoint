@@ -1093,7 +1093,7 @@
   },
   {
     "sujet_id": "f159fa6d48ff",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La premiere bande-annonce officielle de Sonic the Hedgehog 4 est arrivee",
@@ -1151,7 +1151,8 @@
     "telegram": {
       "message_id": 725,
       "envoye_le": "2026-12-09T19:11:23+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:29+00:00"
   },
   {
     "sujet_id": "271c4bdd5282",
