@@ -244,7 +244,7 @@
   },
   {
     "sujet_id": "ec5a3a44b83d",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les debats sur le couple de GTA VI etonnent Rockstar",
@@ -292,7 +292,8 @@
     "telegram": {
       "message_id": 688,
       "envoye_le": "2026-12-09T17:10:43+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:15:13+00:00"
   },
   {
     "sujet_id": "fc0b09085474",
