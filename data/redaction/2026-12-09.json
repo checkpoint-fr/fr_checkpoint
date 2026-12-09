@@ -578,7 +578,7 @@
   },
   {
     "sujet_id": "b8ef0b92c74f",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le chapitre deux de GTA VI a failli commencer d'une autre façon",
@@ -621,7 +621,8 @@
     "telegram": {
       "message_id": 702,
       "envoye_le": "2026-12-09T17:25:58+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:18:09+00:00"
   },
   {
     "sujet_id": "3847b5c7bfc2",
