@@ -1217,7 +1217,7 @@
   },
   {
     "sujet_id": "5c7db876d01a",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Path of Exile 2 passe en version 1.0 et devient gratuit",
@@ -1278,7 +1278,8 @@
     "telegram": {
       "message_id": 730,
       "envoye_le": "2026-12-09T19:12:31+00:00"
-    }
+    },
+    "decide_le": "2026-12-09T20:26:43+00:00"
   },
   {
     "sujet_id": "01646c2a60ea",
