@@ -433,5 +433,221 @@
     ],
     "propose_le": "2026-12-10T17:14:22+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "adds",
+      "control",
+      "demo",
+      "entertainment",
+      "mode",
+      "photo",
+      "qssr",
+      "remedy",
+      "resonant",
+      "story"
+    ],
+    "titre": "Mode photo, mode histoire, QSSR, démo jouable : il y a du nouveau dans la mise à jour 1.5 de Control Resonant",
+    "score": 5.42,
+    "nb_sources": 5,
+    "sources": [
+      "Eurogamer",
+      "Gamekult",
+      "IGN",
+      "PC Gamer",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-10T18:30:00+00:00",
+    "mots_cles": [
+      "qssr",
+      "entertainment",
+      "remedy",
+      "demo",
+      "adds",
+      "story",
+      "photo",
+      "resonant"
+    ],
+    "articles": [
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Mode photo, mode histoire, QSSR, démo jouable : il y a du nouveau dans la mise à jour 1.5 de Control Resonant",
+        "lien": "https://www.gamekult.com/actualite/mode-photo-mode-histoire-qssr-demo-jouable-il-y-a-du-nouveau-dans-la-mise-a-jour-1-5-de-control-resonant-3050873414.html",
+        "resume": "Faisant honneur à la nomination de Control Resonant dans la catégorie du meilleur jeu de l'année aux Game Awards 2026, Remedy Entertainment vient de déployer une mise à jour 1.5 à quelques heures de la cérémonie annuelle.",
+        "publie_le": "2026-12-10T18:30:00+00:00"
+      },
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+        "lien": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
+        "resume": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
+        "publie_le": "2026-12-10T17:31:50+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Control Resonant gets Steam demo alongside major update, adding a new difficulty, QSSR support on PS5, Photo Mode, and more",
+        "lien": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr",
+        "resume": "Remedy Entertainment has released a huge update for Control Resonant on PC, PS5 and Xbox Series X/S, adding QSSR upscaling on PS5, a new Story Mode difficulty, a Photo Mode, and more. Read more",
+        "publie_le": "2026-12-10T15:18:20+00:00"
+      },
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode",
+        "lien": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
+        "resume": "Brilliantly offbeat action-RPG Control Resonant is now the proud owner of a sizeable Steam demo , which developers Remedy Entertainment launched today alongside the game's also-not-insubstantial 1.5 update. Given Resonant launched right in the middle of that unreasonably busy late September/early October period, and that I've spent much time since then telling friends and colleagues they should…",
+        "publie_le": "2026-12-10T15:18:20+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Control Resonant Gets Photo Mode, Story Mode, New Cosmetics, and QSSR for PS5 in 1.5 Update",
+        "lien": "https://www.ign.com/articles/control-resonant-update-1-5-photo-mode",
+        "resume": "Control Resonant just got a new update, adding a bunch of welcome features to Remedy’s Manhattan-based hack ‘n’ slash. Update 1.5 adds a Photo Mode, an easier difficulty option for players who just want to experience the story, and more. Check out the patch notes.",
+        "publie_le": "2026-12-10T13:08:05+00:00"
+      }
+    ],
+    "propose_le": "2026-12-10T18:45:13+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "ahead",
+      "awards",
+      "knights",
+      "kotor",
+      "leaked",
+      "leaks",
+      "microsoft",
+      "old",
+      "remake",
+      "republic",
+      "screenshots",
+      "star",
+      "wars"
+    ],
+    "titre": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
+    "score": 2.57,
+    "nb_sources": 4,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "IGN",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-10T11:04:20+00:00",
+    "mots_cles": [
+      "microsoft",
+      "screenshots",
+      "republic",
+      "knights",
+      "leaks",
+      "kotor",
+      "leaked",
+      "old"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars KOTOR Remake re-reveal leaked by the Microsoft Store - screenshots, trailer and all",
+        "lien": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots",
+        "resume": "The Star Wars: Knights of the Old Republic Remake re-reveal has leaked ahead of The Game Awards - details, screenshots, trailer and all. The offending leaker? The Microsoft Store. Read more",
+        "publie_le": "2026-12-10T11:04:20+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Xbox leaks Star Wars: Knights of the Old Republic Remake trailer ahead of The Game Awards",
+        "lien": "https://www.gamesradar.com/games/rpg/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer-ahead-of-the-game-awards-alongside-new-details-like-re-imagined-rpg-combat-and-more/",
+        "resume": "Still no release window, though",
+        "publie_le": "2026-12-10T10:53:48+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars KOTOR remake trailer leaks ahead of The Game Awards, appears to be coming to Xbox Game Pass",
+        "lien": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/",
+        "resume": "The accidentally leaked trailer suggests the remake is no longer a PS5 exclusive",
+        "publie_le": "2026-12-10T10:14:17+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Microsoft Leaks Star Wars: Knights of the Old Republic Remake Trailer and Screenshots Ahead of The Game Awards 2026",
+        "lien": "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026",
+        "resume": "Microsoft has reportedly leaked a trailer and screenshots of the Star Wars: Knights of the Old Republic remake, which, given the timing, was probably set for a reveal at The Game Awards 2026 tonight.",
+        "publie_le": "2026-12-10T09:33:49+00:00"
+      }
+    ],
+    "propose_le": "2026-12-10T18:45:13+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "bones",
+      "epic",
+      "skull",
+      "store"
+    ],
+    "titre": "C’est vraiment dispensable, mais vous pouvez récupérer Skull and Bones gratuitement aujourd’hui sur l’Epic Games Store",
+    "score": 2.49,
+    "nb_sources": 2,
+    "sources": [
+      "ActuGaming",
+      "Polygon"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-10T18:42:03+00:00",
+    "mots_cles": [
+      "bones",
+      "skull",
+      "store",
+      "epic"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "C’est vraiment dispensable, mais vous pouvez récupérer Skull and Bones gratuitement aujourd’hui sur l’Epic Games Store",
+        "lien": "https://www.actugaming.net/cest-vraiment-dispensable-mais-vous-pouvez-recuperer-skull-and-bones-gratuitement-aujourdhui-sur-lepic-games-store-841480/",
+        "resume": "ActuGaming.net C’est vraiment dispensable, mais vous pouvez récupérer Skull and Bones gratuitement aujourd’hui sur l’Epic Games Store L’habituel calendrier de l’Avent de l’Epic Games Store commencera d’ici quelques jours, et l’un des […] L'article C’est vraiment dispensable, mais vous pouvez récupérer Skull and Bones gratuitement aujourd’hui sur l’Epic Games Store est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-10T18:42:03+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Ubisoft Officially Makes ‘AAAA’ Pirate Game Free at Epic for a Limited Time",
+        "lien": "https://www.polygon.com/ubisoft-skull-and-bones-epic-games-store-giveaway/",
+        "resume": "Epic Games Store users can currently grab Skull and Bones for free, Ubisoft's 2024 pirate action game.",
+        "publie_le": "2026-12-10T16:26:21+00:00"
+      }
+    ],
+    "propose_le": "2026-12-10T18:45:13+00:00",
+    "creneau": "actu_soir"
   }
 ]

@@ -418,5 +418,207 @@
       "message_id": 765,
       "envoye_le": "2026-12-10T17:19:11+00:00"
     }
+  },
+  {
+    "sujet_id": "460e01717941",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Control Resonant recoit une mise a jour majeure et une demo sur Steam",
+    "sous_titre": "Remedy deploie le patch un point cinq avec un mode photo et un mode histoire.",
+    "points": [
+      {
+        "titre": "Une demo gratuite sur Steam",
+        "texte": "La demo propose la premiere mission, une zone d'entrainement et la mission Into the Sinkhole. Ta progression sera conservee si tu achetes le jeu complet."
+      },
+      {
+        "titre": "Un mode histoire et un mode photo",
+        "texte": "Le patch un point cinq ajoute un mode histoire pour reduire les combats au profit de la narration, ainsi qu'un mode photo accompagne de tenues pour Dylan."
+      },
+      {
+        "titre": "Des ameliorations sur PS5",
+        "texte": "La version PlayStation cinq prend desormais en charge la technologie QSSR pour offrir une qualite visuelle superieure."
+      },
+      {
+        "titre": "Du confort pour les joueurs",
+        "texte": "Le journal de quetes indique desormais la puissance recommandee pour les builds et un nouvel artéfact aide a denicher les documents."
+      }
+    ],
+    "a_retenir": "Control Resonant fait le plein de nouveautes avec une demo sur Steam et une mise a jour un point cinq riche en ajouts.",
+    "voix": {
+      "couverture": "Control Resonant se dote d une demo sur Steam et d une grosse mise a jour.",
+      "points": [
+        "Tu peux enfin tester le jeu gratuitement sur Steam avec une demo dont la progression se sauvegarde.",
+        "Le patch un point cinq debarque avec un mode photo et un mode histoire axe sur la narration.",
+        "La PlayStation cinq gagne en qualite visuelle grace au support de la technologie QSSR.",
+        "De nombreuses ameliorations de confort t attendent, comme des indications sur la puissance de ton build."
+      ],
+      "retenir": "Il est temps de plonger dans l univers de Control Resonant !"
+    },
+    "prononciation": {
+      "Control Resonant": "Kontrol Rézonannte",
+      "Dylan": "Dilaun",
+      "Into the Sinkhole": "In-tou ze Sinkhole",
+      "QSSR": "Q-S-S-R"
+    },
+    "legende": "Remedy sort le grand jeu pour Control Resonant avec une mise a jour massive et une demo gratuite !\n\nSi tu n'avais pas encore saute le pas, tu peux des maintenant tester le jeu sur Steam grace a une demo qui inclut la mission d'introduction et une zone d'entrainement. Et bonne nouvelle, ta progression se transmettra si tu craques pour la version complete.\n\nCôté patch un point cinq, le studio integre enfin un mode photo pour immortaliser tes sessions, de nouvelles tenues pour Dylan, et un mode histoire dedie a ceux qui preferent se concentrer sur le recit. La PlayStation cinq profite aussi d'un boost visuel grace a la technologie QSSR.\n\nEt toi, tu vas enfin te lancer dans l'aventure avec cette demo ?\n\nSources : Gamekult, PC Gamer, Eurogamer, Rock Paper Shotgun, IGN\n\n#checkpointfr #jeuxvideo #gaming #ControlResonant #RemedyEntertainment #PC #PS5 #XboxSeriesX #Steam #ActionRPG",
+    "sources": [
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/mode-photo-mode-histoire-qssr-demo-jouable-il-y-a-du-nouveau-dans-la-mise-a-jour-1-5-de-control-resonant-3050873414.html"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/control-resonant-update-1-5-steam-demo-ps5-qssr"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/control-resonant-update-1-5-photo-mode"
+      }
+    ],
+    "score_tri": 5.42,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-10T18:45:14+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.0,
+    "voix_off": true,
+    "video": "data/videos/460e01717941.mp4",
+    "telegram": {
+      "message_id": 770,
+      "envoye_le": "2026-12-10T18:49:57+00:00"
+    }
+  },
+  {
+    "sujet_id": "520876b266d3",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Le remake de Star Wars KOTOR fuit sur le Microsoft Store",
+    "sous_titre": "Un trailer, des images et des infos sur le jeu ont brièvement été mis en ligne avant l'heure.",
+    "points": [
+      {
+        "titre": "Un nouveau système de combat",
+        "texte": "Le jeu abandonne son mode tour par tour pour un système d'action en temps réel avec une pause tactique."
+      },
+      {
+        "titre": "Le retour des personnages cultes",
+        "texte": "Le personnage principal est désormais entièrement doublé et l'on retrouve des figures comme Malak ou Bastila."
+      },
+      {
+        "titre": "Développé par Saber Interactive",
+        "texte": "Le projet est reconstruit de zéro et le trailer mentionne des versions PC, cloud et Xbox Series."
+      }
+    ],
+    "a_retenir": "Le jeu est prévu sur Xbox Game Pass, mais aucune date de sortie n'a encore été communiquée.",
+    "voix": {
+      "couverture": "Le remake de Star Wars KOTOR a fuité par erreur sur le Microsoft Store.",
+      "points": [
+        "Le jeu passe à un système de combat en temps réel avec une pause tactique.",
+        "Le personnage principal est entièrement doublé et les graphismes ont étés refaits.",
+        "Le trailer annonce des versions PC, cloud et Xbox Series."
+      ],
+      "retenir": "Le titre sortira sur le Game Pass mais aucune date n'a encore été dévoilée."
+    },
+    "prononciation": {
+      "Star Wars KOTOR": "Star Wars Kotore"
+    },
+    "legende": "Le Microsoft Store a fait une grosse boulette en publiant un peu trop tôt la page du remake de Star Wars: Knights of the Old Republic. Juste avant The Game Awards, les joueurs ont pu découvrir un tout nouveau trailer, des captures d'écran et des détails croustillants sur ce projet mené par Saber Interactive.\n\nOn apprend notamment que le système de combat passe au temps réel avec pause tactique, et que le personnage principal aura enfin droit à un doublage complet. Les visuels ont été entièrement refaits pour l'époque moderne tout en gardant les décors et personnages que l'on connaît.\n\nEt toi, tu as hâte de redécouvrir cette aventure ? Raconte-nous tout en commentaire !\n\nSources : Eurogamer, GamesRadar, VGC, IGN\n\n#checkpointfr #jeuxvideo #gaming #StarWars #KOTOR #SaberInteractive #RPG #Xbox #PC #GamePass",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/star-wars-kotor-remake-leaked-microsoft-store-trailer-screenshots"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/rpg/xbox-leaks-star-wars-knights-of-the-old-republic-remake-trailer-ahead-of-the-game-awards-alongside-new-details-like-re-imagined-rpg-combat-and-more/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-trailer-leaks-ahead-of-the-game-awards-appears-to-be-coming-to-xbox-game-pass/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/microsoft-leaks-star-wars-knights-of-the-old-republic-remake-trailer-and-screenshots-ahead-of-the-game-awards-2026"
+      }
+    ],
+    "score_tri": 2.57,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-10T18:45:14+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.2,
+    "voix_off": true,
+    "video": "data/videos/520876b266d3.mp4",
+    "telegram": {
+      "message_id": 772,
+      "envoye_le": "2026-12-10T18:49:58+00:00"
+    }
+  },
+  {
+    "sujet_id": "5099a5dccd69",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Skull and Bones est gratuit sur l Epic Games Store",
+    "sous_titre": "Tu peux récupérer le jeu de pirates d Ubisoft et son édition Deluxe sans payer jusqu au 17 décembre",
+    "points": [
+      {
+        "titre": "Une édition Deluxe offerte",
+        "texte": "L Epic Games Store propose l édition Deluxe de Skull and Bones gratuitement jusqu au 17 décembre prochain."
+      },
+      {
+        "titre": "Du contenu et des bonus",
+        "texte": "Cette version gratuite inclut le pack de DLC Legendary King Boost, qui ajoute des navires et des ressources."
+      },
+      {
+        "titre": "Un jeu de pirates en ligne",
+        "texte": "Développé par Ubisoft, le titre mise sur des batailles navales en solo ou en coopération dans l océan Indien."
+      }
+    ],
+    "a_retenir": "Tu as jusqu au 17 décembre pour ajouter le jeu de pirates d Ubisoft à ta bibliothèque Epic Games Store.",
+    "voix": {
+      "couverture": "Skull and Bones est totalement gratuit sur l Epic Games Store en ce moment.",
+      "points": [
+        "Tu peux récupérer l édition Deluxe du jeu de pirates d Ubisoft sans débourser un euro.",
+        "Cette offre inclut le pack de DLC Legendary King Boost avec des navires et des ressources.",
+        "Le jeu propose des batailles navales en solo ou en coopération dans l océan Indien."
+      ],
+      "retenir": "Tu as jusqu au dix-sept décembre pour en profiter sur PC."
+    },
+    "prononciation": {
+      "Skull and Bones": "Skôle and Bonez"
+    },
+    "legende": "C est le moment de tester les batailles navales d Ubisoft sans dépenser un seul centime. L Epic Games Store propose actuellement Skull and Bones en accès gratuit pour une durée limitée, et il s agit même de l édition Deluxe. \n\nCette version offerte intègre le pack de DLC Legendary King Boost avec plusieurs navires et ressources pour bien débuter. Le titre profite aussi de ses récentes mises à jour et du lancement de sa nouvelle saison.\n\nTu as jusqu au 17 décembre pour le récupérer sur ta machine avant qu il ne soit remplacé par un autre jeu. Et toi, tu vas le télécharger ?\n\nSources : ActuGaming, Polygon\n\n#checkpointfr #jeuxvideo #gaming #SkullandBones #Ubisoft #EpicGamesStore #PC #Action #Multijoueur",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/cest-vraiment-dispensable-mais-vous-pouvez-recuperer-skull-and-bones-gratuitement-aujourdhui-sur-lepic-games-store-841480/"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/ubisoft-skull-and-bones-epic-games-store-giveaway/"
+      }
+    ],
+    "score_tri": 2.49,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-10T18:45:14+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.0,
+    "voix_off": true,
+    "video": "data/videos/5099a5dccd69.mp4",
+    "telegram": {
+      "message_id": 774,
+      "envoye_le": "2026-12-10T18:50:00+00:00"
+    }
   }
 ]
