@@ -508,7 +508,7 @@
   },
   {
     "sujet_id": "520876b266d3",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Le remake de Star Wars KOTOR fuit sur le Microsoft Store",
@@ -570,7 +570,8 @@
     "telegram": {
       "message_id": 772,
       "envoye_le": "2026-12-10T18:49:58+00:00"
-    }
+    },
+    "decide_le": "2026-12-10T20:56:24+00:00"
   },
   {
     "sujet_id": "5099a5dccd69",
