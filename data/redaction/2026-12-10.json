@@ -263,7 +263,7 @@
   },
   {
     "sujet_id": "667287e58a04",
-    "statut": "a_valider",
+    "statut": "publie",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "GTA VI cartonne deja",
@@ -311,6 +311,12 @@
     "telegram": {
       "message_id": 761,
       "envoye_le": "2026-12-10T17:19:07+00:00"
+    },
+    "decide_le": "2026-12-10T20:54:33+00:00",
+    "instagram": {
+      "media_id": "18102858980418416",
+      "lien": "https://www.instagram.com/reel/DgyD4HKC-gW/",
+      "publie_le": "2026-12-10T20:55:52+00:00"
     }
   },
   {
