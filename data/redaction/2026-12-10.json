@@ -1,0 +1,257 @@
+[
+  {
+    "sujet_id": "0573b435018d",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Dune Partie 3 arrive au cinema",
+    "sous_titre": "Denis Villeneuve conclut sa trilogie adaptee des romans de Frank Herbert",
+    "points": [],
+    "a_retenir": "",
+    "voix": {
+      "couverture": "",
+      "points": [],
+      "retenir": ""
+    },
+    "prononciation": {},
+    "legende": "\n\nSources : Polygon, IGN, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/dune-part-3-review/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/dune-part-3-review"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/sci-fi-movies/denis-villeneuve-says-dune-messiah-was-the-most-important-of-frank-herberts-books-and-hopes-dune-3-is-as-faithful-as-possible-to-his-ideas/"
+      }
+    ],
+    "score_tri": 1.54,
+    "creneau": "actu",
+    "redige_le": "2026-12-10T09:30:14+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "6c2732ee7c39",
+    "statut": "ecarte",
+    "motif": "réponse de l'IA incomplète",
+    "statut_info": "officiel",
+    "accroche": "South of Midnight va être adapté en série par la société des Obama",
+    "sous_titre": "Le jeu de Compulsion Games va arriver sur nos écrans de télévision",
+    "points": [],
+    "a_retenir": "Aucune date de sortie ni de plateforme n'ont encore été communiquées pour cette adaptation.",
+    "voix": {
+      "couverture": "South of Midnight va être adapté en série par la société des Obama !",
+      "points": [
+        "La cinéaste Gina Prince-Bythewood et le scénariste Greg Rucka s occupent de l adaptation de la série.",
+        "Le projet est porté par Higher Ground, la société de production fondée par Barack et Michelle Obama.",
+        "Ce nouveau projet arrive après l émancipation du studio Compulsion Games."
+      ],
+      "retenir": "Aucune date de sortie ni de plateforme n ont encore été communiquées."
+    },
+    "prononciation": {
+      "South of Midnight": "Saousse ove Minaïte",
+      "Compulsion Games": "Kompulchane Gaimze",
+      "Higher Ground": "Haïeur Graounde"
+    },
+    "legende": "Surprise pour les fans de South of Midnight ! Le jeu d'action et d'aventure de Compulsion Games va avoir droit à une adaptation en série télévisée. Derrière ce projet, on retrouve du beau monde puisque la production est confiée à Higher Ground, la société de Barack et Michelle Obama.\n\nC'est la cinéaste Gina Prince-Bythewood et le scénariste Greg Rucka qui écriront et produiront cette adaptation de l'histoire de Hazel. Une belle consécration pour le studio indépendant, qui continue de faire parler de lui après ses différents succès.\n\nEt toi, tu as hâte de voir cette série ?\n\nSources : VGC, Eurogamer, Gamekult\n\n#checkpointfr #jeuxvideo #gaming #SouthOfMidnight #CompulsionGames #Xbox #PlayStation #Nintendo #Series #Adaptation",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/south-of-midnight-tv-show-obama-compulsion"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/south-of-midnight-la-societe-des-obama-adapte-le-jeu-en-serie-tv-3050873384.html"
+      }
+    ],
+    "score_tri": 1.02,
+    "creneau": "actu",
+    "redige_le": "2026-12-10T09:30:14+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "ddbeeb81e831",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Les realisateurs d'Avengers Doomsday demandent le silence",
+    "sous_titre": "Les freres Russo publient une lettre ouverte pour eviter les spoilers avant la sortie du film",
+    "points": [
+      {
+        "titre": "Une lettre ouverte sur Instagram",
+        "texte": "Joe et Anthony Russo demandent aux fans de garder les secrets du film pour preserver la decouverte en salle."
+      },
+      {
+        "titre": "Proteger les surprises",
+        "texte": "Les cineastes rappellent avoir cache certains moments pendant des annees, meme aux membres de l'equipe technique."
+      },
+      {
+        "titre": "Le hashtag du silence",
+        "texte": "Ils lancent le hashtag DoomDemandsYourSilence, rappelant la campagne de deux mille dix-neuf pour Endgame."
+      }
+    ],
+    "a_retenir": "Le film sort le dix-huit decembre et les fans se preparent a couper les mots cles sur les reseaux.",
+    "voix": {
+      "couverture": "Les realisateurs d'Avengers Doomsday supplient les fans de garder le silence",
+      "points": [
+        "Joe et Anthony Russo ont publie une lettre ouverte pour eviter les fuites sur internet",
+        "Certains moments du film ont ete caches aux acteurs et a l'equipe pendant des annees",
+        "Ils demandent a chacun de preserver la premiere seance en salle pour tout le monde"
+      ],
+      "retenir": "Le film sort le dix-huit decembre et s'annonce riche en surprises"
+    },
+    "prononciation": {},
+    "legende": "A l'approche de la sortie d'Avengers Doomsday, les realisateurs Joe et Anthony Russo lancent un appel important a la communaute pour eviter les fuites.\n\nDans une lettre ouverte partagee sur Instagram, le duo demande aux spectateurs de garder le silence sur ce qu'ils verront en salle. Certains moments ont ete proteges pendant des annees, parfois meme caches aux acteurs et a l'equipe technique.\n\nUne campagne similaire avait ete menee en deux mille dix-neuf pour Endgame avec le hashtag associe. Et toi, tu vas fuir les reseaux sociaux pour eviter les spoilers ?\n\nSources : Polygon, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #AvengersDoomsday #Marvel #MCU #RussoBrothers #DoctorDoom #Cinema #Film",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/avengers-doomsday-spoilers-russo-brothers-marvel/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/marvel-movies/the-russos-ask-fans-to-keep-avengers-doomsday-spoilers-off-the-internet-as-doctor-doom-doesnt-f-around-when-it-comes-to-killing-marvel-heroes/"
+      }
+    ],
+    "score_tri": 1.02,
+    "creneau": "actu",
+    "redige_le": "2026-12-10T09:35:47+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "dbca78bc9d21",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Un jeu de tir culte offert sur Steam pour une durée limitée",
+    "sous_titre": "Call of Juarez: Gunslinger est gratuit et à conserver définitivement sur PC.",
+    "points": [
+      {
+        "titre": "Gratuit à vie sur Steam",
+        "texte": "Développé par Techland, Call of Juarez: Gunslinger est actuellement offert sur Steam. Une fois ajouté à votre bibliothèque, il est à vous pour toujours."
+      },
+      {
+        "titre": "Un western nerveux",
+        "texte": "Ce jeu de tir à la première personne sorti en 2013 vous met dans la peau du chasseur de primes Silas Greaves face aux hors-la-loi de l'Ouest."
+      },
+      {
+        "titre": "Une offre courte",
+        "texte": "L'offre se termine le vendredi 11 décembre à 10 heures du matin. Le titre pèse environ cinq gigas et ne demande qu'à être téléchargé."
+      }
+    ],
+    "a_retenir": "Foncez sur Steam avant le 11 décembre pour récupérer ce jeu gratuit.",
+    "voix": {
+      "couverture": "Un excellent jeu de tir western est actuellement gratuit sur Steam.",
+      "points": [
+        "Le jeu Call of Juarez: Gunslinger est offert et à conserver pour toujours.",
+        "Tu y incarnes un chasseur de primes dans l Ouest américain.",
+        "L offre prend fin le onze décembre, alors ne traîne pas."
+      ],
+      "retenir": "Fonce sur Steam pour l ajouter à ta bibliothèque dès maintenant."
+    },
+    "prononciation": {
+      "Call of Juarez: Gunslinger": "Kol ov Waou-rèze Gun-slingueur",
+      "Techland": "Tèk-lanne"
+    },
+    "legende": "Avis aux amateurs de grands espaces et de duels au soleil, une belle surprise vous attend sur PC en ce moment. La plateforme de Valve propose un FPS western très apprécié des joueurs à prix réduit, ou plutôt à zéro euro. C'est le moment idéal pour découvrir ou relancer cette aventure rythmée signée Techland sans dépenser le moindre centime.\n\nDans ce titre, tu incarnes un chasseur de primes qui raconte ses souvenirs dans un saloon, modifiant les niveaux en direct selon ses récits. Entre duels au pistolet et figures légendaires comme Billy le Kid, le divertissement est assuré pour quelques heures. Et vu le poids plume du fichier, le téléchargement est ultra rapide.\n\nEt toi, tu vas l'ajouter à ta bibliothèque ?\n\nSources : Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming #CallOfJuarez #Steam #Techland #PC #FPS #Western #BonsPlans",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/call-of-juarez-gunslinger-free-steam-december-2026/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/call-of-juarez-gunslinger-free-steam-december-2026"
+      }
+    ],
+    "score_tri": 0.98,
+    "creneau": "actu",
+    "redige_le": "2026-12-10T09:35:47+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.1,
+    "voix_off": true,
+    "video": "data/videos/dbca78bc9d21.mp4",
+    "telegram": {
+      "message_id": 754,
+      "envoye_le": "2026-12-10T09:40:49+00:00"
+    }
+  },
+  {
+    "sujet_id": "65c5e8cbd1d8",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "EA pourrait fusionner avec Savvy Games Group",
+    "sous_titre": "Le fonds souverain saoudien PIF envisagerait de regrouper EA et sa branche Savvy Games",
+    "points": [
+      {
+        "titre": "Fusion envisagée entre EA et Savvy Games",
+        "texte": "Selon le Financial Times, le fonds souverain saoudien PIF préparerait la fusion d’Electronic Arts avec sa filiale Savvy Games Group, sous forme d’une nouvelle société."
+      },
+      {
+        "titre": "Andrew Wilson resterait à la tête",
+        "texte": "Le PDG d’EA, Andrew Wilson, garderait la direction de la société combinée, selon les sources."
+      },
+      {
+        "titre": "Pas d’impact sur les actionnaires actuels",
+        "texte": "Le regroupement ne toucherait pas la participation de Silver Lake et d’Affinity Partners dans EA, d’après le même rapport."
+      },
+      {
+        "titre": "Savvy Games, un acteur déjà présent",
+        "texte": "Savvy Games gère déjà des studios mobiles comme Moonton, Monopoly Go, Scopely/Niantic, ainsi que les plateformes esports ESL et Faceit."
+      }
+    ],
+    "a_retenir": "Si la fusion se concrétise, EA rejoindra le vaste portefeuille gaming du PIF sous la houlette d’Andrew Wilson",
+    "voix": {
+      "couverture": "EA pourrait bientôt fusionner avec le groupe Saoudien Savvy Games",
+      "points": [
+        "Le fonds souverain PIF envisagerait de réunir EA et Savvy Games en une seule société.",
+        "Andrew Wilson resterait à la tête de la nouvelle entité, selon les sources.",
+        "Le regroupement ne toucherait pas les parts de Silver Lake et d’Affinity Partners.",
+        "Savvy Games possède déjà Moonton, Monopoly Go, Scopely/Niantic, ESL et Faceit."
+      ],
+      "retenir": "Une fusion d’EA avec Savvy Games placerait le géant sous le giron du PIF"
+    },
+    "prononciation": {
+      "Savvy Games": "Savvi Guèms",
+      "Moonton": "Moun-ton",
+      "Monopoly Go": "Monopoli Gou",
+      "Scopely": "Scopéli",
+      "Niantic": "Niantik",
+      "Faceit": "Faséit"
+    },
+    "legende": "Le géant américain d’Electronic Arts pourrait bientôt changer de propriétaire.\n\nLe fonds souverain saoudien Public Investment Fund, via sa branche Savvy Games Group, serait sur le point de fusionner avec EA. La manœuvre, citée par le Financial Times, resterait à valider par les autorités et ne toucherait pas les parts actuelles de Silver Lake et d’Affinity Partners. Andrew Wilson, le PDG d’EA, garderait les rênes de la nouvelle entité.\n\nSavvy Games possède déjà des studios mobiles comme Moonton, Monopoly Go, Scopely/Niantic, ainsi que les plateformes esports ESL et Faceit, ce qui ferait d’EA une pièce maîtresse d’un portefeuille gaming déjà très large.\nEt toi, que penses‑tu d’une EA sous contrôle saoudien ?\n\nSources : Eurogamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #ElectronicArts #EA #SavvyGames #PublicInvestmentFund #SaudiArabia #GamingIndustry",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/saudi-arabian-pif-reportedly-looking-to-merge-ea-with-its-own-savvy-games-group-following-usd55-billion-buyout/"
+      }
+    ],
+    "score_tri": 0.62,
+    "creneau": "actu",
+    "redige_le": "2026-12-10T09:35:47+00:00",
+    "alertes": [
+      "point 3 titre : 41/40 car."
+    ],
+    "defauts_voix": [],
+    "duree": 33.4,
+    "voix_off": true,
+    "video": "data/videos/65c5e8cbd1d8.mp4",
+    "telegram": {
+      "message_id": 756,
+      "envoye_le": "2026-12-10T09:40:51+00:00"
+    }
+  }
+]
