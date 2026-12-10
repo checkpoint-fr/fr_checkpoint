@@ -321,7 +321,7 @@
   },
   {
     "sujet_id": "28d3979ca854",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Des voitures pare-balles cachees dans GTA VI",
@@ -371,11 +371,12 @@
     "telegram": {
       "message_id": 763,
       "envoye_le": "2026-12-10T17:19:09+00:00"
-    }
+    },
+    "decide_le": "2026-12-10T20:55:57+00:00"
   },
   {
     "sujet_id": "ffa803537163",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "On sait ou trouver les vehicules rares de Hamlet et Pelican Valley",
@@ -423,7 +424,8 @@
     "telegram": {
       "message_id": 765,
       "envoye_le": "2026-12-10T17:19:11+00:00"
-    }
+    },
+    "decide_le": "2026-12-10T20:55:57+00:00"
   },
   {
     "sujet_id": "460e01717941",
