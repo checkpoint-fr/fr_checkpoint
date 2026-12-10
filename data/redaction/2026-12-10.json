@@ -127,7 +127,7 @@
   },
   {
     "sujet_id": "dbca78bc9d21",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un jeu de tir culte offert sur Steam pour une durée limitée",
@@ -182,7 +182,8 @@
     "telegram": {
       "message_id": 754,
       "envoye_le": "2026-12-10T09:40:49+00:00"
-    }
+    },
+    "decide_le": "2026-12-10T11:09:16+00:00"
   },
   {
     "sujet_id": "65c5e8cbd1d8",
