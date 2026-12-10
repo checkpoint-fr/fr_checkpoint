@@ -127,7 +127,7 @@
   },
   {
     "sujet_id": "dbca78bc9d21",
-    "statut": "valide",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un jeu de tir culte offert sur Steam pour une durée limitée",
@@ -183,7 +183,12 @@
       "message_id": 754,
       "envoye_le": "2026-12-10T09:40:49+00:00"
     },
-    "decide_le": "2026-12-10T11:09:16+00:00"
+    "decide_le": "2026-12-10T11:09:16+00:00",
+    "instagram": {
+      "media_id": "18107187599565865",
+      "lien": "https://www.instagram.com/reel/DgxDVz0gPN5/",
+      "publie_le": "2026-12-10T11:31:54+00:00"
+    }
   },
   {
     "sujet_id": "65c5e8cbd1d8",
