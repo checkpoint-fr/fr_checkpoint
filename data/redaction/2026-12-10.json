@@ -260,5 +260,163 @@
       "envoye_le": "2026-12-10T09:40:51+00:00"
     },
     "decide_le": "2026-12-10T11:09:23+00:00"
+  },
+  {
+    "sujet_id": "667287e58a04",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "GTA VI cartonne deja",
+    "sous_titre": "Soixante millions de ventes en trois semaines selon une analyse",
+    "points": [
+      {
+        "titre": "Un demarrage historique",
+        "texte": "D'apres Alinea Analytics, GTA VI a deja vendu soixante millions d'exemplaires en trois petites semaines seulement."
+      },
+      {
+        "titre": "Un rythme stratospherique",
+        "texte": "Il a fallu plus de deux ans a GTA V pour atteindre ce chiffre, prouvant l'avance folle de ce nouveau volet."
+      },
+      {
+        "titre": "Vers un record absolu",
+        "texte": "Le jeu se rapproche du top dix des titres les plus vendus de tous les temps et affiche une note de quatre-vingt-dix-neuf sur Metacritic."
+      }
+    ],
+    "a_retenir": "GTA VI pulverise tous les records de vente et s'impose deja comme un monstre de l'industrie.",
+    "voix": {
+      "couverture": "GTA VI vient de frapper tres fort avec des chiffres totalement fous.",
+      "points": [
+        "Le jeu a de quoi donner le tournis avec soixante millions de ventes en trois semaines.",
+        "Il aura fallu plus de deux ans a GTA V pour arriver au meme resultat.",
+        "Le titre vise desormais le top dix des meilleures ventes de tous les temps."
+      ],
+      "retenir": "Un depart canon qui confirme le statut historique de ce nouveau volet."
+    },
+    "prononciation": {},
+    "legende": "Le raz-de-marée GTA VI se confirme un peu plus chaque jour. D'après une estimation d'Alinea Analytics, le jeu vient de franchir la barre des soixante millions de ventes en seulement trois semaines.\n\nUn score monumental qui pulvérise le démarrage de GTA V, ce dernier ayant eu besoin de plus de deux ans pour atteindre ce même palier. Avec une note frôlant la perfection sur Metacritic et des records d'audience partout, le titre s'apprête à entrer dans le cercle très fermé des dix jeux les plus vendus de l'histoire.\n\nEt toi, tu fais partie de ceux qui y jouent déjà ? Dis-le-nous en commentaire.\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #TakeTwo #PS5 #XboxSeries #Metacritic",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/grand-theft-auto-6-60-million-units-sold/"
+      }
+    ],
+    "score_tri": 0.97,
+    "creneau": "gta6",
+    "redige_le": "2026-12-10T17:14:22+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.2,
+    "voix_off": true,
+    "video": "data/videos/667287e58a04.mp4",
+    "telegram": {
+      "message_id": 761,
+      "envoye_le": "2026-12-10T17:19:07+00:00"
+    }
+  },
+  {
+    "sujet_id": "28d3979ca854",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Des voitures pare-balles cachees dans GTA VI",
+    "sous_titre": "La communaute a decouvert des vehicules dotes de proprietes resistantes dans le jeu",
+    "points": [
+      {
+        "titre": "Des vehicules uniques",
+        "texte": "Certains vehicules personnalises des operations illegales possedent des proprietes resistantes aux balles pour survivre aux pires poursuites."
+      },
+      {
+        "titre": "Attention a la revente",
+        "texte": "Ne vends surtout pas ces modeles rares dans une station de reparation ou pour la liste de Randy car ils ne reapparaissent jamais."
+      },
+      {
+        "titre": "Plusieurs modeles reperes",
+        "texte": "La Tsunami Zorrusso s'obtient pres de Vice City avec un duplicateur de cles et quatre-vingt mille dollars pour l'enregistrer."
+      }
+    ],
+    "a_retenir": "Garde precieusement tes vehicules blindes et ne les revends jamais.",
+    "voix": {
+      "couverture": "Des voitures pare-balles cachees dans GTA VI ? On t'explique tout.",
+      "points": [
+        "Certains vehicules voles possedent des resistances uniques pour echapper aux forces de l'ordre.",
+        "Attention a ne pas les revendre car ils ne reapparaissent jamais une fois perdus.",
+        "Il te faudra de l'argent et un duplicateur de cles pour enregistrer ces modeles rares."
+      ],
+      "retenir": "Garde tes vehicules blindes bien au chaud dans ton garage."
+    },
+    "prononciation": {
+      "Tsunami Zorrusso": "Tsunami Zorousso"
+    },
+    "legende": "Tu cherches a survivre aux courses-poursuites les plus musclees dans GTA VI ? La communaute vient de mettre la main sur des vehicules dotes de proprietes resistantes aux balles, caches au milieu des operations illegales.\n\nAttention toutefois : ces modeles uniques ne respawnent jamais si tu as le malheur de les vendre dans un garage ou pour la fameuse liste de Randy. Il te faudra parfois un duplicateur de cles et un bon paquet de dollars pour enregistrer ta nouvelle acquisition directement dans ton garage.\n\nEt toi, tu as deja trouve l'un de ces vehicules blindes sur la carte ?\n\nSources : VGC\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #PS5 #XboxSeriesX #Action #OpenWorld",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/"
+      }
+    ],
+    "score_tri": 0.93,
+    "creneau": "gta6",
+    "redige_le": "2026-12-10T17:14:22+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.4,
+    "voix_off": true,
+    "video": "data/videos/28d3979ca854.mp4",
+    "telegram": {
+      "message_id": 763,
+      "envoye_le": "2026-12-10T17:19:09+00:00"
+    }
+  },
+  {
+    "sujet_id": "ffa803537163",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "On sait ou trouver les vehicules rares de Hamlet et Pelican Valley",
+    "sous_titre": "Un guide liste onze vehicules d'exception dans ces deux regions au sud de Vice City",
+    "points": [
+      {
+        "titre": "Onze vehicules d'exception",
+        "texte": "La zone sud de Vice City cache onze vehicules notables repartis entre Hamlet et Pelican Valley."
+      },
+      {
+        "titre": "Attention aux marais",
+        "texte": "Il te faudra un bateau pour explorer Pelican Valley a cause des terrains marécageux et des alligators."
+      },
+      {
+        "titre": "Utilise l'application WAiNK",
+        "texte": "Il suffit de scanner les vehicules avec l'application WAiNK pour valider ta progression en jeu."
+      }
+    ],
+    "a_retenir": "Certains emplacements ne sont pas permanents, il faudra parfois revenir plusieurs fois.",
+    "voix": {
+      "couverture": "Decouvre ou trouver les vehicules rares de Hamlet et Pelican Valley dans GTA VI",
+      "points": [
+        "Onze vehicules d'exception se cachent au sud de Vice City.",
+        "Prends un bateau pour explorer Pelican Valley et echapper aux alligators.",
+        "Utilise l'application WAiNK pour valider ta progression directement."
+      ],
+      "retenir": "Certains emplacements changent, n'hesite pas a revenir sur place."
+    },
+    "prononciation": {},
+    "legende": "Tu cherches a completer ta collection de vehicules dans GTA VI ? Un nouveau guide detaille l'emplacement de onze modeles uniques caches dans les regions de Hamlet et Pelican Valley, juste au sud de Vice City.\n\nAlors que les vehicules de Hamlet se trouvent assez facilement, ceux de Pelican Valley demandent l'utilisation d'un bateau pour traverser les marais hostiles remplis de crocodiles. Pense bien a utiliser l'application WAiNK pour enregistrer tes decouvertes directement dans ta progression en jeu.\n\nEt toi, tu as deja commence a explorer ces regions dans GTA VI ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #ViceCity #Action #OpenWorld #Guide #ActuGaming",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-standout-vehicles-hamlet-pelican-valley-locations-list-grand-theft-auto/"
+      }
+    ],
+    "score_tri": 0.9,
+    "creneau": "gta6",
+    "redige_le": "2026-12-10T17:14:22+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.2,
+    "voix_off": true,
+    "video": "data/videos/ffa803537163.mp4",
+    "telegram": {
+      "message_id": 765,
+      "envoye_le": "2026-12-10T17:19:11+00:00"
+    }
   }
 ]
