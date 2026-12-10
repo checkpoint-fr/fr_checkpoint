@@ -263,7 +263,7 @@
   },
   {
     "sujet_id": "667287e58a04",
-    "statut": "publie",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "GTA VI cartonne deja",
@@ -321,7 +321,7 @@
   },
   {
     "sujet_id": "28d3979ca854",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Des voitures pare-balles cachees dans GTA VI",
@@ -376,7 +376,7 @@
   },
   {
     "sujet_id": "ffa803537163",
-    "statut": "rejete",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "On sait ou trouver les vehicules rares de Hamlet et Pelican Valley",
