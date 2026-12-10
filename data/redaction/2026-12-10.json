@@ -429,7 +429,7 @@
   },
   {
     "sujet_id": "460e01717941",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Control Resonant recoit une mise a jour majeure et une demo sur Steam",
@@ -503,7 +503,8 @@
     "telegram": {
       "message_id": 770,
       "envoye_le": "2026-12-10T18:49:57+00:00"
-    }
+    },
+    "decide_le": "2026-12-10T20:56:20+00:00"
   },
   {
     "sujet_id": "520876b266d3",
