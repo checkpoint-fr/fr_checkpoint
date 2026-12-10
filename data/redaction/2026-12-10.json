@@ -575,7 +575,7 @@
   },
   {
     "sujet_id": "5099a5dccd69",
-    "statut": "a_valider",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Skull and Bones est gratuit sur l Epic Games Store",
@@ -629,6 +629,12 @@
     "telegram": {
       "message_id": 774,
       "envoye_le": "2026-12-10T18:50:00+00:00"
+    },
+    "decide_le": "2026-12-10T20:56:30+00:00",
+    "instagram": {
+      "media_id": "18173761747473345",
+      "lien": "https://www.instagram.com/reel/DgyEFt3SAOG/",
+      "publie_le": "2026-12-10T20:57:46+00:00"
     }
   }
 ]
