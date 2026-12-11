@@ -462,7 +462,7 @@
   },
   {
     "sujet_id": "80c6f3238036",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Forza Horizon 6 s'envole pour Okinawa",
@@ -527,7 +527,8 @@
     "telegram": {
       "message_id": 800,
       "envoye_le": "2026-12-11T18:51:56+00:00"
-    }
+    },
+    "decide_le": "2026-12-11T19:01:51+00:00"
   },
   {
     "sujet_id": "c26af2ba3822",
