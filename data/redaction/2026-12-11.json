@@ -146,7 +146,7 @@
   },
   {
     "sujet_id": "b6a31973861d",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "FromSoftware annonce Armored Core: Prisoner's Vigil pour 2027",
@@ -216,6 +216,7 @@
     "telegram": {
       "message_id": 786,
       "envoye_le": "2026-12-11T09:34:36+00:00"
-    }
+    },
+    "decide_le": "2026-12-11T11:14:01+00:00"
   }
 ]
