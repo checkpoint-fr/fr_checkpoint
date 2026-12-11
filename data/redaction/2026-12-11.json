@@ -281,7 +281,7 @@
   },
   {
     "sujet_id": "931b022b34e6",
-    "statut": "a_valider",
+    "statut": "publie",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI explose les records aux Game Awards",
@@ -335,6 +335,12 @@
     "telegram": {
       "message_id": 793,
       "envoye_le": "2026-12-11T18:03:05+00:00"
+    },
+    "decide_le": "2026-12-11T19:00:00+00:00",
+    "instagram": {
+      "media_id": "18388418860235096",
+      "lien": "https://www.instagram.com/reel/Dg0bgIYO0di/",
+      "publie_le": "2026-12-11T19:00:46+00:00"
     }
   },
   {
