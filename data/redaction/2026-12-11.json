@@ -226,7 +226,7 @@
   },
   {
     "sujet_id": "7789b482ed5a",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI à l'honneur sur PlayStation",
@@ -276,7 +276,8 @@
     "telegram": {
       "message_id": 791,
       "envoye_le": "2026-12-11T18:03:03+00:00"
-    }
+    },
+    "decide_le": "2026-12-11T18:59:49+00:00"
   },
   {
     "sujet_id": "931b022b34e6",
