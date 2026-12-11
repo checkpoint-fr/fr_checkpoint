@@ -73,7 +73,7 @@
   },
   {
     "sujet_id": "d4b3d3b059a0",
-    "statut": "a_valider",
+    "statut": "valide",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "The Witcher IV s'offre Lady Gaga et vise 2028",
@@ -141,7 +141,8 @@
     "telegram": {
       "message_id": 784,
       "envoye_le": "2026-12-11T09:34:34+00:00"
-    }
+    },
+    "decide_le": "2026-12-11T11:13:56+00:00"
   },
   {
     "sujet_id": "b6a31973861d",
