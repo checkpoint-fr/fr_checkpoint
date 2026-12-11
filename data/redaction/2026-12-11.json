@@ -391,7 +391,7 @@
   },
   {
     "sujet_id": "6209ab90dae8",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Legolas devient le héros d'un tout nouveau jeu d'action",
@@ -458,7 +458,8 @@
     "telegram": {
       "message_id": 798,
       "envoye_le": "2026-12-11T18:51:54+00:00"
-    }
+    },
+    "decide_le": "2026-12-11T19:01:58+00:00"
   },
   {
     "sujet_id": "80c6f3238036",
