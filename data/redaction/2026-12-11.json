@@ -531,7 +531,7 @@
   },
   {
     "sujet_id": "c26af2ba3822",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un créateur appelle au boycott de Xbox aux Game Awards",
@@ -598,6 +598,7 @@
     "telegram": {
       "message_id": 802,
       "envoye_le": "2026-12-11T18:51:57+00:00"
-    }
+    },
+    "decide_le": "2026-12-11T19:01:41+00:00"
   }
 ]
