@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "97951876ebe8",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "The Simpsons: Hit & Run revient enfin",
@@ -68,7 +68,8 @@
     "telegram": {
       "message_id": 782,
       "envoye_le": "2026-12-11T09:34:32+00:00"
-    }
+    },
+    "decide_le": "2026-12-11T11:13:01+00:00"
   },
   {
     "sujet_id": "d4b3d3b059a0",
