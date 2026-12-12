@@ -55,7 +55,7 @@
     "defauts_voix": [],
     "duree": 24.9,
     "voix_off": true,
-    "video": "data/videos/7bcfd57eeee0.mp4",
+    "video": "",
     "telegram": {
       "message_id": 653,
       "envoye_le": "2026-12-08T10:01:41+00:00"
@@ -120,7 +120,7 @@
     "defauts_voix": [],
     "duree": 25.9,
     "voix_off": true,
-    "video": "data/videos/558e27bfd30e.mp4",
+    "video": "",
     "telegram": {
       "message_id": 655,
       "envoye_le": "2026-12-08T10:01:43+00:00"
@@ -184,7 +184,7 @@
     "defauts_voix": [],
     "duree": 29.6,
     "voix_off": true,
-    "video": "data/videos/40316e4b1755.mp4",
+    "video": "",
     "telegram": {
       "message_id": 657,
       "envoye_le": "2026-12-08T10:01:45+00:00"
@@ -237,7 +237,7 @@
     "defauts_voix": [],
     "duree": 22.4,
     "voix_off": true,
-    "video": "data/videos/ef659a938851.mp4",
+    "video": "",
     "telegram": {
       "message_id": 662,
       "envoye_le": "2026-12-08T17:07:18+00:00"
@@ -303,7 +303,7 @@
     "defauts_voix": [],
     "duree": 23.7,
     "voix_off": true,
-    "video": "data/videos/d6cf694480e1.mp4",
+    "video": "",
     "telegram": {
       "message_id": 664,
       "envoye_le": "2026-12-08T17:07:19+00:00"
@@ -370,7 +370,7 @@
     "defauts_voix": [],
     "duree": 28.2,
     "voix_off": true,
-    "video": "data/videos/a16b365ee1da.mp4",
+    "video": "",
     "telegram": {
       "message_id": 666,
       "envoye_le": "2026-12-08T17:07:21+00:00"
@@ -429,7 +429,7 @@
     "defauts_voix": [],
     "duree": 23.3,
     "voix_off": true,
-    "video": "data/videos/a1005b7e554d.mp4",
+    "video": "",
     "telegram": {
       "message_id": 671,
       "envoye_le": "2026-12-08T18:56:30+00:00"
@@ -497,7 +497,7 @@
     "defauts_voix": [],
     "duree": 25.1,
     "voix_off": true,
-    "video": "data/videos/52df092659b7.mp4",
+    "video": "",
     "telegram": {
       "message_id": 673,
       "envoye_le": "2026-12-08T18:56:32+00:00"
@@ -557,7 +557,7 @@
     "defauts_voix": [],
     "duree": 26.3,
     "voix_off": true,
-    "video": "data/videos/00e5716fbd09.mp4",
+    "video": "",
     "telegram": {
       "message_id": 675,
       "envoye_le": "2026-12-08T18:56:34+00:00"
