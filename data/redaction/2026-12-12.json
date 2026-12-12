@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "dfc90e6d2075",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "WoW Forever : Blizzard nerf déjà ses premiers raids",
@@ -64,7 +64,7 @@
   },
   {
     "sujet_id": "0987896e85a5",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Silksong explose à nouveau avec son DLC gratuit",
@@ -124,7 +124,7 @@
   },
   {
     "sujet_id": "d6406c9105d1",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Une Switch 2 collector pour The Duskbloods",
