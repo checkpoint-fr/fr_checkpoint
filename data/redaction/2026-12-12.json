@@ -332,5 +332,65 @@
       "message_id": 821,
       "envoye_le": "2026-12-12T17:04:03+00:00"
     }
+  },
+  {
+    "sujet_id": "17c40d647883",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "State of Decay 3 a frôlé la mort après son départ de Xbox",
+    "sous_titre": "Lâché par Microsoft, Undead Labs est devenu indépendant et prépare une sortie en 2027.",
+    "points": [
+      {
+        "titre": "Un été sous haute tension",
+        "texte": "Après la rupture avec Xbox, le patron Philip Holt compare leur survie quotidienne au fait d'attraper des couteaux au vol. Le studio a aussi traversé des licenciements."
+      },
+      {
+        "titre": "Un rachat par les salariés",
+        "texte": "Undead Labs a réussi un rachat interne pour devenir un studio indépendant possédé par ses employés, sans céder de parts à des investisseurs extérieurs."
+      },
+      {
+        "titre": "Un éditeur et un accès anticipé",
+        "texte": "Grâce à un accord avec Secret Mode, State of Decay 3 sortira en accès anticipé sur PC en 2027, avant de débarquer plus tard sur plusieurs plateformes."
+      }
+    ],
+    "a_retenir": "Sauvé de justesse, State of Decay 3 ne sera plus une exclu Xbox et arrivera en accès anticipé en 2027.",
+    "voix": {
+      "couverture": "State of Decay 3 a failli disparaître après son départ surprise de Xbox.",
+      "points": [
+        "Le directeur Philip Holt raconte que survivre cet été-là était un calvaire malgré des licenciements inévitables.",
+        "L'équipe s'est finalement rachetée elle-même pour devenir un studio indépendant entièrement géré par ses salariés.",
+        "Désormais financé par Secret Mode, le jeu sortira en accès anticipé sur PC en 2027."
+      ],
+      "retenir": "State of Decay 3 est sauvé et arrivera sur plusieurs plateformes en 2027."
+    },
+    "prononciation": {
+      "State of Decay": "Stèyte ove Dikèye",
+      "Philip Holt": "Filip Holte",
+      "Secret Mode": "Sikrète Mode"
+    },
+    "legende": "State of Decay 3 revient de très loin !\n\nAprès avoir été lâché par Xbox lors d'une restructuration, le studio Undead Labs a bien failli disparaître. Son patron Philip Holt a confié que survivre cet été-là ressemblait à attraper des couteaux qui tombent tous les jours. Malgré des licenciements douloureux, l'équipe a réussi à racheter le studio pour devenir une structure indépendante détenue par ses salariés.\n\nDésormais soutenu par l'éditeur Secret Mode, le jeu de survie zombi change radicalement de plan. Fini la sortie directe sur le Game Pass : State of Decay 3 débutera par un accès anticipé sur PC en 2027 avant de viser d'autres plateformes.\n\nTu as hâte de découvrir cette suite malgré ces bouleversements ?\n\nSources : PC Gamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #stateofdecay3 #stateofdecay #undeadlabs #secretmode #jeudesurvie #survivalgame #pcgaming",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/survival/state-of-decay-3-head-says-surviving-xbox-departure-was-like-catching-falling-knives-every-day/"
+      }
+    ],
+    "score_tri": 1.68,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-12T18:45:24+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 32.2,
+    "voix_off": true,
+    "video": "data/videos/17c40d647883.mp4",
+    "telegram": {
+      "message_id": 826,
+      "envoye_le": "2026-12-12T18:46:26+00:00"
+    }
   }
 ]

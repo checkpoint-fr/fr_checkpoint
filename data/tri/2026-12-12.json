@@ -345,5 +345,64 @@
     ],
     "propose_le": "2026-12-12T17:00:17+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "catching",
+      "day",
+      "departure",
+      "every",
+      "falling",
+      "head",
+      "knives",
+      "labs",
+      "says",
+      "summer",
+      "surviving",
+      "undead"
+    ],
+    "titre": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+    "score": 1.68,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-12T15:41:46+00:00",
+    "mots_cles": [
+      "surviving",
+      "labs",
+      "catching",
+      "summer",
+      "head",
+      "departure",
+      "knives",
+      "undead"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+        "lien": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+        "resume": "\"I had mentally prepared for the situation that we found ourselves in.\"",
+        "publie_le": "2026-12-12T15:41:46+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "State of Decay 3 head says surviving Xbox departure was \"like catching falling knives every day\"",
+        "lien": "https://www.gamesradar.com/games/survival/state-of-decay-3-head-says-surviving-xbox-departure-was-like-catching-falling-knives-every-day/",
+        "resume": "Undead Labs had a rougher summer than most, but lives to tell the tale",
+        "publie_le": "2026-12-11T22:14:59+00:00"
+      }
+    ],
+    "propose_le": "2026-12-12T18:45:23+00:00",
+    "creneau": "actu_soir"
   }
 ]

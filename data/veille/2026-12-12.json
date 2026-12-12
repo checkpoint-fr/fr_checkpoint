@@ -1,5 +1,181 @@
 [
   {
+    "id": "3096304f836a7783",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How to use the Knight Sword in Path of Exile 2",
+    "lien": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
+    "resume": "It yearns to be returned to its rightful master.",
+    "publie_le": "2026-12-12T18:23:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "54f3de3250c1f6fd",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Crimson Desert's latest update lets you hire 100 Greymanes and finally fills your wedding with guests",
+    "lien": "https://www.eurogamer.net/crimson-desert-patch-2-07-00-greymanes-wedding-castle",
+    "resume": "Crimson Desert's latest update raises the number of Honorary Greymanes you can hire from 30 to 100, and finally lets NPCs join you on your wedding day. Read more",
+    "publie_le": "2026-12-12T18:20:20+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "e64a78ecf7e3715c",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+    "lien": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
+    "resume": "A classy gesture.",
+    "publie_le": "2026-12-12T18:06:18+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "4cda8ed569e628e9",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+    "lien": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+    "resume": "I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in. After all, it's an obvious spiritual successor to Mass Effect from former BioWare staffers, and, well, we all know the fate of that series and studio by now. Or, well, I would be feeling for them if they didn't…",
+    "publie_le": "2026-12-12T18:00:30+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "ecd85341cb972713",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Nintendo Always Gets Snubbed at the Game Awards",
+    "lien": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/",
+    "resume": "But at TGA 2026, The Legend of Zelda: Ocarina of Time's one win in Art Direction made an emphatic point",
+    "publie_le": "2026-12-12T18:00:17+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "037e162af9c8e735",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Grand Theft Auto: Vice City review (2003)",
+    "lien": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+    "resume": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
+    "publie_le": "2026-12-12T18:00:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "54f2bd429d50a31c",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "\"Just saying 'turn-based strategy game' turns people away\": Mewgenics creator says his hit roguelike was a tough sell",
+    "lien": "https://www.gamesradar.com/games/strategy/mewgenics-creator-says-his-hit-roguelikes-greatest-strength-was-also-its-toughest-sell/",
+    "resume": "Year in Review 2026 | \"I had to hold my tongue in interviews\"",
+    "publie_le": "2026-12-12T18:00:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "e8379b45ce3aa20c",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Star Wars: Knights of the Old Republic 2 lead \"would be very sad\" if the KOTOR Remake messed around with the dialogue",
+    "lien": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-would-be-very-sad-if-the-kotor-remake-messed-around-with-the-bioware-rpgs-dialogue/",
+    "resume": "\"There wasn't a moment in KOTOR 1 where I was taken out of the experience by the dialogue,\" says Chris Avellone",
+    "publie_le": "2026-12-12T18:00:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "03b5c5c1ce43a4b0",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Resident Evil's Most Iconic Zombie Is Getting an Official Origin Story in 2027",
+    "lien": "https://www.polygon.com/resident-evil-fragments-turning-around-zombie-origin-capcom-2027/",
+    "resume": "Capcom's Resident Evil Fragments is finally giving RE1's iconic \"Turning Around Zombie\" an origin story.",
+    "publie_le": "2026-12-12T17:31:18+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "4a5ddd1c90bf77ee",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+    "lien": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+    "resume": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards.",
+    "publie_le": "2026-12-12T17:17:19+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "60eb9221b1cfd75a",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+    "lien": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+    "resume": "With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game. Obviously they want everyone to believe that they're committed to working on this game for the foreseeable future, but they've provided a nice outline of what to expect in terms of unique skill trees for…",
+    "publie_le": "2026-12-12T17:11:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "74e94318d1e71e50",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "La PS1 en LEGO va pouvoir lire de vrais jeux PlayStation grâce à un projet Kickstarter",
+    "lien": "https://www.gamekult.com/actualite/la-ps1-en-lego-va-pouvoir-lire-de-vrais-jeux-playstation-grace-a-un-projet-kickstarter-3050873382.html",
+    "resume": "Il y a peu, LEGO a sorti le set PlayStation qui, comme son nom l'indique très justement, permet de constituer la première PlayStation à l'aide de 1 911 pièces. Seul problème au demeurant : elle ne lit aucunement les jeux PS1, pour la simple et très bonne raison que ce n'est qu'un bout de plastique en briquettes à assembler soi-même. Pas de quoi tomber de sa chaise, vous en conviendez.",
+    "publie_le": "2026-12-12T17:04:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "b6cd23cb9531278b",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Where to find Boatbug in Silksong",
+    "lien": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
+    "resume": "Track down your wayward gondolier.",
+    "publie_le": "2026-12-12T17:00:55+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "f6c10d85d6426484",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Avengers: Doomsday’s Cast List Is Still Missing These 11 Marvel Characters",
+    "lien": "https://www.polygon.com/avengers-doomsday-cast-missing-characters/",
+    "resume": "There are going to be a lot of characters in Avengers: Doomsday, but if these 11 characters don’t show up it just won’t make sense",
+    "publie_le": "2026-12-12T17:00:17+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "4e46747859da2db2",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How much customisation is too much customisation in MMOs?",
+    "lien": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
+    "resume": "What's the benchmark?",
+    "publie_le": "2026-12-12T17:00:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "9aa0e67aedefc2a4",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Cosmere RPG: Mistborn Expansion Review",
+    "lien": "https://www.ign.com/articles/the-cosmere-rpg-mistborn-expansion-review",
+    "resume": "",
+    "publie_le": "2026-12-12T16:45:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
     "id": "ec94e219ef40fe8a",
     "source": "Polygon",
     "type": "presse",
@@ -33,6 +209,28 @@
     "collecte_le": "2026-12-12T17:00:11+00:00"
   },
   {
+    "id": "d1cd79508a2ee827",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le mystère s'épaissit",
+    "lien": "https://www.jeuxvideo.com/news/2119888/quel-est-cet-etrange-journal-decouvert-par-les-joueurs-dans-gta-6-le-mystere-s-epaissit.htm",
+    "resume": "Dix ans après le mystère du Mont Chiliad sur GTA 5 qui avait obsédé les joueurs, Rockstar récidive dans GTA 6 avec une énigme encore plus sombre et complexe. Au nord de Leonida, des journaux de gardes forestiers disparus évoquent une créature sans visage baptisée le Gliding Man… Mais qui est-il ?",
+    "publie_le": "2026-12-12T16:15:09+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
+    "id": "d13a901c35303aa9",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "'Was That in the Books?' Is Exactly the Question HBO's Harry Potter Wants You Asking",
+    "lien": "https://www.ign.com/articles/harry-potter-hbo-series-dumbledore-detective-storyline",
+    "resume": "Harry Potter: HBO's cast and creators explain how the show expands beyond Harry's view, from Dumbledore's new detective plot to deeper Dursleys and Draco.",
+    "publie_le": "2026-12-12T16:15:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
+  },
+  {
     "id": "6d7219881ecfeef7",
     "source": "Polygon",
     "type": "presse",
@@ -42,6 +240,17 @@
     "resume": "Naughty Dog veteran sees a link between his new studio's debut game, Crossfire, and Grand Theft Auto 6.",
     "publie_le": "2026-12-12T16:00:17+00:00",
     "collecte_le": "2026-12-12T17:00:11+00:00"
+  },
+  {
+    "id": "5c563ad229f4dcd4",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Huîtres à la courge porte-bonheur DLC The Keepsake Sea : comment préparer ce hors-d'œuvre 3 étoiles ?",
+    "lien": "https://www.jeuxvideo.com/news/2120086/huitres-a-la-courge-porte-bonheur-dlc-the-keepsake-sea-comment-preparer-ce-hors-d-oeuvre-3-etoiles.htm",
+    "resume": "Les Huîtres à la courge porte-bonheur font partie des nouveaux hors-d'œuvre disponibles avec l'extension The Keepsake Sea de Disney Dreamlight Valley. Si vous en avez besoin pour faire plaisir à vos villageois ou enrichir votre livre de recettes, mais que vous ne savez pas comment les préparer, voici...",
+    "publie_le": "2026-12-12T16:00:12+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
   },
   {
     "id": "83ca4245f7821c68",
@@ -64,6 +273,17 @@
     "resume": "In 2024, Total Film returned to Arrakis for the sci-fi event of the decade",
     "publie_le": "2026-12-12T16:00:00+00:00",
     "collecte_le": "2026-12-12T17:00:11+00:00"
+  },
+  {
+    "id": "bb454a94e34e7b72",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "IGN Community Awards 2026",
+    "lien": "https://www.ign.com/articles/ign-community-awards-2026",
+    "resume": "The IGN Community's awards for their favorite Games, Movies, and TV Shows in 2026.",
+    "publie_le": "2026-12-12T16:00:00+00:00",
+    "collecte_le": "2026-12-12T18:45:19+00:00"
   },
   {
     "id": "0b955cbef12634d3",
