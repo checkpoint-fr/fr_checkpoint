@@ -185,5 +185,152 @@
       "message_id": 812,
       "envoye_le": "2026-12-12T09:36:10+00:00"
     }
+  },
+  {
+    "sujet_id": "a4e78dc0e69c",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Un créateur de The Last of Us tacle gentiment GTA VI",
+    "sous_titre": "Pour Taylor Kurosaki, Rockstar adopte une narration que son équipe maîtrise depuis longtemps",
+    "points": [
+      {
+        "titre": "Un duo au cœur du jeu",
+        "texte": "Dans Crossfire, premier jeu du studio That's No Moon prévu pour 2027, une mercenaire et un garde doivent s'allier. Une relation construite par le gameplay, pas par des cinématiques."
+      },
+      {
+        "titre": "La comparaison avec GTA VI",
+        "texte": "Taylor Kurosaki compare cette dynamique au tandem de GTA VI. Tout en saluant le travail de Rockstar, il affirme que son équipe pratique ce type de narration depuis très longtemps."
+      },
+      {
+        "titre": "L'héritage Naughty Dog",
+        "texte": "Ancien narrative director chez Naughty Dog et Infinity Ward, Kurosaki applique la méthode forgée sur Uncharted et The Last of Us : l'alignement émotionnel entre joueur et personnage."
+      }
+    ],
+    "a_retenir": "That's No Moon veut prouver avec Crossfire en 2027 que sa narration interactive rivalise avec les plus grands.",
+    "voix": {
+      "couverture": "Un vétéran de Naughty Dog estime que GTA VI s'inspire de leur savoir-faire.",
+      "points": [
+        "Avec Crossfire, le studio That's No Moon mise sur deux héros opposés unis par le gameplay.",
+        "Taylor Kurosaki compare ce duo à GTA VI et affirme maîtriser cette formule depuis longtemps.",
+        "Il applique une méthode narrative éprouvée sur Uncharted et The Last of Us."
+      ],
+      "retenir": "Crossfire tentera d'imposer cette vision narrative lors de sa sortie prévue en 2027."
+    },
+    "prononciation": {
+      "Crossfire": "Krossfaïeur",
+      "That's No Moon": "Zatss No Moune",
+      "Taylor Kurosaki": "Téleur Kourossaki",
+      "Uncharted": "Eunechartide",
+      "The Last of Us": "Ze Laste ov Eusse"
+    },
+    "legende": "Rockstar arrive sur un terrain déjà bien balisé ? C'est l'avis de Taylor Kurosaki, vétéran de Naughty Dog et cofondateur du studio That's No Moon.\n\nAlors qu'il prépare son prochain jeu, Crossfire, prévu pour 2027, le développeur est revenu sur la dynamique entre ses deux héros opposés. Une relation qui se construit manette en main, un peu comme le duo star de GTA VI.\n\nS'il affirme respecter énormément Rockstar, Kurosaki rappelle qu'il peaufine cette formule depuis Uncharted et The Last of Us. Reste à voir si manette en main, le résultat sera à la hauteur.\n\nTu penses que Rockstar a encore des leçons à recevoir sur la narration ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #Crossfire #ThatsNoMoon #GTAVI #NaughtyDog #TheLastOfUs #Uncharted #ActionAventure",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/"
+      }
+    ],
+    "score_tri": 0.94,
+    "creneau": "gta6",
+    "redige_le": "2026-12-12T17:00:17+00:00",
+    "alertes": [
+      "point 1 texte : 181/180 car.",
+      "point 3 texte : 182/180 car."
+    ],
+    "defauts_voix": [],
+    "duree": 29.3,
+    "voix_off": true,
+    "video": "data/videos/a4e78dc0e69c.mp4",
+    "telegram": {
+      "message_id": 819,
+      "envoye_le": "2026-12-12T17:04:01+00:00"
+    }
+  },
+  {
+    "sujet_id": "67abef566706",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Fait divers de cartes Pokémon en Californie",
+    "sous_titre": "Un cambriolage suivi d'une course-poursuite policière à Anaheim",
+    "points": [
+      {
+        "titre": "Fait divers réel",
+        "texte": "Il s'agit d'un cambriolage de cartes Pokémon physiques et d'une poursuite policière, sans lien direct avec l'actualité du jeu vidéo."
+      }
+    ],
+    "a_retenir": "Ce sujet relève du fait divers général et non du jeu vidéo.",
+    "voix": {
+      "couverture": "Ce sujet ne concerne pas directement l'actualité du jeu vidéo.",
+      "points": [
+        "Il s'agit d'un cambriolage de cartes à collectionner aux États-Unis."
+      ],
+      "retenir": "Rendez-vous au prochain sujet pour de l'actu gaming."
+    },
+    "prononciation": {},
+    "legende": "Ce sujet concerne un cambriolage de cartes Pokémon physiques en Californie et ne traite pas de l'actualité du jeu vidéo.\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #pokemon #pokemontcg",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-12T17:00:17+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "792e8198fa0a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Les PNJ de GTA VI ne se laissent plus faire",
+    "sous_titre": "Dans GTA VI, un simple regard de travers peut transformer la rue en champ de tir",
+    "points": [
+      {
+        "titre": "Des passants sur la défensive",
+        "texte": "Les piétons réagissent désormais au quart de tour. Une simple bousculade ou un regard appuyé suffit à déclencher leur colère."
+      },
+      {
+        "titre": "Des tensions mortelles",
+        "texte": "Les altercations verbales ne restent pas sans suite et peuvent rapidement dégénérer en fusillades en pleine rue."
+      },
+      {
+        "titre": "Une volonté de Rockstar",
+        "texte": "Cette nervosité ambiante a été spécialement voulue par les développeurs pour pousser l'expérience de jeu encore plus loin."
+      }
+    ],
+    "a_retenir": "Terminé les passants passifs : dans GTA VI, chaque interaction en ville peut tourner au drame",
+    "voix": {
+      "couverture": "Dans GTA VI, les passants ne vont plus du tout se laisser faire.",
+      "points": [
+        "Une simple bousculade ou un regard trop insistant peut déclencher une réaction violente immédiate.",
+        "Les altercations entre piétons peuvent très vite dégénérer en véritable fusillade en pleine rue.",
+        "Rockstar a délibérément conçu cette nervosité ambiante pour rendre le monde encore plus immersif."
+      ],
+      "retenir": "Dans GTA VI, le moindre dérapage en ville risque de te coûter cher."
+    },
+    "prononciation": {},
+    "legende": "Se balader tranquillement sur le trottoir ne sera plus aussi paisible dans GTA VI.\n\nLes passants ne comptent plus se laisser maltraiter. Une simple bousculade accidentelle ou le fait de fixer un inconnu d'un peu trop près peut immédiatement provoquer une réaction agressive, jusqu'à faire éclater de véritables fusillades au milieu de la circulation.\n\nCette nervosité générale n'a rien d'un hasard : Rockstar a délibérément programmé ses foules pour rendre la ville imprévisible et vivante.\n\nTu préfères des passants pacifiques ou ce genre de chaos permanent ?\n\nSources : JV\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #mondeouvert #actionaventure #ps5 #xboxseries",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2120099/ils-me-rendent-fou-les-pnj-de-gta-6-ne-se-laissent-plus-faire-et-ca-change-completement-l-experience.htm"
+      }
+    ],
+    "score_tri": 0.89,
+    "creneau": "gta6",
+    "redige_le": "2026-12-12T17:00:17+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.6,
+    "voix_off": true,
+    "video": "data/videos/792e8198fa0a.mp4",
+    "telegram": {
+      "message_id": 821,
+      "envoye_le": "2026-12-12T17:04:03+00:00"
+    }
   }
 ]
