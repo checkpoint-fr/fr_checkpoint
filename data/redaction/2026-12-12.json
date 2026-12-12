@@ -188,7 +188,7 @@
   },
   {
     "sujet_id": "a4e78dc0e69c",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Un créateur de The Last of Us tacle gentiment GTA VI",
@@ -283,7 +283,7 @@
   },
   {
     "sujet_id": "792e8198fa0a",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Les PNJ de GTA VI ne se laissent plus faire",
