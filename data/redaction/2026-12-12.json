@@ -1,0 +1,189 @@
+[
+  {
+    "sujet_id": "dfc90e6d2075",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "WoW Forever : Blizzard nerf déjà ses premiers raids",
+    "sous_titre": "À peine vingt-quatre heures après leur sortie, les boss voient leur puissance chuter",
+    "points": [
+      {
+        "titre": "Un correctif express",
+        "texte": "Seulement un jour après le lancement de Hyjal Summit et Barrow Deeps, Blizzard applique déjà d'importants ajustements face aux retours des joueurs."
+      },
+      {
+        "titre": "Des boss jugés trop brutaux",
+        "texte": "Le studio admet que les premiers boss infligeaient trop de dégâts, possédaient trop de points de vie et imposaient des soins excessifs aux groupes."
+      },
+      {
+        "titre": "Dégâts réduits de 25 %",
+        "texte": "Tous les ennemis des deux raids subissent une baisse de 25 % de leurs dégâts, accompagnée d'une nette diminution des points de vie de plusieurs boss."
+      },
+      {
+        "titre": "Ouvrir l'accès aux groupes",
+        "texte": "Blizzard souhaite une courbe de difficulté plus progressive, accessible à toutes les équipes qui réussissent déjà les donjons de haut niveau."
+      }
+    ],
+    "a_retenir": "Blizzard veut des raids accessibles dès la première incursion sans bloquer les joueurs.",
+    "voix": {
+      "couverture": "Blizzard vient déjà de réduire la difficulté des premiers raids de WoW Forever.",
+      "points": [
+        "Vingt-quatre heures seulement après leur ouverture, les donjons reçoivent un gros correctif d'équilibrage.",
+        "Les développeurs ont admis que les premiers boss frappaient trop fort et possédaient trop de vie.",
+        "Tous les ennemis des deux nouveaux raids perdent désormais un quart de leurs dégâts.",
+        "L'objectif de Blizzard reste de rendre ces raids accessibles à tous les groupes réguliers."
+      ],
+      "retenir": "Une réaction express du studio pour fluidifier la progression dès les premières semaines."
+    },
+    "prononciation": {
+      "Forever": "Forèver"
+    },
+    "legende": "À peine 24 heures après leur ouverture, les premiers raids de WoW: Forever subissent déjà une grosse vague d'équilibrage.\n\nBlizzard a reconnu que les premiers boss de Hyjal Summit et Barrow Deeps frappaient beaucoup trop fort et avaient trop de points de vie. Résultat : une réduction globale de 25 % des dégâts infligés par les monstres et des barres de vie revues à la baisse.\n\nLe studio explique vouloir une progression fluide et accessible pour les groupes qui terminent déjà les donjons de haut niveau, même si ces changements rapides divisent la communauté.\n\nEt toi, tu trouves que Blizzard a bien fait de baisser la difficulté aussi vite ?\n\nSources : GamesRadar, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #worldofwarcraft #wowforever #blizzard #blizzardentertainment #mmorpg #pcgaming",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/world-of-warcraft/blizzard-nerfs-all-enemies-in-wow-forever-raids-to-make-them-approachable-for-a-wide-variety-of-raid-groups/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-nerfs-its-first-raids-melee-damage-by-25-percent-raid-encounters-should-generally-be-approachable/"
+      }
+    ],
+    "score_tri": 1.21,
+    "creneau": "actu",
+    "redige_le": "2026-12-12T09:31:08+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.1,
+    "voix_off": true,
+    "video": "data/videos/dfc90e6d2075.mp4",
+    "telegram": {
+      "message_id": 808,
+      "envoye_le": "2026-12-12T09:36:05+00:00"
+    }
+  },
+  {
+    "sujet_id": "0987896e85a5",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Silksong explose à nouveau avec son DLC gratuit",
+    "sous_titre": "Team Cherry vient de lancer l'extension Sea of Sorrow et les joueurs affluent en masse",
+    "points": [
+      {
+        "titre": "Plus de 250 000 joueurs sur Steam",
+        "texte": "D'après SteamDB, l'extension maritime a rassemblé plus de 250 000 personnes en simultané sur PC dès son lancement le 11 décembre."
+      },
+      {
+        "titre": "Une extension 100 % gratuite",
+        "texte": "Fidèle à ses habitudes, Team Cherry propose ce DLC sans surcoût, apportant un nouveau blason, des outils, des quêtes inédites et des ennemis."
+      },
+      {
+        "titre": "D'autres contenus déjà prévus",
+        "texte": "Le studio a d'ores et déjà confirmé que Sea of Sorrow n'est que la première extension et que d'autres arriveront plus tard."
+      }
+    ],
+    "a_retenir": "Hollow Knight: Silksong prouve à nouveau sa force avec un retour fracassant au sommet des charts Steam",
+    "voix": {
+      "couverture": "Silksong cartonne à nouveau avec la sortie surprise de son premier DLC gratuit.",
+      "points": [
+        "Sur Steam, plus de deux cent cinquante mille joueurs se sont connectés en simultané dès le lancement.",
+        "Entièrement gratuite, cette mise à jour maritime apporte de nouvelles quêtes, des outils et des boss inédits.",
+        "Team Cherry a également confirmé que d'autres extensions gratuites viendront enrichir le jeu plus tard."
+      ],
+      "retenir": "Un retour triomphal qui prouve que l'engouement autour du jeu reste intact."
+    },
+    "prononciation": {
+      "Silksong": "Silk-songue",
+      "DLC": "D-L-C",
+      "Team Cherry": "Time Tchéry"
+    },
+    "legende": "La folie Silksong est loin d'être terminée ! Team Cherry vient de déployer par surprise son tout premier DLC, Sea of Sorrow, sorti le 11 décembre.\n\nCette extension sur le thème maritime est totalement gratuite et ajoute un nouveau blason, des quêtes inédites, des outils et des boss. Le résultat ? Plus de 250 000 joueurs simultanés enregistrés sur Steam dès le premier jour selon SteamDB, soit près de la moitié de son pic de lancement.\n\nLe studio a d'ailleurs confirmé que d'autres extensions gratuites viendront enrichir l'aventure par la suite.\n\nEt toi, tu as déjà replongé dans Silksong pour découvrir ce nouveau contenu ?\n\nSources : GamesRadar, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #hollowknight #silksong #teamcherry #metroidvania #steam #pcgaming",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/action/hollow-knight-silksong-player-counts-explode-on-steam-to-celebrate-the-launch-of-sea-of-sorrow-dlc/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/"
+      }
+    ],
+    "score_tri": 1.17,
+    "creneau": "actu",
+    "redige_le": "2026-12-12T09:31:08+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.5,
+    "voix_off": true,
+    "video": "data/videos/0987896e85a5.mp4",
+    "telegram": {
+      "message_id": 810,
+      "envoye_le": "2026-12-12T09:36:07+00:00"
+    }
+  },
+  {
+    "sujet_id": "d6406c9105d1",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Une Switch 2 collector pour The Duskbloods",
+    "sous_titre": "Nintendo et FromSoftware dévoilent une console sombre, une figurine amiibo et un collector",
+    "points": [
+      {
+        "titre": "Une console rouge et noire",
+        "texte": "Cette Switch 2 affiche des Joy-Con rouge sang, des symboles runiques au dos et un dock orné d'une lune. Vendue 519,99 dollars sans le jeu, elle sortira en mars 2027."
+      },
+      {
+        "titre": "Un gros collector à 190 dollars",
+        "texte": "Pour 189,99 dollars, cette édition regroupe un boîtier en métal, un disque vinyle, un livre d'illustrations, huit cartes de tarot, quatre pin's et une grande statuette."
+      },
+      {
+        "titre": "Un amiibo chauve-souris",
+        "texte": "Nintendo propose aussi la figurine de Pteromus pour 24,99 dollars. Elle accordera un bonus en jeu que l'on pourra également débloquer sans l'amiibo."
+      }
+    ],
+    "a_retenir": "Une machine exclusive au look sombre pour accompagner la sortie du jeu multijoueur de FromSoftware en mars 2027",
+    "voix": {
+      "couverture": "Nintendo vient de dévoiler une toute nouvelle Switch 2 sombre et sanglante.",
+      "points": [
+        "Cette console aux couleurs de The Duskbloods propose des manettes rouge sang pour cinq cent vingt dollars.",
+        "Une grosse édition collector à cent quatre-vingt-dix dollars arrive aussi avec vinyle et statuette.",
+        "Enfin, une figurine amiibo débloquera un bonus en jeu sans être obligatoire."
+      ],
+      "retenir": "La machine sortira en mars deux mille vingt-sept pour accompagner l'exclusivité de FromSoftware."
+    },
+    "prononciation": {
+      "The Duskbloods": "Ze Deuskebleudze",
+      "FromSoftware": "Fromme Softeouère",
+      "Pteromus": "Ptèromusse"
+    },
+    "legende": "Nintendo vient de frapper fort en dévoilant une édition très sombre de sa Switch 2 aux couleurs de The Duskbloods, le futur titre multijoueur PvPvE signé FromSoftware.\n\nPrévue pour la mi-mars 2027 à 519,99 dollars, la machine s'habille de Joy-Con rouge sang et de gravures mystiques, mais ne contiendra pas le jeu. Un gros collector physique avec vinyle et figurine est aussi de la partie, sans oublier un amiibo inédit dédié à la créature Pteromus.\n\nTu trouves cette édition limitée réussie ou le prix te refroidit ?\n\nSources : Polygon, VGC, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #TheDuskbloods #NintendoSwitch2 #FromSoftware #Switch2 #Nintendo #amiibo",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/duskbloods-nintendo-switch-2-limited-edition/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/duskbloods-limited-edition-switch-2"
+      }
+    ],
+    "score_tri": 1.09,
+    "creneau": "actu",
+    "redige_le": "2026-12-12T09:31:08+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.9,
+    "voix_off": true,
+    "video": "data/videos/d6406c9105d1.mp4",
+    "telegram": {
+      "message_id": 812,
+      "envoye_le": "2026-12-12T09:36:10+00:00"
+    }
+  }
+]

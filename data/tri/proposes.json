@@ -1,42 +1,5 @@
 [
   {
-    "date": "2026-12-08T18:46:13+00:00",
-    "titre": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
-    "mots": [
-      "adventures",
-      "cozy",
-      "garfield",
-      "nickelodeon",
-      "spongebob"
-    ]
-  },
-  {
-    "date": "2026-12-08T18:46:13+00:00",
-    "titre": "Back 4 Blood 2 leaked by SteamDB beta test listing",
-    "mots": [
-      "2",
-      "4",
-      "awards",
-      "back",
-      "beta",
-      "blood",
-      "steamdb"
-    ]
-  },
-  {
-    "date": "2026-12-08T18:46:13+00:00",
-    "titre": "Valve disables Portal 2's 'Find a Friend' matchmaking, and it sure looks like a newly-discovered Source engine exploit is to blame",
-    "mots": [
-      "2",
-      "disables",
-      "engine",
-      "matchmaking",
-      "portal",
-      "source",
-      "valve"
-    ]
-  },
-  {
     "date": "2026-12-09T09:31:11+00:00",
     "titre": "40 Years Ago, Frank Miller Wrote the Comic That Inspired Batman’s Most Brutal Movi",
     "mots": [
@@ -758,6 +721,47 @@
       "speech",
       "strasser",
       "walk"
+    ]
+  },
+  {
+    "date": "2026-12-12T09:31:08+00:00",
+    "titre": "Blizzard nerfs Wow: Forever raids to make them \"approachable for a wide variety of raid groups\"",
+    "mots": [
+      "approachable",
+      "forever",
+      "nerfs",
+      "raid",
+      "raids",
+      "too",
+      "wow"
+    ]
+  },
+  {
+    "date": "2026-12-12T09:31:08+00:00",
+    "titre": "Hollow Knight: Silksong player counts explode on PC to celebrate the launch of Sea of Sorrow DLC",
+    "mots": [
+      "dlc",
+      "free",
+      "hollow",
+      "knight",
+      "sea",
+      "silksong",
+      "sorrow"
+    ]
+  },
+  {
+    "date": "2026-12-12T09:31:08+00:00",
+    "titre": "Nintendo Officially Reveals Surprising New Switch 2 Hardware That’s for the Goths",
+    "mots": [
+      "2",
+      "amiibo",
+      "collector",
+      "duskbloods",
+      "edition",
+      "fromsoftware",
+      "getting",
+      "limited",
+      "multiplayer"
     ]
   }
 ]
