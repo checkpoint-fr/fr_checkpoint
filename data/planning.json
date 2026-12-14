@@ -1,22 +1,4 @@
 {
-  "2026-12-06": {
-    "actu": {
-      "recherche": "2026-12-06T09:37:41+00:00",
-      "publication": "aucun sujet",
-      "cloture": "aucun sujet"
-    },
-    "gta6": {
-      "recherche": "2026-12-06T17:12:45+00:00",
-      "rappel": "2026-12-06T18:31:09+00:00",
-      "publication": "2026-12-06T19:00:49+00:00",
-      "cloture": "2026-12-06T21:00:35+00:00"
-    },
-    "actu_soir": {
-      "recherche": "2026-12-06T18:49:44+00:00",
-      "publication": "2026-12-06T20:01:17+00:00",
-      "cloture": "2026-12-06T22:35:35+00:00"
-    }
-  },
   "2026-12-07": {
     "actu": {
       "recherche": "2026-12-07T09:32:42+00:00",
@@ -134,6 +116,11 @@
       "publication": "aucun sujet",
       "cloture": "aucun sujet"
     },
+    "gta6": {},
+    "actu_soir": {}
+  },
+  "2026-12-14": {
+    "actu": {},
     "gta6": {},
     "actu_soir": {}
   }
