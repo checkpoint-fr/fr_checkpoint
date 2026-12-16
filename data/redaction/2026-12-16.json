@@ -57,7 +57,7 @@
   },
   {
     "sujet_id": "4397fd5025e7",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI va rendre les braquages bien plus réalistes",
@@ -107,7 +107,8 @@
     "telegram": {
       "message_id": 839,
       "envoye_le": "2026-12-16T18:03:49+00:00"
-    }
+    },
+    "decide_le": "2026-12-16T19:02:05+00:00"
   },
   {
     "sujet_id": "4cac4a3e819b",
