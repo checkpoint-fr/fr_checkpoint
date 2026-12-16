@@ -161,5 +161,231 @@
       "message_id": 841,
       "envoye_le": "2026-12-16T18:03:51+00:00"
     }
+  },
+  {
+    "sujet_id": "a65ebe68921e",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "KOTOR Remake a failli être viré des Game Awards",
+    "sous_titre": "Après une fuite, l'organisation a réclamé de l'argent au studio",
+    "points": [
+      {
+        "titre": "Un final prévu gratuitement",
+        "texte": "Selon Bloomberg, le remake de KOTOR devait clore la cérémonie sans rien payer, invité directement par l'animateur Geoff Keighley."
+      },
+      {
+        "titre": "La fuite qui change tout",
+        "texte": "La bande-annonce a fuité sur le Microsoft Store le 9 décembre. Geoff Keighley a alors voulu éjecter le titre du programme."
+      },
+      {
+        "titre": "Payer pour rester dans le show",
+        "texte": "D'après l'enquête, l'organisation a proposé de garder le jeu en avant-dernière position, mais en faisant payer sa place à Saber."
+      },
+      {
+        "titre": "Aucun paiement pour l'instant",
+        "texte": "Le patron de Saber Interactive, Matthew Karch, a déclaré à Bloomberg que le studio n'avait pour l'instant pas versé un seul centime."
+      }
+    ],
+    "a_retenir": "Une fuite a suffi pour rétrograder KOTOR et déclencher de vives tensions en coulisses",
+    "voix": {
+      "couverture": "Le remake de KOTOR a failli disparaître des Game Awards au dernier moment.",
+      "points": [
+        "Le jeu devait être le grand final gratuit de la cérémonie selon Bloomberg.",
+        "Mais après une fuite survenue la veille, Geoff Keighley a voulu retirer la vidéo.",
+        "L'organisation a finalement proposé de rétrograder le jeu, à condition que Saber paie sa place.",
+        "Le patron de Saber Interactive affirme pourtant n'avoir rien payé pour l'instant."
+      ],
+      "retenir": "Une simple fuite a failli priver les joueurs d'un retour très attendu."
+    },
+    "prononciation": {
+      "Geoff Keighley": "Djof Kili",
+      "Saber": "Sébeur",
+      "Bloomberg": "Bloumebeurg"
+    },
+    "legende": "Les coulisses des Game Awards sont parfois impitoyables.\n\nSelon une enquête de Jason Schreier pour Bloomberg, le remake de Star Wars: Knights of the Old Republic devait être le grand final gratuit de la soirée. Mais la veille du show, le trailer a fuité en ligne sur le Microsoft Store. Geoff Keighley a alors menacé d'annuler purement et simplement le passage du jeu.\n\nAprès négociation, le titre a été rétrogradé à l'avant-dernière place. Geoff Keighley aurait demandé à Saber Interactive de payer pour maintenir la diffusion. Pour l'instant, le patron du studio affirme n'avoir rien déboursé.\n\nTu trouves ça normal de sanctionner un studio après une fuite incontrôlée ?\n\nSources : Rock Paper Shotgun, Eurogamer, Polygon, Gamekult, ActuGaming, IGN\n\n#checkpointfr #jeuxvideo #gaming #kotor #starwars #saberinteractive #thegameawards #geoffkeighley #rpg",
+    "sources": [
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/star-wars-kotor-remake-game-awards-trailer-leak-pull/"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/dire-que-le-remake-de-star-wars-kotor-a-failli-etre-vire-des-game-awards-2026-3050873558.html"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/suite-a-la-fuite-du-trailer-du-remake-star-wars-knights-of-the-old-republic-geoff-keighley-a-voulu-retirer-le-jeu-des-game-awards-843102/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/the-star-wars-knights-of-the-old-republic-remake-trailer-allegedly-almost-skipped-the-game-awards-due-to-leak"
+      }
+    ],
+    "score_tri": 6.22,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-16T18:46:17+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.8,
+    "voix_off": true,
+    "video": "data/videos/a65ebe68921e.mp4",
+    "telegram": {
+      "message_id": 846,
+      "envoye_le": "2026-12-16T18:47:54+00:00"
+    }
+  },
+  {
+    "sujet_id": "37c5a0d33a22",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Squadron 42 a enfin une date de sortie officielle",
+    "sous_titre": "La campagne solo de Star Citizen voit le bout du tunnel après près de quinze ans d'attente.",
+    "points": [
+      {
+        "titre": "Sortie calée à l'été 2027",
+        "texte": "Cloud Imperium Games a officialisé la date dans une nouvelle bande-annonce : le jeu doit arriver le 30 juin 2027 sur Steam et le lanceur RSI."
+      },
+      {
+        "titre": "Un casting cinq étoiles",
+        "texte": "Le titre met en scène une foule d'acteurs connus comme Mark Hamill, Gary Oldman, Gillian Anderson, Henry Cavill ou encore Andy Serkis."
+      },
+      {
+        "titre": "Une attente interminable",
+        "texte": "Annoncé au début des années 2010, le projet Star Citizen et ses spin-offs ont dépassé le milliard de dollars récoltés auprès des joueurs."
+      }
+    ],
+    "a_retenir": "Squadron 42 sortira le 30 juin 2027 sur PC, concrétisant enfin la première vraie sortie de l'univers Star Citizen.",
+    "voix": {
+      "couverture": "C'est officiel, la campagne solo de Star Citizen a enfin une date de sortie.",
+      "points": [
+        "Cloud Imperium Games a fixé le lancement de Squadron 42 au trente juin deux mille vingt-sept.",
+        "Le jeu réunit un casting hollywoodien massif avec Mark Hamill, Gary Oldman et Henry Cavill.",
+        "Cette sortie concrétisera près de quinze ans d'attente et un financement participatif record."
+      ],
+      "retenir": "Rendez-vous à l'été deux mille vingt-sept pour voir si la promesse est tenue."
+    },
+    "prononciation": {
+      "Squadron": "Skwadrone",
+      "Mark Hamill": "Mark A-mil",
+      "Gary Oldman": "Gari Oldmane",
+      "Henry Cavill": "Anri Cavil"
+    },
+    "legende": "L'un des plus grands feuilletons de l'histoire du jeu vidéo s'apprête enfin à livrer son verdict 🚀\n\nCloud Imperium Games a surpris tout le monde avec une nouvelle bande-annonce fixant la sortie de Squadron 42 au 30 juin 2027. Prévu sur Steam et la plateforme RSI, ce projet solo dans l'univers de Star Citizen promet de gros combats spatiaux et une mise en scène très cinématographique.\n\nIl faut dire que le studio a vu les choses en grand, réunissant un casting hollywoodien impressionnant avec notamment Mark Hamill, Gary Oldman et Henry Cavill. Reste à voir si le rendu visuel et le gameplay tiendront la route après une gestation aussi interminable.\n\nAprès tant d'années de promesses, tu y crois encore à ce projet ?\n\nSources : Rock Paper Shotgun, Eurogamer, Polygon, PC Gamer, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #Squadron42 #StarCitizen #CloudImperiumGames #SpaceSim #PCGaming #Steam #SciFiGaming",
+    "sources": [
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/squadron-42-star-citizen-release-date-announced-2027/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/"
+      }
+    ],
+    "score_tri": 4.65,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-16T18:46:17+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.3,
+    "voix_off": true,
+    "video": "data/videos/37c5a0d33a22.mp4",
+    "telegram": {
+      "message_id": 848,
+      "envoye_le": "2026-12-16T18:47:56+00:00"
+    }
+  },
+  {
+    "sujet_id": "312bee6db51f",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "EA fusionne officiellement avec le fonds saoudien",
+    "sous_titre": "L'éditeur s'associe à Savvy Games Group pour former une nouvelle mégacorporation du jeu vidéo",
+    "points": [
+      {
+        "titre": "Naissance de Savvy Entertainment",
+        "texte": "Le fonds public saoudien regroupe EA et Savvy Games Group sous une même entité. Andrew Wilson, le patron actuel d'EA, prend les rênes de ce conglomérat."
+      },
+      {
+        "titre": "Un catalogue colossal réuni",
+        "texte": "Cette structure rassemble les licences phares d'EA comme Battlefield ou EA Sports FC avec les succès mobiles de Scopely, dont Pokémon Go et Monopoly Go."
+      },
+      {
+        "titre": "Des conséquences déjà lourdes",
+        "texte": "Acheté pour 55 milliards de dollars avec une lourde dette, EA a déjà subi des vagues de départs massives et la fermeture définitive du studio BioWare."
+      }
+    ],
+    "a_retenir": "EA s'intègre dans un empire saoudien du divertissement après un rachat historique et de très lourds sacrifices",
+    "voix": {
+      "couverture": "EA fusionne avec le fonds saoudien pour créer un monstre du jeu vidéo.",
+      "points": [
+        "Andrew Wilson prend les commandes de Savvy Entertainment, la nouvelle mégacorporation du fonds public saoudien.",
+        "Le géant regroupe les licences d'EA avec Scopely, l'éditeur mobile derrière Pokémon Go et Monopoly Go.",
+        "Ce rachat à cinquante-cinq milliards de dollars a déjà provoqué la fermeture brutale du studio BioWare."
+      ],
+      "retenir": "Une restructuration historique qui bouleverse profondément l'avenir des grandes franchises du jeu vidéo."
+    },
+    "prononciation": {
+      "Savvy Entertainment": "Savi Enteurteïnemennte",
+      "Scopely": "Skopeli",
+      "BioWare": "Baïo-Wère"
+    },
+    "legende": "C'est un véritable séisme pour l'industrie. Après avoir racheté Electronic Arts pour 55 milliards de dollars, le fonds souverain saoudien fusionne l'éditeur avec Savvy Games Group pour créer Savvy Entertainment.\n\nÀ la tête de ce nouveau géant, on retrouve Andrew Wilson, l'actuel patron d'EA. L'opération réunit sous un même toit des séries cultes sur console et PC comme Battlefield ou EA Sports FC, mais aussi les cartons mobiles de Scopely comme Pokémon Go.\n\nCette manœuvre financière colossale s'accompagne d'une dette estimée à 20 milliards de dollars, de nombreux licenciements et la fermeture choc du studio historique BioWare.\n\nTu penses que cette restructuration va impacter la qualité des prochains jeux EA ?\n\nSources : GamesRadar, Rock Paper Shotgun, PC Gamer, Eurogamer, IGN\n\n#checkpointfr #jeuxvideo #gaming #ElectronicArts #SavvyGames #Battlefield #PokemonGo #BioWare #EASportsFC #MonopolyGo #Scopely",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/ea-joins-pokemon-go-owner-in-new-saudi-arabian-games-company-led-by-andrew-wilson-after-usd55-billion-buyout/"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment"
+      }
+    ],
+    "score_tri": 4.49,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-16T18:46:17+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 34.4,
+    "voix_off": true,
+    "video": "data/videos/312bee6db51f.mp4",
+    "telegram": {
+      "message_id": 850,
+      "envoye_le": "2026-12-16T18:47:57+00:00"
+    }
   }
 ]

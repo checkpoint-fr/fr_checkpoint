@@ -151,5 +151,267 @@
     ],
     "propose_le": "2026-12-16T17:59:31+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "awards",
+      "geoff",
+      "knights",
+      "old",
+      "remake",
+      "republic",
+      "star",
+      "wars"
+    ],
+    "titre": "Dire que le remake de Star Wars KOTOR a failli être viré des Game Awards 2026",
+    "score": 6.22,
+    "nb_sources": 6,
+    "sources": [
+      "ActuGaming",
+      "Eurogamer",
+      "Gamekult",
+      "IGN",
+      "Polygon",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-16T18:00:00+00:00",
+    "mots_cles": [
+      "geoff",
+      "knights",
+      "republic",
+      "old",
+      "remake",
+      "wars",
+      "star",
+      "awards"
+    ],
+    "articles": [
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked",
+        "lien": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+        "resume": "Prior to least week's Geoff Awards, a trailer and other material about Saber Interactive's Star Wars: Knights of the Old Republic Remake leaked prematurely via a Microsoft Store goof. Not ideal for Saber, but it happens. Well, according to a new report, it happened and then Saber ended up having a serious chat with Game Awards frontman Geoff Keighley about their trailer's presence in the show. At…",
+        "publie_le": "2026-12-16T18:00:00+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "The Game Awards reportedly asked Star Wars: Knights of the Old Republic's publisher to pay for a trailer slot after the RPG remake leaked early",
+        "lien": "https://www.eurogamer.net/game-awards-star-wars-knights-of-the-old-republic-remake-leak",
+        "resume": "Star Wars: Knights of the Old Republic Remake made a dramatic return at this year's The Game Awards show, but the long-awaited game's big re-re-reveal didn't quite go as planned. A leak before the livestream almost derailed Saber Interactive's trailer slot, and reportedly had event organiser Geoff Keighley asking for payment. Read more",
+        "publie_le": "2026-12-16T17:34:30+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars: Knights of the Old Republic's Reveal Was Almost Pulled From The Game Awards",
+        "lien": "https://www.polygon.com/star-wars-kotor-remake-game-awards-trailer-leak-pull/",
+        "resume": "TGA 2026 almost proceeded without a highly-anticipated Star Wars RPG remake",
+        "publie_le": "2026-12-16T17:04:16+00:00"
+      },
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Dire que le remake de Star Wars KOTOR a failli être viré des Game Awards 2026",
+        "lien": "https://www.gamekult.com/actualite/dire-que-le-remake-de-star-wars-kotor-a-failli-etre-vire-des-game-awards-2026-3050873558.html",
+        "resume": "Presque clou du spectacle des Game Awards 2026, Star Wars : Knights of the Old Republic Remake devait justement être le grand final de la cérémonie, et ce, sur invitation exclusive du présentateur Geoff Keighley, donc sans débourser le moindre peso. Cependant une fuite a invité le maître de cérémonie à remanier le programme et mettre la pression à l'éditeur-développeur Saber selon une enquête.",
+        "publie_le": "2026-12-16T16:10:00+00:00"
+      },
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Suite à la fuite du trailer du remake Star Wars: Knights of the Old Republic, Geoff Keighley a voulu retirer le jeu des Game Awards",
+        "lien": "https://www.actugaming.net/suite-a-la-fuite-du-trailer-du-remake-star-wars-knights-of-the-old-republic-geoff-keighley-a-voulu-retirer-le-jeu-des-game-awards-843102/",
+        "resume": "ActuGaming.net Suite à la fuite du trailer du remake Star Wars: Knights of the Old Republic, Geoff Keighley a voulu retirer le jeu des Game Awards Même si l’on aime de tout notre cœur la série Ace Attorney, voir le nouvel […] L'article Suite à la fuite du trailer du remake Star Wars: Knights of the Old Republic, Geoff Keighley a voulu retirer le jeu des Game Awards est disponible sur…",
+        "publie_le": "2026-12-16T15:25:12+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "The Star Wars: Knights of the Old Republic Remake Trailer Allegedly Almost Skipped The Game Awards Due to Leak",
+        "lien": "https://www.ign.com/articles/the-star-wars-knights-of-the-old-republic-remake-trailer-allegedly-almost-skipped-the-game-awards-due-to-leak",
+        "resume": "Geoff Keighley allegedly told the developers of Star Wars: Knights of the Old Republic Remake that he was pulling its trailer from The Game Awards because it had leaked.",
+        "publie_le": "2026-12-16T15:15:43+00:00"
+      }
+    ],
+    "propose_le": "2026-12-16T18:46:16+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "42",
+      "citizen",
+      "finally",
+      "squadron",
+      "star",
+      "years"
+    ],
+    "titre": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
+    "score": 4.65,
+    "nb_sources": 5,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "PC Gamer",
+      "Polygon",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-16T17:30:00+00:00",
+    "mots_cles": [
+      "citizen",
+      "42",
+      "squadron",
+      "years",
+      "finally",
+      "star"
+    ],
+    "articles": [
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Citizen spinoff Squadron 42 and its budget-inflating cast of famous faces finally has a release date, almost a decade and a half after it was first announced",
+        "lien": "https://www.rockpapershotgun.com/star-citizen-spinoff-squadron-42-and-its-budget-inflating-cast-of-famous-faces-finally-has-a-release-date-almost-a-decade-and-a-half-after-it-was-first-announced",
+        "resume": "Well, well, well would you look at that. Almost 15 years on after it was first announced, too many delays to count, and three years on after being confirmed feature complete , Star Citizen singleplayer spinoff Squadron 42 actually has a release date. No, it's not April fools, come on buddy it's December, buy a calendar already. This is real! Cloud Imperium Games even put out a trailer just to…",
+        "publie_le": "2026-12-16T17:30:00+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age",
+        "lien": "https://www.eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+        "resume": "Squadron 42 finally has a release date. This is the star-studded single-player Star Citizen spin-off we've been waiting for, in some form, for more than a decade . The one with all the Hollywood actors in. The one that's supposed to sell the dramatic potential of Star Citizen's all-encompassing space game technology in an exciting, directed way. Read more",
+        "publie_le": "2026-12-16T16:56:40+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Citizen Spinoff Squadron 42 Officially Gets Release Date",
+        "lien": "https://www.polygon.com/squadron-42-star-citizen-release-date-announced-2027/",
+        "resume": "Squadron 42, the single-player spinoff of Star Citizen, just got an official release date for June 2027.",
+        "publie_le": "2026-12-16T16:25:57+00:00"
+      },
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Squadron 42, Star Citizen's singleplayer campaign, is finally set to launch in June 2027—15 years after it was announced",
+        "lien": "https://www.pcgamer.com/games/sim/squadron-42-star-citizens-singleplayer-campaign-is-finally-set-to-launch-in-june-2027-15-years-after-it-was-announced/",
+        "resume": "An actual release date. Will it hold? We'll see.",
+        "publie_le": "2026-12-16T16:06:15+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "After 14 years, Star Citizen devs are finally releasing a game",
+        "lien": "https://www.gamesradar.com/games/action/after-14-years-star-citizen-devs-are-finally-releasing-a-game-a-spin-off-to-their-unfinished-space-mmo-thats-also-been-over-a-decade-in-the-making/",
+        "resume": "Squadron 42 is finally launching to show us what Mark Hamill, Henry Cavill, and the rest of the all-star cast have been up to",
+        "publie_le": "2026-12-16T16:00:28+00:00"
+      }
+    ],
+    "propose_le": "2026-12-16T18:46:16+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "arabia",
+      "entertainment",
+      "fund",
+      "group",
+      "investment",
+      "public",
+      "saudi",
+      "savvy"
+    ],
+    "titre": "EA joins Pokemon Go owner in new Saudi Arabian games company led by Andrew Wilson after $55b buyout",
+    "score": 4.49,
+    "nb_sources": 5,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "IGN",
+      "PC Gamer",
+      "Rock Paper Shotgun"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-16T16:54:49+00:00",
+    "mots_cles": [
+      "investment",
+      "arabia",
+      "fund",
+      "public",
+      "saudi",
+      "group",
+      "entertainment",
+      "savvy"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "EA joins Pokemon Go owner in new Saudi Arabian games company led by Andrew Wilson after $55b buyout",
+        "lien": "https://www.gamesradar.com/games/ea-joins-pokemon-go-owner-in-new-saudi-arabian-games-company-led-by-andrew-wilson-after-usd55-billion-buyout/",
+        "resume": "Savvy Entertainment is the overarching venture",
+        "publie_le": "2026-12-16T16:54:49+00:00"
+      },
+      {
+        "source": "Rock Paper Shotgun",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Following its purchase, the Saudi Public Investment Fund is consolidating EA into their Savvy Games Group to form the merged Savvy Entertainment",
+        "lien": "https://www.rockpapershotgun.com/following-its-purchase-the-saudi-public-investment-fund-is-consolidating-ea-into-their-savvy-games-group-to-form-the-merged-savvy-entertainment",
+        "resume": "The Saudi Public Investment Fund acquired EA earlier this year for $55 billion, in a leveraged buyout alongside Silver Lake and Affinity Partners. The deal saddled EA with massive debt and meant their new majority owners are the fund of a government who violate human rights as a hobby and whom the CIA concluded ordered the assasination of a journalist . Read more",
+        "publie_le": "2026-12-16T16:45:20+00:00"
+      },
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+        "lien": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+        "resume": "EA CEO Andrew Wilson will oversee the new company.",
+        "publie_le": "2026-12-16T15:30:34+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Saudi Arabia's Public Investment Fund confirms EA merger with Savvy Games Group",
+        "lien": "https://www.eurogamer.net/saudi-arabia-public-investment-fund-savvy-games-group-ea-merger",
+        "resume": "Saudi Arabia's sovereign wealth fund, Public Investment Fund (PIF), has announced its intention to merge Savvy Games Group with Battlefield, The Sims and Madden publisher EA. The news follows a Financial Times report from earlier in December that said the PIF wants to consolidate its video game and esports investment under one banner. Read more",
+        "publie_le": "2026-12-16T15:01:40+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "EA Merges With Pokémon Go Owner Savvy Games Group to Form Saudi Arabia Public Investment Fund Megacorp, Savvy Entertainment",
+        "lien": "https://www.ign.com/articles/ea-merges-with-pokemon-go-owner-savvy-games-group-to-form-saudi-arabia-public-investment-fund-megacorp-savvy-entertainment",
+        "resume": "EA has officially merged with Savvy Games Group to form Saudi Arabia’s Public Investment Fund megacorp, Savvy Entertainment.",
+        "publie_le": "2026-12-16T14:04:50+00:00"
+      }
+    ],
+    "propose_le": "2026-12-16T18:46:16+00:00",
+    "creneau": "actu_soir"
   }
 ]

@@ -1,5 +1,137 @@
 [
   {
+    "id": "9e2748fe4bf5f7a0",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Dimension 20's Next Season 'Heroless' Officially Announced",
+    "lien": "https://www.polygon.com/dimension-20-heroless-new-season-announced-trailer-release-date/",
+    "resume": "Dropout has revealed the next season of Dimension 20. Heroless will premiere in January and feature newcomers like Gianmarco Soresi and Lisa Gilroy.",
+    "publie_le": "2026-12-16T18:43:31+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "68dc6b4506179582",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "As we wait The Elder Scrolls 6, the developers of Skyrim's best imitator have knocked out a whole new game",
+    "lien": "https://www.pcgamer.com/games/rpg/as-we-wait-the-elder-scrolls-6-the-developers-of-skyrims-best-imitator-have-knocked-out-a-whole-new-game/",
+    "resume": "Tainted Grail: A King Foretold comes out next year.",
+    "publie_le": "2026-12-16T18:31:07+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "1cbc4a5fff3622c1",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Big Walk's Jake Strasser on the making of PC Gamer's 2026 GOTY",
+    "lien": "https://www.pcgamer.com/games/puzzle/big-walks-jake-strasser-on-the-making-of-pc-gamers-2026-goty/",
+    "resume": "In which we learn the origin of the 'nubbins,' and a little bit about House House's plans for the future.",
+    "publie_le": "2026-12-16T18:28:38+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "b287a3e25cfdba7d",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Pragmata has sold over 3 million copies so far, continuing Capcom's generational hot streak",
+    "lien": "https://www.eurogamer.net/pragmata-sold-over-3-million-capcom",
+    "resume": "Capcom's generational hot streak reached a boiling point this year. Case in point, the publisher today announced that its action-adventure game Pragmata has sold over 3m copies since its release in April 2026. Read more",
+    "publie_le": "2026-12-16T18:27:00+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "96d708de21854249",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Communiqué de presse / game awards 2026 - Dawnfire : un action-RPG coop' de plus ?",
+    "lien": "https://www.gamekult.com/actualite/dawnfire-un-action-rpg-coop-de-plus-3050873563.html",
+    "resume": "Après les discrets lancements de Storm Lancers et Crimson Moon, le studio américain ProbablyMonsters revient déjà avec l'action-RPG coloré Dawnfire, où il s'agit de sauver un univers fantasy en solo ou avec des copains en explorant des donjons. À vrai dire, pas simple de déceler le caractère unique de la proposition au premier regard mais qui sait ? Vous aurez peut-être l'œil plus vif que nous...",
+    "publie_le": "2026-12-16T18:23:00+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "7cc1d44fff02a613",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Lego Officially Reveals Marvel and Star Wars Collab",
+    "lien": "https://www.polygon.com/lego-ideas-marvel-star-wars-collab-vote/",
+    "resume": "Lego Ideas just announced the finalists for an official collaboration between Marvel and Star Wars.",
+    "publie_le": "2026-12-16T18:15:29+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "0ef0d9979eefb582",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Game of Thrones' Jon Snow Spinoff Gets Official Update From Kit Harington",
+    "lien": "https://www.polygon.com/game-of-thrones-jon-snow-spinoff-gets-official-update-from-kit-harington/",
+    "resume": "Kit Harington says a Jon Snow spinoff remains possible and he believes the character has more story to tell.",
+    "publie_le": "2026-12-16T18:02:28+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "b998a24b59c2e8d7",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Marathon's fantastic Symbiosis update sets the stage for a true Bungie comeback",
+    "lien": "https://www.pcgamer.com/games/fps/marathons-fantastic-symbiosis-update-sets-the-stage-for-a-true-bungie-comeback/",
+    "resume": "Bungie's new FPS had a turbulent first year, but it has only gotten better in Symbiosis.",
+    "publie_le": "2026-12-16T18:01:00+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "06d88e2c5217395a",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "South Park Officially Returns in 2027 for Season 30",
+    "lien": "https://www.polygon.com/south-park-season-30-2027-release-announce/",
+    "resume": "South Park season 30 announced for a 2027 release as Comedy Central drops South America name change.",
+    "publie_le": "2026-12-16T18:00:41+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "605ce6789ffcdd76",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Mass Effect board game designer: \"I’m going to ship a Mass Effect game without any kissing?\"",
+    "lien": "https://www.gamesradar.com/games/quote-of-the-day-from-mass-effect-board-game-designer-im-going-to-ship-a-mass-effect-game-without-any-kissing-people-will-kill-me/",
+    "resume": "\"Are you kidding me?\"",
+    "publie_le": "2026-12-16T18:00:00+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "b25ddbffca6572bb",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "PlayStation's 2026 will be defined by one game, but other factors will shape it for years to come",
+    "lien": "https://www.gamesradar.com/games/playstations-2026-will-be-defined-by-one-game-but-other-factors-will-shape-it-for-years-to-come/",
+    "resume": "Year in Review 2026 | The shadow of GTA 6 stands tall, and PS5 is the place to play it, but it doesn't erase everything else",
+    "publie_le": "2026-12-16T18:00:00+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "d9f711aa361458ae",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked",
+    "lien": "https://www.rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+    "resume": "Prior to least week's Geoff Awards, a trailer and other material about Saber Interactive's Star Wars: Knights of the Old Republic Remake leaked prematurely via a Microsoft Store goof. Not ideal for Saber, but it happens. Well, according to a new report, it happened and then Saber ended up having a serious chat with Game Awards frontman Geoff Keighley about their trailer's presence in the show. At…",
+    "publie_le": "2026-12-16T18:00:00+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
     "id": "f5b11b62fc353541",
     "source": "Polygon",
     "type": "presse",
@@ -132,6 +264,17 @@
     "collecte_le": "2026-12-16T17:59:27+00:00"
   },
   {
+    "id": "5ef1398f170d5f24",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA V Is $9.99 Today Only in Best Buy’s 12 Days of Gaming Sale",
+    "lien": "https://www.ign.com/articles/gta-v-is-on-sale-today-only-in-best-buys-12-days-of-gaming-sale",
+    "resume": "Best Buy's 12 Days of Gaming sale features a one-day-only deal on GTA V for $9.99, alongside discounts on Sonic Frontiers and select LEGO Minecraft sets.",
+    "publie_le": "2026-12-16T17:20:43+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
     "id": "dd3f77691addea94",
     "source": "ActuGaming",
     "type": "presse",
@@ -165,6 +308,17 @@
     "collecte_le": "2026-12-16T17:59:27+00:00"
   },
   {
+    "id": "b4f39f8cf76d505c",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "2027's Most Exciting New Action Game Mixes Gears of War With Hades and Destiny",
+    "lien": "https://www.polygon.com/armatus-launch-trailer-fyi/",
+    "resume": "Armatus, the latest game from the developers of Godfall, looks to blow the doors off of 2027 in a few weeks.",
+    "publie_le": "2026-12-16T17:01:18+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
     "id": "a95fee4a4a27f0aa",
     "source": "GamesRadar",
     "type": "presse",
@@ -196,6 +350,17 @@
     "resume": "\"Surviving NemesIIS is only phase one,\" says the cybersecurity firm.",
     "publie_le": "2026-12-16T16:56:55+00:00",
     "collecte_le": "2026-12-16T17:59:27+00:00"
+  },
+  {
+    "id": "3795d4e783f9b5bb",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Nvidia CEO Jensen Huang Reportedly Had Even More Affairs With Foreign Nationals",
+    "lien": "https://www.ign.com/articles/nvidia-ceo-jensen-huang-reportedly-had-even-more-affairs-with-foreign-nationals",
+    "resume": "The last month or so has been painful for Nvidia, after its CEO Jensen Huang had to temporarily step down after admitting to a number of affairs, including one with Alice Huang, who has been accused of smuggling AI chips to China. Now, it is reported that Huang allegedly had even more affairs with foreign nationals.",
+    "publie_le": "2026-12-16T16:56:43+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
   },
   {
     "id": "938e812b40b45b42",
@@ -242,6 +407,17 @@
     "collecte_le": "2026-12-16T17:59:27+00:00"
   },
   {
+    "id": "a118bd6016bd47c0",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "DokeV Gets New Gameplay Trailer With Soccer, Baseball, and Water Gun Combat, Coming 2028",
+    "lien": "https://www.ign.com/articles/dokev-new-gameplay-trailer-release-window",
+    "resume": "The long-awaited creature-collecting game from Pearl Abyss finally has a release window. DokeV is coming in 2028, and to celebrate that announcement, we just got a look at fresh gameplay and some new details.",
+    "publie_le": "2026-12-16T16:48:15+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
     "id": "c633b25dd6b4d5a0",
     "source": "GamesRadar",
     "type": "presse",
@@ -262,6 +438,28 @@
     "resume": "The Saudi Public Investment Fund acquired EA earlier this year for $55 billion, in a leveraged buyout alongside Silver Lake and Affinity Partners. The deal saddled EA with massive debt and meant their new majority owners are the fund of a government who violate human rights as a hobby and whom the CIA concluded ordered the assasination of a journalist . Read more",
     "publie_le": "2026-12-16T16:45:20+00:00",
     "collecte_le": "2026-12-16T17:59:27+00:00"
+  },
+  {
+    "id": "1d820cdd5d213807",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "South Park Spoofs Skydance Merger and Confirms Season 30 for 2027 Release",
+    "lien": "https://www.ign.com/articles/south-park-spoofs-skydance-merger-and-confirms-season-30-for-2027-release",
+    "resume": "South Park is ditching the \"South America\" title change and returning for a ten-episode Season 30 in 2027.",
+    "publie_le": "2026-12-16T16:43:17+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
+  },
+  {
+    "id": "aeeb9adac61fd061",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Fortnite Gets Uncanny New Paul Atreides Skin to Celebrate Dune: Part 3",
+    "lien": "https://www.ign.com/articles/fortnite-gets-uncanny-new-paul-atreides-skin-dune-part-3",
+    "resume": "Fortnite fans are reacting to a new Paul Atreides skin released to coincide with the release of Dune: Part 3.",
+    "publie_le": "2026-12-16T16:42:15+00:00",
+    "collecte_le": "2026-12-16T18:46:12+00:00"
   },
   {
     "id": "adc4f24f288984ba",
