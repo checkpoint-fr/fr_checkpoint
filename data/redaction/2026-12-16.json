@@ -323,7 +323,7 @@
   },
   {
     "sujet_id": "312bee6db51f",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "EA fusionne officiellement avec le fonds saoudien",
@@ -391,6 +391,7 @@
     "telegram": {
       "message_id": 850,
       "envoye_le": "2026-12-16T18:47:57+00:00"
-    }
+    },
+    "decide_le": "2026-12-16T19:02:30+00:00"
   }
 ]
