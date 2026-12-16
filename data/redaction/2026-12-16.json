@@ -112,7 +112,7 @@
   },
   {
     "sujet_id": "4cac4a3e819b",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Créer un GTA VI en quelques mois grâce à l'IA",
@@ -162,7 +162,8 @@
     "telegram": {
       "message_id": 841,
       "envoye_le": "2026-12-16T18:03:51+00:00"
-    }
+    },
+    "decide_le": "2026-12-16T19:02:09+00:00"
   },
   {
     "sujet_id": "a65ebe68921e",
