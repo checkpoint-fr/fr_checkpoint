@@ -167,7 +167,7 @@
   },
   {
     "sujet_id": "a65ebe68921e",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "KOTOR Remake a failli être viré des Game Awards",
@@ -244,7 +244,8 @@
     "telegram": {
       "message_id": 846,
       "envoye_le": "2026-12-16T18:47:54+00:00"
-    }
+    },
+    "decide_le": "2026-12-16T19:02:16+00:00"
   },
   {
     "sujet_id": "37c5a0d33a22",
