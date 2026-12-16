@@ -249,7 +249,7 @@
   },
   {
     "sujet_id": "37c5a0d33a22",
-    "statut": "a_valider",
+    "statut": "rejete",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Squadron 42 a enfin une date de sortie officielle",
@@ -318,7 +318,8 @@
     "telegram": {
       "message_id": 848,
       "envoye_le": "2026-12-16T18:47:56+00:00"
-    }
+    },
+    "decide_le": "2026-12-16T19:02:25+00:00"
   },
   {
     "sujet_id": "312bee6db51f",
