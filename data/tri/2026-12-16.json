@@ -1,0 +1,155 @@
+[
+  {
+    "signature": [
+      "6",
+      "anthony",
+      "avengers",
+      "came",
+      "doomsday",
+      "during",
+      "enjoyed",
+      "great",
+      "gta",
+      "mackie",
+      "months",
+      "press",
+      "revealed",
+      "tour"
+    ],
+    "titre": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+    "score": 0.92,
+    "nb_sources": 1,
+    "sources": [
+      "PC Gamer"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-16T16:30:39+00:00",
+    "mots_cles": [
+      "press",
+      "during",
+      "came",
+      "avengers",
+      "revealed",
+      "enjoyed",
+      "tour",
+      "mackie"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+        "resume": "\"It's a great game. I enjoyed it.\"",
+        "publie_le": "2026-12-16T16:30:39+00:00"
+      }
+    ],
+    "propose_le": "2026-12-16T17:59:31+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "bag",
+      "bags",
+      "gta",
+      "obsessed"
+    ],
+    "titre": "I'm obsessed with GTA 6's bags",
+    "score": 0.84,
+    "nb_sources": 1,
+    "sources": [
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-16T15:00:00+00:00",
+    "mots_cles": [
+      "bag",
+      "obsessed",
+      "bags",
+      "gta",
+      "6"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "I'm obsessed with GTA 6's bags",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags/",
+        "resume": "Get that bag",
+        "publie_le": "2026-12-16T15:00:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-16T17:59:31+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "aligner",
+      "ans",
+      "chef",
+      "confond",
+      "creatio",
+      "creer",
+      "daniel",
+      "debat",
+      "declarations",
+      "directeur",
+      "dix",
+      "epic",
+      "gta",
+      "mois",
+      "operations",
+      "pixels",
+      "principaux",
+      "quelques",
+      "recentes",
+      "reduits",
+      "relancent",
+      "studio",
+      "travail",
+      "uvre",
+      "vogel"
+    ],
+    "titre": "Faire un GTA 6 en quelques mois avec l'IA ? Un des principaux studio de jeu vidéo confond encore aligner des pixels et créer un chef-d'œuvre",
+    "score": 0.84,
+    "nb_sources": 1,
+    "sources": [
+      "JV"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-16T15:00:09+00:00",
+    "mots_cles": [
+      "aligner",
+      "operations",
+      "relancent",
+      "recentes",
+      "uvre",
+      "reduits",
+      "pixels",
+      "travail"
+    ],
+    "articles": [
+      {
+        "source": "JV",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Faire un GTA 6 en quelques mois avec l'IA ? Un des principaux studio de jeu vidéo confond encore aligner des pixels et créer un chef-d'œuvre",
+        "lien": "https://www.jeuxvideo.com/news/2120670/faire-un-gta-6-en-quelques-mois-avec-l-ia-un-des-principaux-studio-de-jeu-video-confond-encore-aligner-des-pixels-et-creer-un-chef-d-oeuvre.htm",
+        "resume": "Dix ans de travail réduits à quelques mois : les récentes déclarations de Daniel Vogel, directeur des opérations d'Epic Games, relancent le débat sur la création de jeux vidéo assistée par IA, prouvant qu'il n'a toujours pas saisi ce qui fait l'essence d'une grande œuvre.",
+        "publie_le": "2026-12-16T15:00:09+00:00"
+      }
+    ],
+    "propose_le": "2026-12-16T17:59:31+00:00",
+    "creneau": "gta6"
+  }
+]

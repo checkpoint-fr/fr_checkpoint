@@ -1,0 +1,165 @@
+[
+  {
+    "sujet_id": "a84140830593",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Anthony Mackie a joué à GTA VI des mois avant tout le monde",
+    "sous_titre": "L'acteur révèle avoir reçu le jeu très en avance grâce à ses liens avec Sony",
+    "points": [
+      {
+        "titre": "Un accès très privilégié",
+        "texte": "En pleine promotion du film Avengers: Doomsday, Anthony Mackie a affirmé avoir reçu une copie de GTA VI plusieurs mois avant sa sortie officielle."
+      },
+      {
+        "titre": "Le coup de pouce de PlayStation",
+        "texte": "Coproduisant une série avec Sony sur Peacock, l'acteur explique que le responsable de PlayStation Productions, Asad Qizilbash, lui a directement fourni le jeu et du matériel."
+      },
+      {
+        "titre": "Des collègues très jaloux",
+        "texte": "Face à cette révélation, l'acteur Simu Liu a exprimé son incrédulité sur le plateau d'IGN, expliquant qu'il attendait lui-même avec impatience de pouvoir enfin y jouer."
+      }
+    ],
+    "a_retenir": "Être partenaire de Sony permet visiblement d'éviter l'attente interminable pour GTA VI",
+    "voix": {
+      "couverture": "Anthony Mackie a joué à GTA VI des mois avant tout le monde.",
+      "points": [
+        "En pleine promotion d'Avengers, l'acteur a révélé avoir testé GTA VI très en avance.",
+        "C'est le patron de PlayStation Productions qui lui a offert le jeu et une console.",
+        "À ses côtés, l'acteur Simu Liu a refusé d'y croire tellement il était jaloux."
+      ],
+      "retenir": "Travailler avec Sony a visiblement de très gros avantages."
+    },
+    "prononciation": {
+      "Anthony Mackie": "Anntoni Maquie",
+      "Simu Liu": "Simou Liou"
+    },
+    "legende": "Tu pensais avoir attendu GTA VI trop longtemps ? Certains ont eu beaucoup plus de chance.\n\nEn pleine interview pour le film Avengers: Doomsday chez IGN, Anthony Mackie a lâché une petite bombe. L'acteur a révélé avoir eu accès à GTA VI des mois avant son lancement officiel. La raison ? Sa collaboration avec Sony sur une série diffusée sur la plateforme Peacock.\n\nC'est le patron de PlayStation Productions, Asad Qizilbash, qui lui a personnellement fait parvenir le titre ainsi qu'une console et des manettes exclusives. De quoi rendre son camarade Simu Liu totalement vert de jalousie en direct.\n\nEt toi, tu aurais réussi à garder le secret si on t'avait donné GTA VI en avance ?\n\nSources : PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #playstation #ps5 #anthonymackie #avengers #sony",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-16T17:59:31+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.4,
+    "voix_off": true,
+    "video": "data/videos/a84140830593.mp4",
+    "telegram": {
+      "message_id": 837,
+      "envoye_le": "2026-12-16T18:03:48+00:00"
+    }
+  },
+  {
+    "sujet_id": "4397fd5025e7",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "GTA VI va rendre les braquages bien plus réalistes",
+    "sous_titre": "Terminé l'argent magique : chaque sac de butin devra être physiquement transporté et protégé",
+    "points": [
+      {
+        "titre": "Un butin 100 % physique",
+        "texte": "D'après GamesRadar, les billets marqués ou les pilules dérobés par Jason et Lucia finissent dans de vrais sacs de sport, et non plus sous forme de simple compteur virtuel."
+      },
+      {
+        "titre": "Risque direct de tout perdre",
+        "texte": "Si le joueur trébuche durant sa fuite, le personnage peut lâcher son sac et devoir le récupérer au sol sous les tirs. En cas d'arrestation, la police confisque le sac."
+      },
+      {
+        "titre": "Des animations adaptées",
+        "texte": "Porter un sac sous le bras encombre les protagonistes, qui doivent alors franchir des grillages chargés et recharger leurs armes à une seule main."
+      }
+    ],
+    "a_retenir": "Dans GTA VI, réussir un braquage ne suffira plus : il faudra aussi réussir à porter l'argent jusqu'à la planque",
+    "voix": {
+      "couverture": "Dans GTA VI, transporter ton butin risque d'être bien plus stressant que prévu.",
+      "points": [
+        "Selon GamesRadar, l'argent et les objets volés sont stockés dans de vrais sacs de sport.",
+        "Si ton personnage trébuche en fuyant la police, il peut lâcher son sac au sol.",
+        "Porter ce chargement oblige aussi à tirer et recharger ses armes à une seule main."
+      ],
+      "retenir": "Chaque braquage demandera donc un vrai effort pour ramener l'argent à bon port."
+    },
+    "prononciation": {
+      "GamesRadar": "Guèymz Réïdar"
+    },
+    "legende": "Fini l'époque où l'argent des braquages s'ajoutait par magie sur ton compte en banque 💰\n\nSelon une analyse de GamesRadar, GTA VI mettrait l'accent sur la gestion physique du butin. Quand Jason et Lucia braquent un lieu, l'argent ou la marchandise finissent dans des sacs de sport qu'il faut réellement porter et protéger face à la police.\n\nLe joueur devra faire attention au moindre obstacle : une mauvaise chute et le sac glisse par terre, obligeant à faire demi-tour en pleine fusillade. Sans oublier les rechargements d'armes à une seule main quand on refuse de lâcher sa part du gâteau.\n\nTu valides ce niveau de réalisme pour les casses ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #openworld #actionadventure #ps5 #xboxseries",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags/"
+      }
+    ],
+    "score_tri": 0.84,
+    "creneau": "gta6",
+    "redige_le": "2026-12-16T17:59:31+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.0,
+    "voix_off": true,
+    "video": "data/videos/4397fd5025e7.mp4",
+    "telegram": {
+      "message_id": 839,
+      "envoye_le": "2026-12-16T18:03:49+00:00"
+    }
+  },
+  {
+    "sujet_id": "4cac4a3e819b",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Créer un GTA VI en quelques mois grâce à l'IA",
+    "sous_titre": "Le directeur des opérations d'Epic Games relance le débat sur l'intelligence artificielle",
+    "points": [
+      {
+        "titre": "Dix ans réduits à quelques mois",
+        "texte": "Daniel Vogel, directeur des opérations chez Epic Games, estime que l'intelligence artificielle pourrait condenser dix ans de développement en une poignée de mois."
+      },
+      {
+        "titre": "L'exemple de GTA VI en ligne de mire",
+        "texte": "Cette vision cible directement les productions titanesques comme GTA VI, dont la création mobilise des milliers de personnes pendant plus d'une décennie."
+      },
+      {
+        "titre": "Un débat enflammé sur la créativité",
+        "texte": "Ces déclarations font vivement réagir l'industrie, rappelant qu'un grand jeu ne se résume pas à empiler du contenu automatisé sans vision artistique."
+      }
+    ],
+    "a_retenir": "Epic Games imagine des blockbusters conçus en un temps record avec l'IA, mais le débat créatif reste ouvert.",
+    "voix": {
+      "couverture": "Créer un nouveau GTA VI en quelques mois grâce à l'IA, c'est possible ?",
+      "points": [
+        "Daniel Vogel d'Epic Games affirme que l'intelligence artificielle pourrait compresser dix ans de production en quelques mois.",
+        "Il imagine ainsi voir naître de futurs mondes ouverts majeurs créés dans des délais records.",
+        "Mais ses propos relancent la controverse sur la place de la véritable créativité humaine."
+      ],
+      "retenir": "Epic Games mise gros sur l'IA, quitte à bousculer la création vidéoludique."
+    },
+    "prononciation": {
+      "Daniel Vogel": "Danieul Voguel"
+    },
+    "legende": "Créer un équivalent de GTA VI en seulement quelques mois ? C'est en tout cas le futur imaginé par Daniel Vogel, le directeur des opérations d'Epic Games.\n\nSelon lui, l'intelligence artificielle pourrait permettre de compresser dix ans de développement intensif en un temps record. Une prise de position très remarquée dans l'industrie, alors que les plus gros projets actuels exigent des moyens colossaux.\n\nCette vision divise pourtant énormément : beaucoup rappellent qu'un chef-d'œuvre demande de la minutie et une vraie patte humaine que la génération automatique ne peut pas reproduire.\n\nTu penses que l'IA peut vraiment créer un jeu aussi marquant qu'un GTA VI ?\n\nSources : JV\n\n#checkpointfr #jeuxvideo #gaming #epicgames #gtavi #intelligenceartificielle #gamedev #rockstargames",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2120670/faire-un-gta-6-en-quelques-mois-avec-l-ia-un-des-principaux-studio-de-jeu-video-confond-encore-aligner-des-pixels-et-creer-un-chef-d-oeuvre.htm"
+      }
+    ],
+    "score_tri": 0.84,
+    "creneau": "gta6",
+    "redige_le": "2026-12-16T17:59:31+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.4,
+    "voix_off": true,
+    "video": "data/videos/4cac4a3e819b.mp4",
+    "telegram": {
+      "message_id": 841,
+      "envoye_le": "2026-12-16T18:03:51+00:00"
+    }
+  }
+]
