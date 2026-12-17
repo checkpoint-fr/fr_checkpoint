@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "30c7fb81b4b5",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "The Witcher 4 s'inspire de Red Dead Redemption 2",
@@ -62,7 +62,7 @@
   },
   {
     "sujet_id": "ba4d6a1a4647",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI pulvérise tous les records de vente aux Etats-Unis",
@@ -123,7 +123,7 @@
   },
   {
     "sujet_id": "2ef51434b9d9",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "GTA VI : faut-il prendre des stéroïdes avec Lucia",
