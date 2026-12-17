@@ -1,0 +1,366 @@
+[
+  {
+    "sujet_id": "30c7fb81b4b5",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "The Witcher 4 s'inspire de Red Dead Redemption 2",
+    "sous_titre": "CD Projekt Red regarde du côté de Rockstar pour façonner le monde ouvert de son prochain jeu",
+    "points": [
+      {
+        "titre": "Une exploration plus organique",
+        "texte": "CD Projekt Red s'inspire de la gestion de l'exploration de Red Dead Redemption 2 pour donner envie de tout parcourir à son rythme."
+      },
+      {
+        "titre": "Une équipe dédiée au monde ouvert",
+        "texte": "Le studio a mis en place une équipe entièrement dédiée au monde ouvert, une nouveauté par rapport à The Witcher 3."
+      },
+      {
+        "titre": "Le succès de GTA VI salué",
+        "texte": "L'équipe du jeu voit les triomphes de Rockstar comme une victoire rassurante pour l'avenir des jeux solo et des histoires."
+      }
+    ],
+    "a_retenir": "CD Projekt Red mise sur une exploration organique pour The Witcher 4 en s'inspirant de Rockstar.",
+    "voix": {
+      "couverture": "Le succès de GTA VI redonne de l'espoir aux créateurs de The Witcher 4.",
+      "points": [
+        "Le studio s'inspire de l'exploration organique de Red Dead Redemption 2 pour son prochain jeu.",
+        "Une équipe entière a été spécialement créée pour concevoir ce nouveau monde ouvert.",
+        "Les équipes saluent ces victoires qui prouvent que les jeux solo passionnent toujours autant."
+      ],
+      "retenir": "CD Projekt Red compte bien marquer les esprits en 2028."
+    },
+    "prononciation": {
+      "The Witcher 4": "Zeu Ouitcher Kate",
+      "CD Projekt Red": "Sé Dé Pro-jekt Rèd",
+      "Red Dead Redemption 2": "Rèd Dèd Ridèm-p-chène Deusse",
+      "The Witcher 3": "Zeu Ouitcher Troie"
+    },
+    "legende": "Le succès de GTA VI et de Rockstar redonne le sourire aux développeurs de jeux solo, comme chez CD Projekt Red. Alors que le studio prépare activement The Witcher 4, attendu pour 2028, il regarde attentivement le travail de ses confrères. \n\nPlutôt que de se comparer aux immenses moyens de GTA VI, l'équipe s'est inspirée de Red Dead Redemption 2 pour concevoir son monde ouvert. L'objectif est de rendre l'exploration tellement organique que tu n'auras pas envie d'utiliser le voyage rapide.\n\nUne équipe entière a même été dédiée à ce chantier, une première pour le studio polonais qui veut frapper très fort. \n\nEt toi, tu as hâte de découvrir ce nouveau monde ouvert ?\n\nSources : GamesRadar, ActuGaming\n\n#checkpointfr #jeuxvideo #gaming #TheWitcher4 #CDProjektRed #RedDeadRedemption2 #RockstarGames #PS5 #RPG",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/open-world/were-still-alive-the-witcher-4-lead-says-gta-6-proves-there-is-still-a-desire-for-a-really-good-story-in-single-player-games/"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/red-dead-redemption-2-a-ete-lune-des-inspirations-de-cd-projekt-red-pour-the-witcher-4-843237/"
+      }
+    ],
+    "score_tri": 2.03,
+    "creneau": "gta6",
+    "redige_le": "2026-12-17T19:23:55+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.4,
+    "voix_off": true,
+    "video": "data/videos/30c7fb81b4b5.mp4",
+    "telegram": {
+      "message_id": 856,
+      "envoye_le": "2026-12-17T19:33:28+00:00"
+    }
+  },
+  {
+    "sujet_id": "ba4d6a1a4647",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "GTA VI pulvérise tous les records de vente aux Etats-Unis",
+    "sous_titre": "Le jeu de Rockstar et la Switch 2 portent le mois de novembre à un niveau historique",
+    "points": [
+      {
+        "titre": "Un lancement historique",
+        "texte": "Selon Circana, GTA VI signe le plus gros lancement de l'histoire des jeux vidéo aux Etats-Unis en termes de ventes et devient le jeu le plus vendu sur PS5 et Xbox Series en un mois."
+      },
+      {
+        "titre": "Un mois record à 7,14 milliards",
+        "texte": "Porté aussi par The Legend of Zelda: Ocarina of Time sur Switch 2, les dépenses globales de jeux vidéo aux US ont atteint 7,14 milliards de dollars en novembre, en hausse de 31 pour cent."
+      },
+      {
+        "titre": "L'effet sur le matériel",
+        "texte": "Les ventes de consoles ont bondi de 56 pour cent pour atteindre 1,1 milliard de dollars. La Nintendo Switch 2 arrive en tête des ventes, suivie par la PS5 et les Xbox Series."
+      }
+    ],
+    "a_retenir": "GTA VI et la Switch 2 ont propulsé le marché américain vers son meilleur mois de novembre de l'histoire.",
+    "voix": {
+      "couverture": "GTA VI pulvérise tous les records de vente aux Etats-Unis dès son premier mois",
+      "points": [
+        "Le jeu décroche le plus gros lancement de l'histoire américaine en termes de revenus.",
+        "Le marché explose avec sept milliards et cent quarante millions de dollars dépensés en novembre.",
+        "Les ventes de consoles bondissent de cinquante-six pour cent grâce à l'effet de ces sorties."
+      ],
+      "retenir": "Un démarrage absolument historique qui confirme toutes les attentes."
+    },
+    "prononciation": {
+      "The Legend of Zelda: Ocarina of Time": "The Lejende of Zelda : Okarina of Taïm"
+    },
+    "legende": "C'était prévisible, mais les chiffres officiels donnent le tournis. Aux Etats-Unis, GTA VI s'impose déjà comme le jeu le plus vendu de la génération sur PlayStation 5 et Xbox Series, pulvérisant tous les records de l'industrie dès son premier mois sur le marché. \n\nCe raz-de-marée, combiné au succès de The Legend of Zelda: Ocarina of Time sur la nouvelle console de Nintendo, a permis au marché américain d'atteindre les 7,14 milliards de dollars de dépenses en novembre. Une hausse spectaculaire qui profite aussi aux ventes de consoles et d'accessoires.\n\nEt toi, tu l'as déjà fini ou tu fais partie de ceux qui découvrent encore l'open world de Rockstar ?\n\nSources : VGC, IGN\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #PS5 #XboxSeries #NintendoSwitch2 #Zelda #Circana",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/gta-6-us-sales-performance-revealed-ps5-and-xbox-series-x-and-s-boost-confirmed"
+      }
+    ],
+    "score_tri": 1.56,
+    "creneau": "gta6",
+    "redige_le": "2026-12-17T19:23:55+00:00",
+    "alertes": [
+      "point 1 texte : 181/180 car.",
+      "point 2 texte : 187/180 car."
+    ],
+    "defauts_voix": [],
+    "duree": 27.0,
+    "voix_off": true,
+    "video": "data/videos/ba4d6a1a4647.mp4",
+    "telegram": {
+      "message_id": 858,
+      "envoye_le": "2026-12-17T19:33:30+00:00"
+    }
+  },
+  {
+    "sujet_id": "2ef51434b9d9",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "GTA VI : faut-il prendre des stéroïdes avec Lucia",
+    "sous_titre": "Dans la mission Making Gainz, un dilemme se pose pour améliorer sa force.",
+    "points": [
+      {
+        "titre": "Le niveau 5 garanti",
+        "texte": "Que tu acceptes ou refuses les stéroïdes de Nate, Lucia atteint quand même le niveau 5 de force maximal."
+      },
+      {
+        "titre": "Une légère nuance physique",
+        "texte": "Prendre ces produits rend juste les veines plus visibles et les muscles des épaules un peu plus dessinés."
+      },
+      {
+        "titre": "Entraînement régulier obligatoire",
+        "texte": "Peu importe ton choix, Lucia peut perdre sa musculature si tu n'entretiens pas son entraînement par la suite."
+      }
+    ],
+    "a_retenir": "Prendre des stéroïdes dans GTA VI ne change presque rien en dehors d'un détail visuel.",
+    "voix": {
+      "couverture": "Faut-il accepter les stéroïdes pour booster Lucia dans GTA VI ?",
+      "points": [
+        "Que tu acceptes ou refuses, tu atteindras toujours le niveau cinq de force maximal.",
+        "Prendre ces produits ajoute seulement quelques veines plus visibles et des épaules un peu plus dessinées.",
+        "Attention en revanche, il faudra continuer de t'entraîner régulièrement pour ne pas perdre tes muscles."
+      ],
+      "retenir": "Ton choix ne change rien d'important, à part ce petit détail visuel."
+    },
+    "prononciation": {},
+    "legende": "Un choix crucial ou une simple illusion dans GTA VI ?\n\nAu début du chapitre 4, durant la mission Making Gainz, Nate te propose à deux reprises des stéroïdes pour infiltrer une bande d'adeptes de musculation. Rassure-toi : refuser ne bloque absolument pas ta progression.\n\nDans les deux cas, Lucia termine la séquence au niveau 5 de force avec une carrure imposante. La seule nuance reste purement esthétique, avec des veines légèrement plus apparentes si tu cèdes à la tentation. Attention tout de même, il faudra continuer de t'entraîner pour ne pas perdre tes muscles.\n\nTu préfères jouer Lucia naturelle ou dopée dans GTA VI ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #Lucia #RockstarGames #PlayStation5 #XboxSeriesX #OpenWorld",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/"
+      }
+    ],
+    "score_tri": 0.96,
+    "creneau": "gta6",
+    "redige_le": "2026-12-17T19:23:55+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.6,
+    "voix_off": true,
+    "video": "data/videos/2ef51434b9d9.mp4",
+    "telegram": {
+      "message_id": 860,
+      "envoye_le": "2026-12-17T19:33:32+00:00"
+    }
+  },
+  {
+    "sujet_id": "ef7c1dcea81d",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Un jeu gratuit de folie sur l'Epic Games Store",
+    "sous_titre": "Le calendrier de l'Avent continue avec un titre noté quatre et demi sur cinq sur Steam",
+    "points": [
+      {
+        "titre": "Gratuit pour vingt-quatre heures",
+        "texte": "L'Epic Games Store offre My Time at Sandrock jusqu'au dix-huit décembre à dix-sept heures. Il suffit d'un compte pour l'ajouter à votre bibliothèque pour toujours."
+      },
+      {
+        "titre": "Un jeu de simulation et de survie",
+        "texte": "Dans ce monde post-apocalyptique chaleureux, tu dois reconstruire un atelier, récolter des ressources et explorer des ruines avec des combats en temps réel."
+      },
+      {
+        "titre": "Un contenu très solide",
+        "texte": "Vendu trente-cinq euros en temps normal, le titre affiche quatre et demi sur cinq sur Steam et quatre-vingts pour cent sur Metacritic."
+      }
+    ],
+    "a_retenir": "Ne rate pas ce jeu de gestion ultra addictif et fonce le récupérer avant le prochain cadeau !",
+    "voix": {
+      "couverture": "L'Epic Games Store offre un super jeu gratuit pendant vingt-quatre heures",
+      "points": [
+        "My Time at Sandrock est disponible gratuitement sur le store jusqu'à demain dix-sept heures.",
+        "Le jeu te plonge dans un monde post-apocalyptique où tu dois bâtir ton atelier et explorer des ruines.",
+        "Habitué aux excellentes notes, ce titre de gestion et de survie vaut vraiment le détour."
+      ],
+      "retenir": "Fonce vite sur le store pour ajouter ce superbe cadeau à ta bibliothèque !"
+    },
+    "prononciation": {
+      "My Time at Sandrock": "Maï Taïm ète Sannroque"
+    },
+    "legende": "Le calendrier de l'Avent de l'Epic Games Store bat son plein et nous gâte avec de superbes cadeaux pour les fêtes de fin d'année ! Après une première offre de lancement, la boutique passe à un jeu offert par jour pendant toute la période. Et c'est un titre extrêmement populaire et addictif qui est disponible dès maintenant pour une durée limitée de vingt-quatre heures.\n\nMy Time at Sandrock te propose de poser tes valises dans une petite ville du désert pour y bâtir ton propre atelier. Entre récolte de ressources, fabrication de machines, exploration de ruines et combats, tu ne vas pas voir le temps passer. Un jeu cosy et très complet qui a conquis une large communauté de joueurs sur PC.\n\nEt toi, tu as déjà récupéré ton exemplaire sur le store ?\n\nSources : ActuGaming, Journal du Geek, Gameblog\n\n#checkpointfr #jeuxvideo #gaming #EpicGamesStore #MyTimeAtSandrock #PC #JeuGratuit #Simulation #RPG",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/le-calendrier-de-lavent-de-lepic-games-store-debute-officiellement-avec-my-time-at-sandrock-gratuit-durant-24-heures-843253/"
+      },
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/17/deuxieme-jour-de-distribution-pour-lepic-games-store-quel-est-le-jeu-gratuit-du-jour-a-recuperer-avant-vendredi-17h/"
+      },
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/epic-games-store-jeu-gratuit-noel-2-728920?utm_source=RSS"
+      }
+    ],
+    "score_tri": 2.56,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-17T19:33:38+00:00",
+    "alertes": [],
+    "defauts_voix": [
+      "fin coupée"
+    ],
+    "duree": 25.5,
+    "voix_off": true,
+    "video": "data/videos/ef7c1dcea81d.mp4",
+    "telegram": {
+      "message_id": 865,
+      "envoye_le": "2026-12-17T19:43:24+00:00"
+    }
+  },
+  {
+    "sujet_id": "d2daae9a05de",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Marathon va lancer une version gratuite pour attirer les joueurs",
+    "sous_titre": "Bungie prépare une édition gratuite de son jeu de tir pour mars 2027.",
+    "points": [
+      {
+        "titre": "Une Starter Edition gratuite",
+        "texte": "Bungie annonce une version gratuite de Marathon pour mars 2027 afin de faciliter l'accès au jeu avec des amis."
+      },
+      {
+        "titre": "La grosse mise à jour Evolved",
+        "texte": "Cette version arrivera en même temps que la mise à jour Evolved, qui apportera une nouvelle zone et des changements de progression."
+      },
+      {
+        "titre": "Aucun changement pour les possesseurs",
+        "texte": "Les joueurs qui possèdent déjà le jeu pourront continuer normalement tout en invitant plus facilement leurs amis."
+      }
+    ],
+    "a_retenir": "Une version gratuite de Marathon débarquera en mars 2027 pour jouer avec ses amis.",
+    "voix": {
+      "couverture": "Marathon va proposer une version gratuite dès l'an prochain",
+      "points": [
+        "Bungie prépare une Starter Edition gratuite pour mars 2027",
+        "Elle sortira avec la mise à jour Evolved et une nouvelle zone",
+        "Rien ne changera pour les possesseurs du jeu complet"
+      ],
+      "retenir": "Une bonne nouvelle pour jouer enfin avec ses amis sans payer"
+    },
+    "prononciation": {
+      "Marathon": "Maratone",
+      "Starter Edition": "Start-eur Édicteune",
+      "Evolved": "Évolvéde",
+      "Tau Ceti IV": "Tau Séty Catche"
+    },
+    "legende": "Bungie veut donner un nouveau souffle à son jeu de tir. Après des débuts compliqués, le studio annonce l'arrivée d'une version gratuite pour mars 2027.\n\nCette édition permettra de rejoindre ses amis, de looter et de découvrir de nombreuses offres sur Tau Ceti IV sans dépenser un centime. Elle sortira en même temps que la mise à jour Evolved.\n\nLes joueurs actuels ne verront aucun changement, si ce n'est la possibilité d'inviter plus facilement leurs proches.\n\nEt toi, tu penses tester cette version gratuite ?\n\nSources : Rock Paper Shotgun, GamesRadar, PC Gamer\n\n#checkpointfr #jeuxvideo #gaming #Marathon #Bungie #FPS #PC #PlayStation #Xbox #Shooter",
+    "sources": [
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/marathons-getting-a-free-starter-edition-next-year-as-bungie-continue-trying-to-make-it-easier-to-get-your-mates-into-running"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/fps/as-bungie-tries-to-get-marathon-back-on-track-the-fps-is-getting-a-free-starter-edition/"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/fps/marathon-is-getting-a-free-starter-edition-in-early-2027/"
+      }
+    ],
+    "score_tri": 2.03,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-17T19:33:38+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.8,
+    "voix_off": true,
+    "video": "data/videos/d2daae9a05de.mp4",
+    "telegram": {
+      "message_id": 867,
+      "envoye_le": "2026-12-17T19:43:26+00:00"
+    }
+  },
+  {
+    "sujet_id": "35859ae8bfab",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Keanu Reeves revient dans l'univers de Cyberpunk 2077",
+    "sous_titre": "L'acteur reprend Johnny Silverhand dans une nouvelle série Netflix pour 2027",
+    "points": [
+      {
+        "titre": "Une anthologie en 8 épisodes",
+        "texte": "Cyberpunk: Night City Stories arrive en 2027 sur Netflix. Cette série comptera huit histoires indépendantes chapeautées par Bartosz Sztybor, déjà aux commandes d'Edgerunners."
+      },
+      {
+        "titre": "Un épisode centré sur Johnny",
+        "texte": "Keanu Reeves prête à nouveau sa voix à Johnny Silverhand dans l'épisode The Pen and the Sword, qui explorera le passé plus jeune du rocker rebelle avant le jeu."
+      },
+      {
+        "titre": "Un retour très attendu",
+        "texte": "L'acteur promet une écriture et une animation exceptionnelles, saluant le talent du studio CD Projekt Red tout en refusant le fan service facile."
+      }
+    ],
+    "a_retenir": "Johnny Silverhand revient en force sur Netflix en 2027 dans une toute nouvelle série animée",
+    "voix": {
+      "couverture": "Keanu Reeves reprend enfin son rôle culte de Johnny Silverhand dans une nouvelle série.",
+      "points": [
+        "Cyberpunk: Night City Stories sortira en deux mille vingt-sept sur Netflix avec huit épisodes inédits.",
+        "L'acteur incarnera Johnny dans un épisode centré sur son passé, avant les événements du jeu.",
+        "Keanu Reeves vante déjà l'écriture et promet un résultat bluffant signé CD Projekt Red."
+      ],
+      "retenir": "Le retour de Johnny Silverhand s'annonce explosif sur Netflix en deux mille vingt-sept."
+    },
+    "prononciation": {
+      "Keanu Reeves": "Kianou Rivze",
+      "Johnny Silverhand": "Djoni Silveurhande",
+      "Night City Stories": "Naïte Siti Storiz",
+      "Johnny": "Djoni"
+    },
+    "legende": "Johnny Silverhand n'en a pas fini avec Night City !\n\nAnnoncée officiellement, la série Cyberpunk: Night City Stories débarquera sur Netflix en 2027. Au programme : huit épisodes anthologiques créés par Bartosz Sztybor, l'esprit derrière Edgerunners.\n\nKeanu Reeves reprendra son rôle dans un épisode spécial intitulé The Pen and the Sword, centré sur une période plus brute de la vie du célèbre rocker.\n\nEt toi, tu as hâte de retrouver Keanu Reeves dans cet univers ?\n\nSources : Polygon, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #cyberpunk2077 #cdprojektred #nightcitystories #edgerunners #johnnysilverhand #keanureeves #netflix",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/keanu-reeves-cybperunk-night-city-stories-johnny-silverhand-return/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/animation-shows/keanu-reeves-has-seen-johnny-silverhands-return-in-cyberpunk-night-city-stories-and-thinks-cd-projekt-red-has-struck-gold-again-i-know-that-they-care/"
+      }
+    ],
+    "score_tri": 1.77,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-17T19:33:38+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.6,
+    "voix_off": true,
+    "video": "data/videos/35859ae8bfab.mp4",
+    "telegram": {
+      "message_id": 869,
+      "envoye_le": "2026-12-17T19:43:30+00:00"
+    }
+  }
+]
