@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "8912f16b35db",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Une seconde date au Stade de France pour Clair Obscur Expedition 33",
@@ -68,7 +68,7 @@
   },
   {
     "sujet_id": "10ac98b2ac32",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "La suite de Clair Obscur déjà teasée",
@@ -126,7 +126,7 @@
   },
   {
     "sujet_id": "23704f423e72",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le créateur de Myst prend sa retraite",
