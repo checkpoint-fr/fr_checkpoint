@@ -1,0 +1,187 @@
+[
+  {
+    "sujet_id": "8912f16b35db",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Une seconde date au Stade de France pour Clair Obscur Expedition 33",
+    "sous_titre": "Le concert affiche complet en moins de deux jours, Sandfall réagit",
+    "points": [
+      {
+        "titre": "Un carton plein historique",
+        "texte": "Les 80 000 places du concert prévu le 29 juillet 2028 se sont écoulées en moins de quarante-huit heures."
+      },
+      {
+        "titre": "Une nouvelle date ajoutée",
+        "texte": "Le studio Sandfall Interactive annonce une seconde représentation au Stade de France pour le 28 juillet 2028."
+      },
+      {
+        "titre": "Des surprises au programme",
+        "texte": "Les créateurs promettent des surprises pour tout le monde lors de cet événement décrit comme le plus grand concert de jeux vidéo."
+      }
+    ],
+    "a_retenir": "Rendez-vous les 28 et 29 juillet 2028 pour vivre ce concert symphonique XXL.",
+    "voix": {
+      "couverture": "Une seconde date au Stade de France pour Clair Obscur Expedition 33",
+      "points": [
+        "Les quatre-vingt mille places de la première date ont trouvé preneur en moins de deux jours.",
+        "Le studio ajoute une nouvelle représentation le vingt-huit juillet deux mille vingt-huit.",
+        "Des surprises sont promises pour ce concert symphonique historique."
+      ],
+      "retenir": "C'est le moment de choper ta place pour cet événement hors norme."
+    },
+    "prononciation": {
+      "Clair Obscur Expedition 33": "Klair Obscur Expedition trente-trois",
+      "A Painted Symphony": "E Péntid Simfonie"
+    },
+    "legende": "Le succès ne s'arrête plus pour le jeu de Sandfall Interactive ! Après avoir écoulé toutes les places de son concert au Stade de France en un temps record, le studio français vient d'officialiser une seconde date pour ne laisser personne sur le carreau.\n\nIntitulé A Painted Symphony, cet événement promet d'être monumental avec l'Orchestre Curieux, le compositeur Lorien Testard et la chanteuse Alice Duport-Percier réunis dans l'enceinte mythique de Saint-Denis.\n\nLes billets sont d'ores et déjà en vente, avec des tarifs oscillant entre soixante-treize et cent quatre-vingt-trois euros pour les places encore disponibles, les tickets à trente-trois euros étant déjà partis.\n\nEt toi, tu seras au rendez-vous en juillet 2028 ?\n\nSources : Gameblog, Journal du Geek, Gamekult, ActuGaming\n\n#checkpointfr #jeuxvideo #gaming #ClairObscurExpedition33 #SandfallInteractive #StadedeFrance #RPG #Concert #Musique",
+    "sources": [
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/clair-obscur-expedition-33-concert-a-painted-symphony-nouvelle-date-728948?utm_source=RSS"
+      },
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/18/clair-obscur-expedition-33-bonne-nouvelle-si-vous-avez-rate-le-concert-au-stade-de-france/"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/la-tournee-clair-obscur-expedition-33-prevoit-deja-une-seconde-date-au-stade-de-france-3050873581.html"
+      },
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/avec-son-dernier-concert-clair-obscur-expedition-33-naura-eu-besoin-que-de-deux-jours-pour-remplir-le-stade-de-france-843227/"
+      }
+    ],
+    "score_tri": 3.03,
+    "creneau": "actu",
+    "redige_le": "2026-12-18T13:56:50+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.2,
+    "voix_off": true,
+    "video": "data/videos/8912f16b35db.mp4",
+    "telegram": {
+      "message_id": 875,
+      "envoye_le": "2026-12-18T14:03:29+00:00"
+    }
+  },
+  {
+    "sujet_id": "10ac98b2ac32",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "La suite de Clair Obscur déjà teasée",
+    "sous_titre": "Les fans traquent le moindre indice sur le prochain projet de Sandfall Interactive",
+    "points": [
+      {
+        "titre": "Une anthologie en vue",
+        "texte": "Le réalisateur Guillaume Broche a précisé que Clair Obscur est le nom de la franchise globale. Expedition 33 ne représente ainsi qu'un récit parmi d'autres."
+      },
+      {
+        "titre": "Au-delà de la toile",
+        "texte": "L'intrigue pourrait quitter l'univers peint pour explorer le monde réel. Les joueurs s'attendent à un focus sur la guerre entre les Peintres et les Écrivains."
+      },
+      {
+        "titre": "Un indice dissimulé",
+        "texte": "Dans la bande-annonce de la tournée de concerts, des fans ont repéré une lune blanche qui devient furtivement rouge avec un visage sur une seule image."
+      }
+    ],
+    "a_retenir": "Sandfall Interactive prépare l'avenir de sa saga sans se limiter aux héros d'Expedition 33",
+    "voix": {
+      "couverture": "La suite du phénomène Clair Obscur commence déjà à se dévoiler en douce.",
+      "points": [
+        "Le réalisateur a prévenu que Clair Obscur est une franchise et qu'Expedition 33 n'est qu'un chapitre.",
+        "Le prochain épisode pourrait se passer hors du tableau et raconter la guerre contre les Écrivains.",
+        "Un internaute a même repéré une lune rouge cachée sur une seule image du dernier teaser."
+      ],
+      "retenir": "Sandfall Interactive semble prêt à étendre son univers bien au-delà de sa première aventure."
+    },
+    "prononciation": {
+      "Sandfall Interactive": "Sande-foll Ineteur-activve"
+    },
+    "legende": "Tu penses déjà à l'après Clair Obscur: Expedition 33 ? Les fans mènent l'enquête.\n\nLe réalisateur Guillaume Broche l'a déjà confirmé : Clair Obscur est le nom de la franchise entière, pas d'un jeu unique. Le studio pourrait donc opter pour une anthologie et explorer d'autres toiles ou même le monde réel, marqué par la rivalité sanglante entre les Peintres et les Écrivains.\n\nPour couronner le tout, une étrange lune rouge avec un visage a été repérée pendant une seule image dans le dernier teaser du concert. Le studio commence déjà à semer ses petits cailloux.\n\nTu aimerais une suite directe ou une histoire totalement neuve ?\n\nSources : Polygon, JV\n\n#checkpointfr #jeuxvideo #gaming #ClairObscur #Expedition33 #SandfallInteractive #RPG #TheGameAwards #PlayStation5 #XboxSeriesX #PCGaming",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/clair-obscur-expedition-33-sequel-fan-theories-everything-we-know-sandfall-next-game/"
+      },
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2120884/la-suite-de-clair-obscur-le-studio-commence-a-semer-des-indices.htm"
+      }
+    ],
+    "score_tri": 2.23,
+    "creneau": "actu",
+    "redige_le": "2026-12-18T13:56:50+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.3,
+    "voix_off": true,
+    "video": "data/videos/10ac98b2ac32.mp4",
+    "telegram": {
+      "message_id": 877,
+      "envoye_le": "2026-12-18T14:03:32+00:00"
+    }
+  },
+  {
+    "sujet_id": "23704f423e72",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le créateur de Myst prend sa retraite",
+    "sous_titre": "Rand Miller quitte la tête du studio Cyan après près de quarante ans de carrière",
+    "points": [
+      {
+        "titre": "Départ officiel le 1er janvier",
+        "texte": "Rand Miller, cofondateur de Cyan et cocréateur de Myst et Riven, prend sa retraite à l'aube de ses 68 ans."
+      },
+      {
+        "titre": "Une transition en interne",
+        "texte": "Hannah Gamiel devient la nouvelle PDG du studio, tandis qu'Eric A. Anderson est promu directeur de la création."
+      },
+      {
+        "titre": "Un monument du jeu vidéo",
+        "texte": "Fondé en 1987, Cyan a marqué l'histoire du PC avec Myst en 1993, qui cumule avec Riven plus de 15 millions de ventes."
+      }
+    ],
+    "a_retenir": "Une page historique se tourne pour Cyan Worlds, qui confie son avenir à ses piliers internes.",
+    "voix": {
+      "couverture": "Une figure historique du jeu vidéo sur PC tire officiellement sa révérence.",
+      "points": [
+        "Rand Miller, le cocréateur des cultissimes Myst et Riven, prend sa retraite le premier janvier.",
+        "C'est Hannah Gamiel qui devient PDG de Cyan Worlds, pour préserver l'esprit d'origine du studio.",
+        "Sorti en 1993, le premier Myst est resté le jeu le plus vendu sur PC pendant neuf ans."
+      ],
+      "retenir": "Un géant de l'aventure sur PC passe le relais à la relève."
+    },
+    "prononciation": {
+      "Rand Miller": "Rande Mileur",
+      "Hannah Gamiel": "Anna Gamièle",
+      "Cyan Worlds": "Saïane Weurldz"
+    },
+    "legende": "Une véritable légende du jeu d'aventure tire sa révérence. Rand Miller, cocréateur de Myst et de Riven, prend officiellement sa retraite le 1er janvier, après près de 40 ans passés à diriger Cyan Worlds.\n\nPour lui succéder, pas question d'aller chercher un profil extérieur : c'est Hannah Gamiel qui devient PDG, épaulée par Eric A. Anderson à la création. Le duo gérait déjà le quotidien de l'équipe depuis 2019.\n\nMiller ne disparaît pas totalement pour autant et a promis de signer des milliers de livres pour les fans. As-tu déjà exploré l'univers fascinant de Myst ?\n\nSources : PC Gamer, Gamekult\n\n#checkpointfr #jeuxvideo #gaming #Myst #Riven #CyanWorlds #RandMiller #JeuxPC #PointAndClick #PuzzleGame",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/gaming-industry/rand-miller-creator-of-myst-is-retiring-from-cyan-worlds/"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/40-ans-plus-tard-rand-miller-prend-sa-retraite-et-confie-l-avenir-du-studio-de-myst-et-riven-a-ses-successeurs-3050873572.html"
+      }
+    ],
+    "score_tri": 2.18,
+    "creneau": "actu",
+    "redige_le": "2026-12-18T13:56:50+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 33.3,
+    "voix_off": true,
+    "video": "data/videos/23704f423e72.mp4",
+    "telegram": {
+      "message_id": 879,
+      "envoye_le": "2026-12-18T14:03:34+00:00"
+    }
+  }
+]
