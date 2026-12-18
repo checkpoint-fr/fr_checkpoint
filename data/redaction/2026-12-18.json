@@ -186,7 +186,7 @@
   },
   {
     "sujet_id": "8e0c61a278df",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "PlayStation met en avant GTA VI",
@@ -238,7 +238,7 @@
   },
   {
     "sujet_id": "8d55263922ee",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Un glitch permet de ranger un tank dans ton garage sur GTA VI",
@@ -294,7 +294,7 @@
   },
   {
     "sujet_id": "c9ea1c7e1040",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Le secret du phare hanté et du bateau fantôme dans GTA VI",
