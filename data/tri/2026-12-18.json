@@ -182,5 +182,374 @@
     ],
     "propose_le": "2026-12-18T13:56:50+00:00",
     "creneau": "actu"
+  },
+  {
+    "signature": [
+      "6",
+      "asked",
+      "chance",
+      "featured",
+      "gta",
+      "jason",
+      "lucia",
+      "portraits",
+      "psblog",
+      "psshare",
+      "share",
+      "using"
+    ],
+    "titre": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+    "score": 2.37,
+    "nb_sources": 1,
+    "sources": [
+      "PlayStation Blog"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-18T18:00:35+00:00",
+    "mots_cles": [
+      "psshare",
+      "using",
+      "asked",
+      "share",
+      "chance",
+      "psblog",
+      "lucia",
+      "featured"
+    ],
+    "articles": [
+      {
+        "source": "PlayStation Blog",
+        "type": "officiel",
+        "langue": "en",
+        "titre": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+        "lien": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/",
+        "resume": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: BelieveInFate shared Jason and Lucia taking in a Leonida sunset NicoIsHereDude shared Jason and Lucia dancing in the club PhotoModeColin shared Lucia and Jason […]",
+        "publie_le": "2026-12-18T18:00:35+00:00"
+      }
+    ],
+    "propose_le": "2026-12-18T18:58:09+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "exploit",
+      "gta",
+      "lets",
+      "register",
+      "vehicle"
+    ],
+    "titre": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
+    "score": 1.78,
+    "nb_sources": 2,
+    "sources": [
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-18T16:58:50+00:00",
+    "mots_cles": [
+      "lets",
+      "exploit",
+      "register",
+      "vehicle",
+      "6",
+      "gta"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 Exploit Lets Players Register Tanks, Boats, and More",
+        "lien": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/",
+        "resume": "GTA 6 players have found an exploit that lets you register almost any vehicle, including tanks and boats.",
+        "publie_le": "2026-12-18T16:58:50+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restricted Vehicle of Your Choice",
+        "lien": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit",
+        "resume": "GTA 6 accidentally gives players a brief window to register any vehicle they want, even a tank.",
+        "publie_le": "2026-12-18T09:17:05+00:00"
+      }
+    ],
+    "propose_le": "2026-12-18T18:58:09+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "6",
+      "arme",
+      "bateau",
+      "comment",
+      "couteau",
+      "easter",
+      "egg",
+      "fantome",
+      "gta",
+      "hante",
+      "legendaire",
+      "mystere",
+      "obtenir",
+      "permet",
+      "phare",
+      "quoi",
+      "repartir",
+      "resoudre"
+    ],
+    "titre": "GTA 6 – C’est quoi le mystère du phare hanté et du bateau fantôme qui permet d’obtenir une arme légendaire ?",
+    "score": 0.95,
+    "nb_sources": 1,
+    "sources": [
+      "Journal du Geek"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-18T18:03:43+00:00",
+    "mots_cles": [
+      "egg",
+      "permet",
+      "comment",
+      "bateau",
+      "obtenir",
+      "legendaire",
+      "repartir",
+      "phare"
+    ],
+    "articles": [
+      {
+        "source": "Journal du Geek",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "GTA 6 – C’est quoi le mystère du phare hanté et du bateau fantôme qui permet d’obtenir une arme légendaire ?",
+        "lien": "https://www.journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-du-phare-hante-et-du-bateau-fantome-qui-permet-dobtenir-une-arme-legendaire/",
+        "resume": "Voici comment résoudre l'easter egg du phare hanté et du bateau fantôme pour repartir avec un couteau légendaire dans GTA 6 !",
+        "publie_le": "2026-12-18T18:03:43+00:00"
+      }
+    ],
+    "propose_le": "2026-12-18T18:58:09+00:00",
+    "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "007",
+      "amazon",
+      "interactive",
+      "light",
+      "sequel",
+      "works"
+    ],
+    "titre": "A First Light sequel is in the works, and IO Interactive is making it",
+    "score": 4.06,
+    "nb_sources": 5,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "IGN",
+      "PC Gamer",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-18T15:34:33+00:00",
+    "mots_cles": [
+      "amazon",
+      "works",
+      "sequel",
+      "007",
+      "light",
+      "interactive"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "A First Light sequel is in the works, and IO Interactive is making it",
+        "lien": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
+        "resume": "Announcement arrives after speculation that Amazon might take over the series.",
+        "publie_le": "2026-12-18T15:34:33+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "007 First Light sequel confirmed with developer IOI to stay on, as Amazon praises studio as \"an outstanding partner\"",
+        "lien": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer",
+        "resume": "007 First Light is officially getting a sequel, with Hitman developer IO Interactive kept on board by James Bond license holder Amazon MGM Studios. Read more",
+        "publie_le": "2026-12-18T15:03:10+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "007 First Light sequel in works at IO Interactive: \"Players have embraced the game’s James Bond\"",
+        "lien": "https://www.gamesradar.com/games/action/007-first-light-sequel-in-development-at-io-interactive-players-have-embraced-the-games-james-bond-in-a-way-that-has-truly-overwhelmed-us/",
+        "resume": "Hitman studio says more James Bond is on the way",
+        "publie_le": "2026-12-18T14:23:35+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "007 First Light is officially getting a sequel",
+        "lien": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/",
+        "resume": "IO Interactive and Amazon MGM confirm 007 First Light 2 is in development",
+        "publie_le": "2026-12-18T14:20:15+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "007: First Light Sequel in the Works, Will Build on Original Story of First Game",
+        "lien": "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game",
+        "resume": "IO Interactive’s 007: First Light has officially been greenlit for a sequel that will build upon the original story of the first game.",
+        "publie_le": "2026-12-18T14:00:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-18T19:09:57+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "crossover",
+      "epic",
+      "fortnite",
+      "messed",
+      "palworld",
+      "something",
+      "store"
+    ],
+    "titre": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+    "score": 2.83,
+    "nb_sources": 3,
+    "sources": [
+      "GamesRadar",
+      "PC Gamer",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-18T18:10:17+00:00",
+    "mots_cles": [
+      "messed",
+      "fortnite",
+      "palworld",
+      "crossover",
+      "something",
+      "store",
+      "epic"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+        "lien": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
+        "resume": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
+        "publie_le": "2026-12-18T18:10:17+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Epic admits \"we messed something up\" as Palworld is pulled from store, canceling Fortnite crossover",
+        "lien": "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/",
+        "resume": "\"Palworld will return to the Epic Games Store soon,\" however",
+        "publie_le": "2026-12-18T11:20:34+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Palworld Has Been Indefinitely Removed from the Epic Games Store Ahead of Fortnite Collab",
+        "lien": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
+        "resume": "Just a few hours before the Palworld x Fortnite collab was supposed to drop, the game was removed from the Epic Games Store, seemingly out of nowhere.",
+        "publie_le": "2026-12-18T10:44:06+00:00"
+      }
+    ],
+    "propose_le": "2026-12-18T19:09:57+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "aggressively",
+      "ceo",
+      "generational",
+      "memory",
+      "need",
+      "ps6",
+      "push",
+      "really",
+      "rush",
+      "says",
+      "sony",
+      "transition",
+      "well"
+    ],
+    "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+    "score": 2.79,
+    "nb_sources": 3,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-18T17:55:10+00:00",
+    "mots_cles": [
+      "transition",
+      "rush",
+      "memory",
+      "aggressively",
+      "generational",
+      "push",
+      "really",
+      "need"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "PlayStation's in no rush to release a PS6 and \"push a generational transition aggressively\" as PS5 sales remain strong, Sony CEO says",
+        "lien": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong",
+        "resume": "Memory prices are so uncertain and the PS5 is doing so well, Sony doesn't really feel the need to rush into the next generation of PlayStation consoles. Read more",
+        "publie_le": "2026-12-18T17:55:10+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Sony president and CEO says there’s no need to aggressively push PS6 yet, as memory shortages continue to raise costs",
+        "lien": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/",
+        "resume": "\"We’d like to take players’ feedback into account as we consider what to do\"",
+        "publie_le": "2026-12-18T09:55:17+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Sony CEO says there's no rush on PS6 because PS5 is selling \"very well\" despite \"price increases\"",
+        "lien": "https://www.gamesradar.com/games/sony-ceo-says-theres-no-rush-on-ps6-because-ps5-is-selling-very-well-despite-price-increases/",
+        "resume": "\"We're not in a situation where we really need to push a generational transition\"",
+        "publie_le": "2026-12-17T19:37:35+00:00"
+      }
+    ],
+    "propose_le": "2026-12-18T19:09:57+00:00",
+    "creneau": "actu_soir"
   }
 ]

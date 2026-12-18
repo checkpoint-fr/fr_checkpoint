@@ -183,5 +183,359 @@
       "message_id": 879,
       "envoye_le": "2026-12-18T14:03:34+00:00"
     }
+  },
+  {
+    "sujet_id": "8e0c61a278df",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "PlayStation met en avant GTA VI",
+    "sous_titre": "Découvre les superbes images de Jason et Lucia partagées par la communauté.",
+    "points": [
+      {
+        "titre": "Le choix de la communauté",
+        "texte": "PlayStation a mis à l'honneur des portraits virtuels de Jason et Lucia créés par les joueurs."
+      },
+      {
+        "titre": "Des décors variés",
+        "texte": "Les fans ont capturé des couchers de soleil à Leonida, des scènes de danse ou encore des duos masqués."
+      },
+      {
+        "titre": "Le prochain thème",
+        "texte": "Le prochain concours invite à partager la meilleure capture de l'année 2026 avant le 6 janvier 2027."
+      }
+    ],
+    "a_retenir": "La communauté célèbre déjà GTA VI à travers de superbes photos en jeu.",
+    "voix": {
+      "couverture": "PlayStation met déjà en avant GTA VI avec les superbes images de la communauté.",
+      "points": [
+        "Le constructeur a sélectionné des portraits virtuels de Jason et Lucia.",
+        "Les joueurs partagent des couchers de soleil à Leonida et des scènes de club.",
+        "Le prochain défi invite à partager tes meilleurs clichés de deux mille vingt-six."
+      ],
+      "retenir": "La hype autour de GTA VI continue de grandir grâce aux joueurs."
+    },
+    "prononciation": {},
+    "legende": "PlayStation célèbre déjà GTA VI à travers sa sélection hebdomadaire. La communauté a partagé de superbes portraits de Jason et Lucia dans des décors variés, entre paysages de Leonida et scènes nocturnes. Si tu veux participer, le prochain thème met à l'honneur tes meilleurs souvenirs de l'année 2026. Et toi, tu as déjà repéré tes décors préférés pour tes futurs screenshots ?\n\nSources : PlayStation Blog\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #PlayStation #JasonEtLucia #Leonida #PhotoMode #PS5",
+    "sources": [
+      {
+        "nom": "PlayStation Blog",
+        "lien": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia/"
+      }
+    ],
+    "score_tri": 2.37,
+    "creneau": "gta6",
+    "redige_le": "2026-12-18T18:58:09+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.8,
+    "voix_off": true,
+    "video": "data/videos/8e0c61a278df.mp4",
+    "telegram": {
+      "message_id": 885,
+      "envoye_le": "2026-12-18T19:09:47+00:00"
+    }
+  },
+  {
+    "sujet_id": "8d55263922ee",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Un glitch permet de ranger un tank dans ton garage sur GTA VI",
+    "sous_titre": "Des joueurs ont découvert une faille pour enregistrer n'importe quel véhicule",
+    "points": [
+      {
+        "titre": "Une faille repérée par les joueurs",
+        "texte": "Des clips montrent qu'il est possible de stocker des véhicules normalement interdits de garage, comme des tanks ou des bateaux."
+      },
+      {
+        "titre": "Comment réussir la manipulation",
+        "texte": "Il faut être au chapitre deux avant de finir la première quête du mécanicien Moses et bloquer la porte du garage avec des pneus."
+      },
+      {
+        "titre": "Une seule tentative possible",
+        "texte": "Cette astuce ne fonctionne qu'une seule fois par partie, il faut donc bien choisir le véhicule interdit que tu veux garder."
+      }
+    ],
+    "a_retenir": "Un bug unique qui demande de la précision pour garer un tank dans GTA VI.",
+    "voix": {
+      "couverture": "Tu veux garer un tank dans ton garage sur GTA VI ? C'est possible.",
+      "points": [
+        "Des joueurs ont trouvé un moyen de stocker des véhicules normalement interdits.",
+        "Il faut se rendre au chapitre deux et bloquer une porte de garage avec des pneus.",
+        "La manipulation ne fonctionne qu'une seule fois par partie, choisis bien."
+      ],
+      "retenir": "Une astuce originale pour faire le chaos en ville."
+    },
+    "prononciation": {},
+    "legende": "Tu rêvais de sortir un tank en plein monde ouvert dans GTA VI ? C'est désormais possible grâce à une faille repérée par la communauté. En profitant d'une mission du chapitre deux avec le mécanicien Moses et en bloquant astucieusement une porte de garage avec des pneus, tu peux enregistrer des véhicules normalement bannis. Attention tout de même, la manipulation demande de la précision et ne fonctionne qu'une seule fois par partie. Si tu rates ton coup, il faudra se rabattre sur les codes de triche traditionnels bien plus ardus à débloquer.\n\nEt toi, tu choisirais quel véhicule pour ton unique essai ?\n\nSources : Polygon, IGN\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #PlayStation #Xbox #Actualite #Astuce",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-hidden-exploit-register-tanks-boats/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/gta-6-how-to-register-a-tank-forbidden-vehicles-exploit"
+      }
+    ],
+    "score_tri": 1.78,
+    "creneau": "gta6",
+    "redige_le": "2026-12-18T18:58:09+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.4,
+    "voix_off": true,
+    "video": "data/videos/8d55263922ee.mp4",
+    "telegram": {
+      "message_id": 887,
+      "envoye_le": "2026-12-18T19:09:49+00:00"
+    }
+  },
+  {
+    "sujet_id": "c9ea1c7e1040",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Le secret du phare hanté et du bateau fantôme dans GTA VI",
+    "sous_titre": "Découvre comment résoudre cet easter egg et obtenir une arme légendaire",
+    "points": [
+      {
+        "titre": "Le rendez-vous au phare",
+        "texte": "Rends-toi au phare de l'île à l'ouest de Millot à partir de vingt-deux heures pour assister à une dispute entre deux fantômes."
+      },
+      {
+        "titre": "L'enquête dans les ruines",
+        "texte": "Ramasse la photo près des escaliers, puis va dans les ruines voisines pour lire un livre tombé de la cheminée."
+      },
+      {
+        "titre": "La chasse au trésor en mer",
+        "texte": "Prends un bateau et ton équipement de plongée, puis fonce à l'est du phare pour trouver le couteau maudit."
+      }
+    ],
+    "a_retenir": "Un mystère paranormal qui demande de la bravoure et de l'exploration pour décrocher ce couteau légendaire.",
+    "voix": {
+      "couverture": "Découvre le secret du phare hanté et du bateau fantôme dans GTA VI.",
+      "points": [
+        "Rends toi au phare de l'île à l'ouest de Millot à partir de vingt-deux heures.",
+        "Récupère la photo et lis le livre tombé de la cheminée dans les ruines.",
+        "Équipe toi d'un masque de plongée et fonce à l'est pour dénicher le couteau maudit."
+      ],
+      "retenir": "Un mystère paranormal parfait pour pimenter tes sessions de jeu."
+    },
+    "prononciation": {},
+    "legende": "Tu cherches un peu de frisson dans GTA VI ? Un easter egg bien caché te propose de chasser les fantômes et de récupérer une arme légendaire. Entre un phare hanté, un livre mystérieux et une épave sous-marine, tu as de quoi t'occuper.\n\nCe secret demande un peu de préparation, notamment un passage par la case plongée pour dénicher le fameux couteau maudit au fond de l'eau. Une belle référence aux mystères cultes de la série.\n\nEt toi, tu as déjà trouvé ce secret sur GTA VI ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #EasterEgg #PlayStation #Xbox #GamingActu",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/18/gta-6-cest-quoi-le-mystere-du-phare-hante-et-du-bateau-fantome-qui-permet-dobtenir-une-arme-legendaire/"
+      }
+    ],
+    "score_tri": 0.95,
+    "creneau": "gta6",
+    "redige_le": "2026-12-18T18:58:09+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.8,
+    "voix_off": true,
+    "video": "data/videos/c9ea1c7e1040.mp4",
+    "telegram": {
+      "message_id": 889,
+      "envoye_le": "2026-12-18T19:09:50+00:00"
+    }
+  },
+  {
+    "sujet_id": "212ec8cd9f78",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "007 First Light : la suite est déjà confirmée",
+    "sous_titre": "Fort de 5 millions de ventes, James Bond restera entre les mains des créateurs de Hitman.",
+    "points": [
+      {
+        "titre": "IO Interactive garde la main",
+        "texte": "Malgré les craintes d'une reprise en interne par Amazon, le studio danois conserve les rênes pour développer ce deuxième volet."
+      },
+      {
+        "titre": "5 millions de copies écoulées",
+        "texte": "Le premier opus a franchi ce cap symbolique au 15 décembre, dépassant largement les prévisions financières initiales."
+      },
+      {
+        "titre": "Patrick Gibson rempile en 007",
+        "texte": "L'acteur prêtera de nouveau ses traits au célèbre agent secret dans une aventure promise comme plus ambitieuse."
+      }
+    ],
+    "a_retenir": "Le studio de Hitman continue de bâtir sa propre vision de James Bond aux côtés d'Amazon MGM.",
+    "voix": {
+      "couverture": "Excellente nouvelle : James Bond aura bien droit à une suite sur consoles.",
+      "points": [
+        "Malgré les rumeurs d'une reprise par Amazon, IO Interactive garde les commandes du projet.",
+        "Le premier épisode a été un vrai carton avec plus de cinq millions de ventes.",
+        "L'acteur Patrick Gibson reprendra son rôle dans une aventure encore plus spectaculaire."
+      ],
+      "retenir": "Les créateurs de Hitman continuent de façonner leur propre univers pour 007."
+    },
+    "prononciation": {
+      "Patrick Gibson": "Patrik Guibsonne"
+    },
+    "legende": "James Bond a encore de l'avenir manette en main ! 🍸\n\nAprès le succès de 007 First Light, qui vient de franchir la barre des 5 millions d'exemplaires vendus, IO Interactive et Amazon MGM Studios viennent d'officialiser sa suite.\n\nUne vraie délivrance pour les fans : des déclarations d'Amazon laissaient craindre que la franchise soit récupérée en interne. Le studio danois poursuivra bien sa propre vision de l'espion britannique, avec le retour de Patrick Gibson dans le rôle principal.\n\nTu avais aimé le premier épisode ?\n\nSources : PC Gamer, Eurogamer, GamesRadar, VGC, IGN\n\n#checkpointfr #jeuxvideo #gaming #007FirstLight #JamesBond #IOInteractive #Hitman #AmazonMGM #ActionAventure #PlayStation5 #XboxSeries",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/007-first-light-sequel-confirmed-ioi-developer"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/action/007-first-light-sequel-in-development-at-io-interactive-players-have-embraced-the-games-james-bond-in-a-way-that-has-truly-overwhelmed-us/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/007-first-light-is-officially-getting-a-sequel/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/007-first-light-sequel-in-the-works-will-build-on-original-story-of-first-game"
+      }
+    ],
+    "score_tri": 4.06,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-18T19:09:57+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.3,
+    "voix_off": true,
+    "video": "data/videos/212ec8cd9f78.mp4",
+    "telegram": {
+      "message_id": 894,
+      "envoye_le": "2026-12-18T19:21:38+00:00"
+    }
+  },
+  {
+    "sujet_id": "20c1e9a67229",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Palworld retiré de l'Epic Games Store",
+    "sous_titre": "Trois jours après son lancement, le jeu disparaît et le crossover avec Fortnite est annulé.",
+    "points": [
+      {
+        "titre": "Un retrait soudain",
+        "texte": "Palworld venait d'arriver le quinze décembre sur la boutique, mais il a été retiré en urgence par Epic Games."
+      },
+      {
+        "titre": "Crossover annulé",
+        "texte": "La collaboration prévue avec Fortnite et l'obtention de la tenue Depresso sont annulées de façon imprévue."
+      },
+      {
+        "titre": "Remboursement et gratuité",
+        "texte": "Les joueurs ayant acheté le jeu seront remboursés et le recevront gratuitement à son retour sur la boutique."
+      }
+    ],
+    "a_retenir": "Le jeu reviendra bientôt sur la boutique, mais les raisons de ce retrait restent pour l'instant un mystère.",
+    "voix": {
+      "couverture": "Coup de théâtre pour Palworld, retiré de la boutique Epic Games trois jours après sa sortie !",
+      "points": [
+        "Le jeu a disparu subitement de la plateforme sans explications précises de la part de l'entreprise.",
+        "Le crossover très attendu avec Fortnite et ses récompenses exclusives sont donc annulés.",
+        "Les acheteurs vont être remboursés et recevront même le jeu gratuitement à son retour."
+      ],
+      "retenir": "Le jeu fera son retour prochainement sur la boutique."
+    },
+    "prononciation": {
+      "Palworld": " Pal-oueurld",
+      "Fortnite": " Fort-naïte",
+      "Depresso": " Dépresso"
+    },
+    "legende": "Coup de théâtre pour Palworld ! Trois jours seulement après son arrivée sur la boutique Epic Games et juste avant le lancement de la collaboration avec Fortnite, le jeu a été retiré de la plateforme. La raison exacte de ce problème n'a pas été précisée par l'entreprise.\n\nHeureusement, une bonne nouvelle accompagne ce couac : si tu avais acheté le jeu, tu seras remboursé et tu pourras le garder gratuitement dans ta bibliothèque dès son retour.\n\nEt toi, tu attendais ce crossover avec Fortnite ?\n\nSources : PC Gamer, GamesRadar, Polygon\n\n#checkpointfr #jeuxvideo #gaming #Palworld #EpicGamesStore #Fortnite #Pocketpair #EpicGames #Survie #JeuPC",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/fortnite/epic-admits-we-messed-something-up-as-palworld-is-pulled-from-store-3-days-after-launch-canceling-fortnite-crossover-last-minute-in-the-process/"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/"
+      }
+    ],
+    "score_tri": 2.83,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-18T19:09:57+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.5,
+    "voix_off": true,
+    "video": "data/videos/20c1e9a67229.mp4",
+    "telegram": {
+      "message_id": 896,
+      "envoye_le": "2026-12-18T19:21:40+00:00"
+    }
+  },
+  {
+    "sujet_id": "49cb9cb36db6",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Pas de PS6 en vue pour le moment",
+    "sous_titre": "Sony prend son temps et profite du succès monumental de la PS5",
+    "points": [
+      {
+        "titre": "Un succès malgré les hausses de prix",
+        "texte": "La PS5 a franchi le cap des cent millions d'unités vendues, et les joueurs continuent d'acheter malgré les augmentations tarifaires."
+      },
+      {
+        "titre": "La pénurie de composants pèse",
+        "texte": "Le boom des centres de données pour l'intelligence artificielle crée des tensions sur les prix des mémoires et des composants."
+      },
+      {
+        "titre": "Pas de précipitation pour la suite",
+        "texte": "Sony l'affirme clairement : l'entreprise ne ressent aucun besoin de brusquer la transition vers la génération suivante."
+      }
+    ],
+    "a_retenir": "Sony préfère consolider le succès actuel de sa console avant de penser à la suite.",
+    "voix": {
+      "couverture": "Sony ne se presse pas du tout pour sortir la PS6.",
+      "points": [
+        "La console dépasse les cent millions de ventes malgré les augmentations de prix.",
+        "Le marché subit des tensions sur les composants à cause de la forte demande en intelligence artificielle.",
+        "Sony estime qu'il n'est pas nécessaire de forcer le passage à la génération suivante."
+      ],
+      "retenir": "La marque préfère prolonger l'aventure de sa console actuelle."
+    },
+    "prononciation": {},
+    "legende": "La PS5 n'a pas dit son dernier mot ! Alors que la console traverse sa septième année sur le marché, Sony confirme ne pas vouloir se presser pour lancer une nouvelle machine. Entre le succès des ventes malgré les hausses de prix et les tensions sur les composants liées à l'intelligence artificielle, la marque préfère capitaliser sur sa communauté et les excellents chiffres actuels. Les projets pour la suite avancent, mais la transition générationnelle ne sera pas forcée. Et toi, tu esperes voir arriver la nouvelle console rapidement ?\n\nSources : Eurogamer, VGC, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #PlayStation #PS5 #Sony #Console #Actualite",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/playstation-no-rush-ps6-ps5-sales-strong"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/sony-president-and-ceo-says-theres-no-need-to-aggressively-push-ps6-yet-as-memory-shortages-continue-to-raise-costs/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/sony-ceo-says-theres-no-rush-on-ps6-because-ps5-is-selling-very-well-despite-price-increases/"
+      }
+    ],
+    "score_tri": 2.79,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-18T19:09:57+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.3,
+    "voix_off": true,
+    "video": "data/videos/49cb9cb36db6.mp4",
+    "telegram": {
+      "message_id": 898,
+      "envoye_le": "2026-12-18T19:21:41+00:00"
+    }
   }
 ]
