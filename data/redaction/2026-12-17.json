@@ -175,7 +175,7 @@
   },
   {
     "sujet_id": "ef7c1dcea81d",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un jeu gratuit de folie sur l'Epic Games Store",
@@ -239,7 +239,7 @@
   },
   {
     "sujet_id": "d2daae9a05de",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Marathon va lancer une version gratuite pour attirer les joueurs",
@@ -304,7 +304,7 @@
   },
   {
     "sujet_id": "35859ae8bfab",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Keanu Reeves revient dans l'univers de Cyberpunk 2077",
