@@ -186,7 +186,7 @@
   },
   {
     "sujet_id": "b814fcaccaee",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Choisir une date de sortie est devenu un enfer",
@@ -241,7 +241,7 @@
   },
   {
     "sujet_id": "c6f238c6b5d6",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "L'Atlantide cachée sous l'océan dans GTA VI ?",
@@ -295,7 +295,7 @@
   },
   {
     "sujet_id": "62e64335fb3b",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Affronter Satan en enfer dans GTA VI ?",
