@@ -1,0 +1,187 @@
+[
+  {
+    "signature": [
+      "free",
+      "party",
+      "poncle",
+      "surprise",
+      "survivors",
+      "vampire"
+    ],
+    "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+    "score": 4.39,
+    "nb_sources": 5,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "IGN",
+      "PC Gamer",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-19T11:00:27+00:00",
+    "mots_cles": [
+      "surprise",
+      "poncle",
+      "vampire",
+      "survivors",
+      "party",
+      "free"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+        "lien": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+        "resume": "Toss your friends in Vampire Party.",
+        "publie_le": "2026-12-19T11:00:27+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Vampire Survivors dev shadow drops an N64-style party game that's free through the weekend",
+        "lien": "https://www.gamesradar.com/games/fighting/vampire-survivors-dev-shadow-drops-an-n64-style-party-game-thats-free-through-the-weekend/",
+        "resume": "Vampire Party is an early holiday gift from Poncle",
+        "publie_le": "2026-12-18T22:00:24+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
+        "lien": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
+        "resume": "Right after Vampire Survivors developer Poncle just celebrated the game's 5-year anniversary, it has suddenly released Vampire Party on Steam, and it's free as long as you grab it before December 20.",
+        "publie_le": "2026-12-18T21:17:48+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Mario Party Meets Vampire Survivors in a Surprise Free Party Game",
+        "lien": "https://www.polygon.com/vampire-party-survivors-dev-poncle-free-game-steam/",
+        "resume": "Poncle has just surprise-dropped a free game on Steam, and fans only have a couple of days to claim it.",
+        "publie_le": "2026-12-18T18:52:05+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Happy Holidays - Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time",
+        "lien": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+        "resume": "Vampire Survivors and Vampire Crawlers developer poncle has rounded out its trilogy of vampire-less vampire games with a seemingly delightful Christmas treat: Vampire Party. Read more",
+        "publie_le": "2026-12-18T18:36:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-19T13:16:38+00:00",
+    "creneau": "actu"
+  },
+  {
+    "signature": [
+      "being",
+      "fallout",
+      "film",
+      "getting",
+      "halo",
+      "producers",
+      "turned",
+      "warcraft"
+    ],
+    "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+    "score": 1.97,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-19T13:02:40+00:00",
+    "mots_cles": [
+      "producers",
+      "fallout",
+      "turned",
+      "being",
+      "warcraft",
+      "halo",
+      "getting",
+      "film"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
+        "lien": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+        "resume": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance. Read more",
+        "publie_le": "2026-12-19T13:02:40+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Halo is being turned into a film, while Warcraft is getting a series from the Fallout producers",
+        "lien": "https://www.gamesradar.com/games/halo/xbox-and-skydance-sign-a-deal-to-finally-turn-halo-into-a-movie-and-warcraft-into-a-series-from-the-producers-of-the-fallout-show/",
+        "resume": "\"We're more than Blizzard games, we’re Blizzard Entertainment.\"",
+        "publie_le": "2026-12-19T12:10:05+00:00"
+      }
+    ],
+    "propose_le": "2026-12-19T13:16:38+00:00",
+    "creneau": "actu"
+  },
+  {
+    "signature": [
+      "halo",
+      "movie",
+      "show",
+      "skydance",
+      "warcraft"
+    ],
+    "titre": "Skydance gives the green light for a new live-action Halo movie and Warcraft television show",
+    "score": 1.92,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "IGN"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-19T12:33:13+00:00",
+    "mots_cles": [
+      "skydance",
+      "show",
+      "warcraft",
+      "halo",
+      "movie"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Skydance gives the green light for a new live-action Halo movie and Warcraft television show",
+        "lien": "https://www.gamesradar.com/entertainment/live-action-movies/skydance-gives-the-green-light-for-a-new-live-action-halo-movie-and-warcraft-television-show/",
+        "resume": "Master Chief is finally headed to the movies",
+        "publie_le": "2026-12-19T12:33:13+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance",
+        "lien": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+        "resume": "Xbox and Skydance are working together to make a Halo movie and Warcraft TV show.",
+        "publie_le": "2026-12-19T02:25:34+00:00"
+      }
+    ],
+    "propose_le": "2026-12-19T13:16:38+00:00",
+    "creneau": "actu"
+  }
+]
