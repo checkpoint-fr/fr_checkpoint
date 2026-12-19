@@ -183,5 +183,174 @@
     "creneau": "actu",
     "redige_le": "2026-12-19T13:16:39+00:00",
     "alertes": []
+  },
+  {
+    "sujet_id": "b814fcaccaee",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Choisir une date de sortie est devenu un enfer",
+    "sous_titre": "Face à GTA VI et à la saturation de Steam, les développeurs indépendants sont pris au piège",
+    "points": [
+      {
+        "titre": "L'effet de panique GTA VI",
+        "texte": "Pour éviter GTA VI, beaucoup d'éditeurs ont décalé leurs jeux en septembre ou en 2027, provoquant un embouteillage monstre face auquel personne n'est vraiment à l'abri."
+      },
+      {
+        "titre": "Une saturation historique",
+        "texte": "Avec plus de 20 000 jeux sortis sur Steam en 2025 et plus de 30 000 en 2026, la visibilité est devenue un véritable casse-tête pour les créateurs selon le studio Dlala."
+      },
+      {
+        "titre": "Le piège des reports",
+        "texte": "Fuir un monstre pour affronter tous les autres jeux au même moment ne garantit rien. Le patron de Dlala conseille désormais de tenir son calendrier plutôt que de paniquer."
+      }
+    ],
+    "a_retenir": "Il n'y a plus de créneau idéal face à des milliers de sorties chaque mois",
+    "voix": {
+      "couverture": "Choisir une date de sortie pour un jeu vidéo est devenu mission impossible.",
+      "points": [
+        "Pour fuir GTA VI, tout le monde s'est bousculé en septembre au lieu d'éviter la concurrence.",
+        "Avec trente mille sorties en un an sur Steam, sortir du lot relève désormais du miracle.",
+        "Le studio Dlala estime qu'il vaut mieux tenir sa date plutôt que de paniquer."
+      ],
+      "retenir": "Face à la saturation, il n'existe plus aucun créneau parfait dans le calendrier."
+    },
+    "prononciation": {
+      "Dlala": "Dlala",
+      "Murals": "Miourolz"
+    },
+    "legende": "Trouver le bon jour pour sortir un jeu vidéo est devenu presque impossible. Entre les mastodontes et un marché saturé, les créateurs indépendants tirent la sonnette d'alarme.\n\nLe patron de Dlala Studios, à qui l'on doit Disney Illusion Island, explique que fuir des blockbusters comme GTA VI ne règle rien. En décalant les lancements pour éviter le choc, l'industrie a simplement créé d'immenses embouteillages quelques semaines plus tôt.\n\nAvec plus de 30 000 jeux lancés sur Steam en 2026, la visibilité relève désormais du parcours du combattant.\n\nTu penses qu'il y a trop de sorties en ce moment pour pouvoir tout suivre ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #DlalaStudios #Steam #Murals #Pikmin4 #DisneyIllusionIsland #IndieGame",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/indie-release-date-gta-6-murals/"
+      }
+    ],
+    "score_tri": 0.89,
+    "creneau": "gta6",
+    "redige_le": "2026-12-19T17:56:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.7,
+    "voix_off": true,
+    "video": "data/videos/b814fcaccaee.mp4",
+    "telegram": {
+      "message_id": 913,
+      "envoye_le": "2026-12-19T17:59:30+00:00"
+    }
+  },
+  {
+    "sujet_id": "c6f238c6b5d6",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "L'Atlantide cachée sous l'océan dans GTA VI ?",
+    "sous_titre": "Selon le Journal du Geek, une cité engloutie et une zone souterraine secrète existeraient dans les Keys",
+    "points": [
+      {
+        "titre": "Une cité sous-marine dans les Keys",
+        "texte": "D'après le Journal du Geek, des ruines submergées façon Atlantide se trouveraient sous l'eau. Il suffirait de suivre un câble marin en plongée pour repérer les lieux."
+      },
+      {
+        "titre": "Une entrée bloquée par des décombres",
+        "texte": "Le média évoque une allée avec piliers et escaliers menant à une porte scellée par un effondrement. Des traces d'anciens feux de camp ont aussi été mentionnées aux alentours."
+      },
+      {
+        "titre": "La rumeur d'une seconde carte",
+        "texte": "En exploitant le mode photo, la ville semblerait s'étendre sous terre. Une piste qui relance les théories sur une zone souterraine secrète et des mystères de runes."
+      }
+    ],
+    "a_retenir": "Un easter egg intrigant selon le Journal du Geek, qui relance les folles théories sous-marines.",
+    "voix": {
+      "couverture": "L'Atlantide serait-elle cachée sous l'eau dans GTA VI ?",
+      "points": [
+        "Selon le Journal du Geek, une cité engloutie se cacherait au large des Keys.",
+        "Un câble sous-marin mènerait à des escaliers antiques bloqués par un effondrement de pierres.",
+        "Le mode photo révélerait une immense ville souterraine, alimentant la théorie d'une seconde carte."
+      ],
+      "retenir": "Un mystère sous-marin qui promet déjà de passionner les enquêteurs du jeu."
+    },
+    "prononciation": {
+      "Keys": "Kiz"
+    },
+    "legende": "Une cité mythique perdue sous les flots ? D'après un article du Journal du Geek, GTA VI renfermerait un easter egg monumental inspiré de l'Atlantide. 🌊\n\nPour l'explorer, il faudrait s'équiper pour plonger au large des Keys et repérer un câble sous-marin. Celui-ci mènerait à des piliers antiques et un escalier condamné par un éboulement. En regardant de plus près avec le mode photo, une immense cité semblerait même se prolonger sous terre. 🏛️\n\nCette description relance les rumeurs sur une éventuelle zone secrète dissimulée sous la carte principale.\n\nEt toi, tu passes du temps à chercher ce genre de mystères sous l'eau ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #ViceCity #OpenWorld #ActionAventure #EasterEgg #PlayStation5 #XboxSeries",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/19/gta-6-comment-decouvrir-les-vestiges-de-latlantide-la-cite-sous-marine/"
+      }
+    ],
+    "score_tri": 0.73,
+    "creneau": "gta6",
+    "redige_le": "2026-12-19T17:56:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.2,
+    "voix_off": true,
+    "video": "data/videos/c6f238c6b5d6.mp4",
+    "telegram": {
+      "message_id": 915,
+      "envoye_le": "2026-12-19T17:59:32+00:00"
+    }
+  },
+  {
+    "sujet_id": "62e64335fb3b",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Affronter Satan en enfer dans GTA VI ?",
+    "sous_titre": "Un mystérieux bad trip permettrait de débloquer de grosses récompenses",
+    "points": [
+      {
+        "titre": "Rendez-vous nocturne",
+        "texte": "À Port Gellhorn, dès le chapitre 2, des métalleux t'inviteraient dans un garage la nuit."
+      },
+      {
+        "titre": "Voyage direct en enfer",
+        "texte": "Après un rituel autour d'un feu, un puissant bad trip te propulserait face à des démons."
+      },
+      {
+        "titre": "Combat contre Satan",
+        "texte": "Armé d'un fusil à pompe, il faudrait vaincre des vagues d'ennemis et le prince des ténèbres."
+      },
+      {
+        "titre": "Récompenses permanentes",
+        "texte": "La victoire offrirait un boost de santé définitif et un fusil à pompe légendaire."
+      }
+    ],
+    "a_retenir": "Un secret délirant permettrait de booster définitivement sa santé en enfer",
+    "voix": {
+      "couverture": "Tu pourrais bientôt affronter Satan en personne dans GTA VI.",
+      "points": [
+        "À Port Gellhorn, des métalleux t'embarqueraient la nuit dans une étrange célébration.",
+        "Autour d'un feu, un bad trip mystique t'expédierait tout droit en enfer.",
+        "Fusil à pompe en main, tu devrais abattre des démons puis Satan.",
+        "En récompense, tu débloquerais un boost permanent de santé et une arme légendaire."
+      ],
+      "retenir": "Un voyage délirant pour repartir avec une amélioration de santé définitive."
+    },
+    "prononciation": {
+      "Port Gellhorn": "Pôrt Guèl-hòrn",
+      "bad trip": "bade tripe"
+    },
+    "legende": "Une descente aux enfers dans GTA VI ? C'est l'improbable secret rapporté autour du jeu ! 🔥\n\nD'après ces détails, tu pourrais croiser un groupe de métalleux à Port Gellhorn en pleine nuit dès le chapitre 2. En discutant avec eux, ils t'emmèneraient vers un feu rituel déclenchant un bad trip mémorable. Tu te retrouverais alors propulsé en enfer, armé d'un fusil à pompe pour repousser des vagues de démons.\n\nAu bout du parcours t'attendrait un affrontement en plusieurs phases contre le prince des ténèbres. En triomphant de Satan, tu repartirais dans le monde réel avec une arme légendaire et surtout un boost de santé permanent pour ton personnage.\n\nTu penses que Rockstar oserait intégrer une quête aussi barrée dans GTA VI ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #PortGellhorn #OpenWorld #ActionAventure #PS5 #XboxSeries",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/19/gta-6-comment-affronter-satan-en-enfer-et-obtenir-un-boost-permanent-de-sante/"
+      }
+    ],
+    "score_tri": 0.63,
+    "creneau": "gta6",
+    "redige_le": "2026-12-19T17:56:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.4,
+    "voix_off": true,
+    "video": "data/videos/62e64335fb3b.mp4",
+    "telegram": {
+      "message_id": 917,
+      "envoye_le": "2026-12-19T17:59:34+00:00"
+    }
   }
 ]
