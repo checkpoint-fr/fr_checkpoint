@@ -352,5 +352,143 @@
       "message_id": 917,
       "envoye_le": "2026-12-19T17:59:34+00:00"
     }
+  },
+  {
+    "sujet_id": "f7f566dd30e3",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Polémique autour des joueuses de Like a Dragon",
+    "sous_titre": "Le patron de Ryu Ga Gotoku Studio présente ses excuses après des propos controversés",
+    "points": [
+      {
+        "titre": "Des déclarations qui passent mal",
+        "texte": "Interrogé lors d'une émission japonaise, Masayoshi Yokoyama a affirmé que le départ des fans féminines ne le dérangeait pas, tant que des hommes les remplacent pour maintenir les ventes."
+      },
+      {
+        "titre": "Un public pourtant très féminin",
+        "texte": "Le dirigeant estime que les femmes représentent environ 40 % des joueurs de la saga et jusqu'à 90 % des spectateurs présents lors des événements officiels dédiés à la franchise."
+      },
+      {
+        "titre": "Des excuses sur les réseaux sociaux",
+        "texte": "Face aux vives réactions, le patron du studio s'est excusé en affirmant que ses propos ont été sortis de leur contexte et qu'il considère chaque joueur comme un membre précieux."
+      }
+    ],
+    "a_retenir": "Le studio veut continuer de créer pour les hommes adultes, mais assure respecter l'ensemble de sa communauté.",
+    "voix": {
+      "couverture": "Le patron de Like a Dragon crée la polémique après des propos sur les joueuses.",
+      "points": [
+        "Il a affirmé que perdre les fans féminines lui importait peu tant que les ventes restaient stables.",
+        "Pourtant, selon ses chiffres, les femmes représentent quarante pour cent du public de la licence.",
+        "Face à la colère des joueurs, le dirigeant s'est excusé en plaidant des propos hors contexte."
+      ],
+      "retenir": "Il promet de respecter tous les fans, sans distinction de genre ou d'âge."
+    },
+    "prononciation": {
+      "Like a Dragon": "Laïk eu Draguenne"
+    },
+    "legende": "Grosse tempête médiatique pour la franchise Like a Dragon.\n\nLe patron de Ryu Ga Gotoku Studio, Masayoshi Yokoyama, a suscité une vive polémique après des propos tenus dans une émission japonaise. Il y déclarait ne pas se soucier d'un éventuel départ des joueuses, à condition que les hommes prennent le relais et que le volume global des ventes reste stable.\n\nUne déclaration d'autant plus remarquée que le public féminin pèserait désormais lourd dans la saga, avec environ 40 % des joueurs selon ses propres estimations. Devant la colère de nombreux fidèles de la licence, Yokoyama a rapidement publié un message d'excuses en plaidant des propos sortis de leur contexte.\n\nEt toi, que penses-tu de cette prise de parole ?\n\nSources : GamesRadar, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #likeadragon #yakuza #ryugagotoku #rggstudio #actionrpg #actualitegaming",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans"
+      }
+    ],
+    "score_tri": 1.71,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-19T18:45:47+00:00",
+    "alertes": [
+      "point 1 texte : 186/180 car."
+    ],
+    "defauts_voix": [],
+    "duree": 26.1,
+    "voix_off": true,
+    "video": "data/videos/f7f566dd30e3.mp4",
+    "telegram": {
+      "message_id": 922,
+      "envoye_le": "2026-12-19T18:48:42+00:00"
+    }
+  },
+  {
+    "sujet_id": "62e307e7b61c",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Avengers Doomsday décortiqué par les médias",
+    "sous_titre": "Les classements et révélations autour du film Marvel se multiplient",
+    "points": [
+      {
+        "titre": "Un sujet cinéma",
+        "texte": "Les articles analysent l'utilité des personnages et les héros capturés dans le long-métrage Avengers: Doomsday."
+      }
+    ],
+    "a_retenir": "Ce sujet traite uniquement de cinéma et ne concerne pas le jeu vidéo.",
+    "voix": {
+      "couverture": "Avengers Doomsday fait parler de lui avec de nombreuses révélations cinéma.",
+      "points": [
+        "Les derniers articles décortiquent le casting du nouveau film de Marvel."
+      ],
+      "retenir": "Ce sujet concerne uniquement le cinéma et non le jeu vidéo."
+    },
+    "prononciation": {
+      "Avengers: Doomsday": "Avène-djeurz Doumz-dé"
+    },
+    "legende": "Les médias spécialisés analysent en détail les événements et les personnages du film Marvel Avengers: Doomsday.\n\nCe sujet concerne exclusivement l'actualité cinématographique du Marvel Cinematic Universe et ne comporte aucun lien avec l'industrie du jeu vidéo.\n\nQuel film Marvel attends-tu le plus ?\n\nSources : IGN, Polygon\n\n#checkpointfr #jeuxvideo #gaming #avengers #doomsday #marvel #mcu #cinéma #comics",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/every-avengers-doomsday-character-ranked-by-usefulness"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/"
+      }
+    ],
+    "score_tri": 1.52,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-19T18:45:47+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "62e9634bbea7",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Samuel L. Jackson absent des films Avengers",
+    "sous_titre": "L'acteur regrette de ne pas être présent dans Avengers: Doomsday",
+    "points": [
+      {
+        "titre": "Une absence remarquée",
+        "texte": "Samuel L. Jackson s'étonne de ne pas apparaître dans le film Avengers: Doomsday au cinéma."
+      }
+    ],
+    "a_retenir": "Un sujet exclusivement centré sur l'univers cinématographique Marvel.",
+    "voix": {
+      "couverture": "Samuel L. Jackson s'interroge sur son absence au cinéma.",
+      "points": [
+        "L'acteur regrette de ne pas être présent dans les récents films Marvel."
+      ],
+      "retenir": "Une actualité qui concerne uniquement le cinéma."
+    },
+    "prononciation": {},
+    "legende": "Samuel L. Jackson s'interroge sur l'absence de Nick Fury dans les récents longs-métrages Marvel, notamment Avengers: Doomsday. Une actualité centrée sur le cinéma et non sur l'industrie du jeu vidéo.\n\nSources : GamesRadar, IGN\n\n#checkpointfr #jeuxvideo #gaming #marvel #avengers #cinema #mcu",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/marvel-movies/samuel-l-jackson-questions-why-nick-fury-wasnt-in-avengers-doomsday/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-know-why-marvel-left-nick-fury-out-of-avengers-movies-like-doomsday-either"
+      }
+    ],
+    "score_tri": 1.33,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-19T18:45:47+00:00",
+    "alertes": []
   }
 ]

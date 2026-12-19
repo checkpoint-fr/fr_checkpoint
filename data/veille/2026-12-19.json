@@ -1,5 +1,71 @@
 [
   {
+    "id": "5b2ee97df75629e3",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+    "lien": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+    "resume": "Like a Thanksgiving meal, the sides are the best part.",
+    "publie_le": "2026-12-19T18:43:29+00:00",
+    "collecte_le": "2026-12-19T18:45:40+00:00"
+  },
+  {
+    "id": "983c2d2416e0b241",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Guide GTA 6 : 3 véhicules blindés qui seront parfaits pour les braquages ou les missions intenses",
+    "lien": "https://www.journaldugeek.com/2026/12/19/guide-gta-6-3-vehicules-blindes-qui-seront-parfaits-pour-les-braquages-ou-les-missions-intenses/",
+    "resume": "Découvrez dès maintenant notre guide pour obtenir trois véhicules blindés dans GTA 6, parfaits pour les braquages !",
+    "publie_le": "2026-12-19T18:02:53+00:00",
+    "collecte_le": "2026-12-19T18:45:40+00:00"
+  },
+  {
+    "id": "1c5e9c9fb35366da",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+    "lien": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+    "resume": "A tale of two Dwangos.",
+    "publie_le": "2026-12-19T18:00:00+00:00",
+    "collecte_le": "2026-12-19T18:45:40+00:00"
+  },
+  {
+    "id": "9c2d2412236d6895",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+    "lien": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+    "resume": "Get clapped, Clocky.",
+    "publie_le": "2026-12-19T18:00:00+00:00",
+    "collecte_le": "2026-12-19T18:45:40+00:00"
+  },
+  {
+    "id": "3f693779ba22352d",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+    "lien": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+    "resume": "60 Famas Per Second.",
+    "publie_le": "2026-12-19T18:00:00+00:00",
+    "collecte_le": "2026-12-19T18:45:40+00:00"
+  },
+  {
+    "id": "076130c753f08dc4",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "\"The player has to feel some friction for it to be meaningful\": How the devs of Saros learned from Returnal in creating the ruthless world of Carcosa",
+    "lien": "https://www.gamesradar.com/games/roguelike/the-player-has-to-feel-some-friction-for-it-to-be-meaningful-how-the-devs-of-saros-learned-from-returnal-in-creating-the-ruthless-world-of-carcosa/",
+    "resume": "Year in Review 2026 | \"I do think there's also some value to players in having a challenge that is somewhat uncompromising\", says Saros creative director Gregory Louden",
+    "publie_le": "2026-12-19T18:00:00+00:00",
+    "collecte_le": "2026-12-19T18:45:40+00:00"
+  },
+  {
     "id": "cdb69bee12710d82",
     "source": "Rock Paper Shotgun",
     "type": "presse",

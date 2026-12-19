@@ -343,5 +343,154 @@
     ],
     "propose_le": "2026-12-19T17:56:52+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "boss",
+      "dragon",
+      "fans",
+      "female",
+      "masayoshi",
+      "yokoyama"
+    ],
+    "titre": "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
+    "score": 1.71,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-19T16:04:40+00:00",
+    "mots_cles": [
+      "female",
+      "masayoshi",
+      "yokoyama",
+      "dragon",
+      "boss",
+      "fans"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Yakuza boss is \"sorry\" for saying he doesn't care if female Like A Dragon fans drop the series",
+        "lien": "https://www.gamesradar.com/games/yakuza-like-a-dragon/yakuza-boss-is-truly-sorry-for-saying-he-didnt-care-if-female-like-a-dragon-fans-dropped-the-series/",
+        "resume": "Masayoshi Yokoyama responds to the backlash",
+        "publie_le": "2026-12-19T16:04:40+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared",
+        "lien": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+        "resume": "RGG Studio head Masayoshi Yokoyama has said he won't change the Like a Dragon series to cater to its growing number of female fans, and that it would be \"fine\" if they all left. Read more",
+        "publie_le": "2026-12-19T11:33:50+00:00"
+      }
+    ],
+    "propose_le": "2026-12-19T18:45:47+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "avengers",
+      "character",
+      "doomsday",
+      "every"
+    ],
+    "titre": "Every Avengers: Doomsday Character Ranked By Usefulness",
+    "score": 1.52,
+    "nb_sources": 2,
+    "sources": [
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-19T14:00:00+00:00",
+    "mots_cles": [
+      "every",
+      "character",
+      "doomsday",
+      "avengers"
+    ],
+    "articles": [
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Every Avengers: Doomsday Character Ranked By Usefulness",
+        "lien": "https://www.ign.com/articles/every-avengers-doomsday-character-ranked-by-usefulness",
+        "resume": "In Avengers: Doomsday, some of the characters are pretty useful. And some... not useful at all!",
+        "publie_le": "2026-12-19T14:00:00+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Every Marvel Character Doctor Doom Captures in 'Avengers: Doomsday'",
+        "lien": "https://www.polygon.com/avengers-doomsday-doom-trophy-room-explained-secret-wars/",
+        "resume": "Doom is the flood and the ark",
+        "publie_le": "2026-12-19T04:00:17+00:00"
+      }
+    ],
+    "propose_le": "2026-12-19T18:45:47+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "avengers",
+      "doomsday",
+      "fury",
+      "jackson",
+      "nick",
+      "samuel"
+    ],
+    "titre": "Samuel L. Jackson questions why Nick Fury wasn't in Avengers: Doomsday",
+    "score": 1.33,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "IGN"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-19T11:39:10+00:00",
+    "mots_cles": [
+      "fury",
+      "jackson",
+      "nick",
+      "samuel",
+      "doomsday",
+      "avengers"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Samuel L. Jackson questions why Nick Fury wasn't in Avengers: Doomsday",
+        "lien": "https://www.gamesradar.com/entertainment/marvel-movies/samuel-l-jackson-questions-why-nick-fury-wasnt-in-avengers-doomsday/",
+        "resume": "\"Why haven't I been to Wakanda? And I'm not in this one.\"",
+        "publie_le": "2026-12-19T11:39:10+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "'Endgame, How the F**k Did I Miss That?' — Samuel L. Jackson Doesn't Know Why Marvel Left Nick Fury Out of Avengers Movies Like Doomsday, Either",
+        "lien": "https://www.ign.com/articles/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-know-why-marvel-left-nick-fury-out-of-avengers-movies-like-doomsday-either",
+        "resume": "Marvel Cinematic Universe star Samuel L. Jackson has said that he is just as confused about Marvel leaving Nick Fury out of past Avengers movies, but \"they know how I feel about it.\"",
+        "publie_le": "2026-12-18T23:16:29+00:00"
+      }
+    ],
+    "propose_le": "2026-12-19T18:45:47+00:00",
+    "creneau": "actu_soir"
   }
 ]
