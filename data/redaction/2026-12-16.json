@@ -48,7 +48,7 @@
     "defauts_voix": [],
     "duree": 25.4,
     "voix_off": true,
-    "video": "data/videos/a84140830593.mp4",
+    "video": "",
     "telegram": {
       "message_id": 837,
       "envoye_le": "2026-12-16T18:03:48+00:00"
@@ -103,7 +103,7 @@
     "defauts_voix": [],
     "duree": 27.0,
     "voix_off": true,
-    "video": "data/videos/4397fd5025e7.mp4",
+    "video": "",
     "telegram": {
       "message_id": 839,
       "envoye_le": "2026-12-16T18:03:49+00:00"
@@ -158,7 +158,7 @@
     "defauts_voix": [],
     "duree": 30.4,
     "voix_off": true,
-    "video": "data/videos/4cac4a3e819b.mp4",
+    "video": "",
     "telegram": {
       "message_id": 841,
       "envoye_le": "2026-12-16T18:03:51+00:00"
@@ -240,7 +240,7 @@
     "defauts_voix": [],
     "duree": 31.8,
     "voix_off": true,
-    "video": "data/videos/a65ebe68921e.mp4",
+    "video": "",
     "telegram": {
       "message_id": 846,
       "envoye_le": "2026-12-16T18:47:54+00:00"
@@ -314,7 +314,7 @@
     "defauts_voix": [],
     "duree": 30.3,
     "voix_off": true,
-    "video": "data/videos/37c5a0d33a22.mp4",
+    "video": "",
     "telegram": {
       "message_id": 848,
       "envoye_le": "2026-12-16T18:47:56+00:00"
@@ -387,7 +387,7 @@
     "defauts_voix": [],
     "duree": 34.4,
     "voix_off": true,
-    "video": "data/videos/312bee6db51f.mp4",
+    "video": "",
     "telegram": {
       "message_id": 850,
       "envoye_le": "2026-12-16T18:47:57+00:00"
