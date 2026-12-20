@@ -1,0 +1,178 @@
+[
+  {
+    "sujet_id": "9ca859417855",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le créateur secret du hit Megabonk enfin démasqué",
+    "sous_titre": "Après des mois de mystère, le développeur vedinad a révélé sa véritable identité en vidéo.",
+    "points": [
+      {
+        "titre": "DaniDev aux commandes",
+        "texte": "Absent de YouTube depuis plus de quatre ans, DaniDev a confirmé qu'il est bien la personne derrière le pseudonyme vedinad, qui est tout simplement son nom écrit à l'envers."
+      },
+      {
+        "titre": "Un défi lancé par un internaute",
+        "texte": "Accusé de ne réussir que grâce à sa notoriété, le vidéaste s'est lancé le défi de concevoir un jeu viral sans faire la moindre promotion auprès de sa communauté d'origine."
+      },
+      {
+        "titre": "Un immense carton sur Steam",
+        "texte": "Ce roguelike d'action en 3D s'est écoulé à un million d'exemplaires en seulement deux semaines et a atteint un pic de 117 336 joueurs connectés en même temps."
+      },
+      {
+        "titre": "Le refus des Game Awards",
+        "texte": "Pour préserver son secret, il avait utilisé un modificateur de voix et avait demandé à Geoff Keighley de retirer son titre de la catégorie du premier jeu indépendant en 2025."
+      }
+    ],
+    "a_retenir": "DaniDev a prouvé son talent de développeur en créant un phénomène sans s'appuyer sur sa communauté.",
+    "voix": {
+      "couverture": "Qui se cachait derrière l'immense carton indépendant Megabonk ? Le mystère est enfin résolu.",
+      "points": [
+        "Le youtubeur DaniDev a révélé qu'il était le créateur secret vedinad.",
+        "Il voulait prouver qu'il pouvait cartonner sans utiliser sa communauté existante.",
+        "Megabonk a franchi le cap du million de ventes en deux semaines.",
+        "Il a même refusé une nomination aux Game Awards pour rester discret."
+      ],
+      "retenir": "Un défi brillamment relevé par le développeur qui a trompé tout le monde."
+    },
+    "prononciation": {
+      "Megabonk": "Méga-bonnke",
+      "DaniDev": "Dani-Dèv",
+      "vedinad": "Védinade",
+      "Game Awards": "Guème Aouardz"
+    },
+    "legende": "L'un des plus grands mystères de la scène indépendante vient d'être résolu !\n\nSorti l'an dernier sur Steam, Megabonk est rapidement devenu un hit absolu avec plus d'un million de ventes en deux semaines. Mais son créateur, connu sous le pseudo vedinad, refusait d'apparaître et modifiait même sa voix pour préserver son anonymat.\n\nAprès quatre ans de silence sur YouTube, DaniDev vient d'annoncer qu'il a orchestré toute l'opération en secret. Son but ? Prouver à ses détracteurs qu'il pouvait créer un succès viral basé uniquement sur la qualité du jeu, sans utiliser son public. Il avait même fait retirer le jeu des Game Awards pour ne pas tricher dans la catégorie du premier jeu.\n\nEt toi, tu avais deviné qui se cachait derrière ce projet ?\n\nSources : PC Gamer, IGN\n\n#checkpointfr #jeuxvideo #gaming #Megabonk #DaniDev #Steam #JeuxIndé #TheGameAwards #Roguelike #PCGaming",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev"
+      }
+    ],
+    "score_tri": 1.92,
+    "creneau": "actu",
+    "redige_le": "2026-12-20T13:24:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.4,
+    "voix_off": true,
+    "video": "data/videos/9ca859417855.mp4",
+    "telegram": {
+      "message_id": 929,
+      "envoye_le": "2026-12-20T13:29:39+00:00"
+    }
+  },
+  {
+    "sujet_id": "b0c7e3c7f133",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "BioShock Remake : Ken Levine met les choses au clair",
+    "sous_titre": "Le créateur original précise son degré d'implication dans le projet",
+    "points": [
+      {
+        "titre": "Un simple appel de 30 minutes",
+        "texte": "Ken Levine a discuté une demi-heure avec des équipes de 2K pour évoquer d'éventuels ajustements, sans s'investir davantage dans le chantier."
+      },
+      {
+        "titre": "Aucune réelle implication",
+        "texte": "Le créateur affirme qu'on ne peut pas peser sur un tel projet en trente minutes et précise qu'il n'a pas échangé avec Rod Fergusson."
+      },
+      {
+        "titre": "Un regard confiant et curieux",
+        "texte": "Il estime que Certain Affinity et Lightkeeper maîtrisent leur sujet, trouve les visuels réussis et a hâte de découvrir le jeu final."
+      }
+    ],
+    "a_retenir": "Ken Levine n'a fait qu'un bref échange avec 2K et laisse le remake entre les mains des nouveaux studios.",
+    "voix": {
+      "couverture": "Non, Ken Levine ne supervise pas le remake de BioShock.",
+      "points": [
+        "Il a seulement accordé un entretien d'une demi-heure avec l'éditeur 2K.",
+        "Le créateur confirme qu'il ne participe pas du tout au développement.",
+        "Il fait néanmoins confiance aux studios en charge et a hâte d'y jouer."
+      ],
+      "retenir": "Le retour à Rapture se fera donc sans l'intervention de son auteur original."
+    },
+    "prononciation": {
+      "BioShock": "Baïochock",
+      "Ken Levine": "Kenne Leuvine",
+      "Rapture": "Raptchure"
+    },
+    "legende": "Le créateur de BioShock n'est finalement pas aux commandes du remake.\n\nAprès l'annonce officielle aux Game Awards, Ken Levine a clarifié la situation auprès d'IGN. Malgré quelques déclarations rassurantes lors de la présentation, son rôle s'est résumé à un simple appel d'une demi-heure avec l'éditeur 2K pour évoquer des pistes d'amélioration.\n\nKen Levine précise qu'il n'a pas parlé à Rod Fergusson depuis sa prise de fonction. Cependant, il ne garde aucune rancœur : il fait confiance aux studios Certain Affinity et Lightkeeper et a même très hâte d'essayer le titre à sa sortie.\n\nFais-tu confiance à une nouvelle équipe pour moderniser un tel monument ?\n\nSources : PC Gamer, IGN\n\n#checkpointfr #jeuxvideo #gaming #bioshock #bioshockremake #kenlevine #2kgames #certainaffinity #lightkeeper #fps #judas",
+    "sources": [
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level"
+      }
+    ],
+    "score_tri": 0.94,
+    "creneau": "actu",
+    "redige_le": "2026-12-20T13:24:12+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 22.9,
+    "voix_off": true,
+    "video": "data/videos/b0c7e3c7f133.mp4",
+    "telegram": {
+      "message_id": 931,
+      "envoye_le": "2026-12-20T13:29:40+00:00"
+    }
+  },
+  {
+    "sujet_id": "4253c16aa0cf",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Naruto revient avec un tout nouveau manga officiel",
+    "sous_titre": "Masashi Kishimoto reprend les crayons pour une histoire inédite prévue en 2027",
+    "points": [
+      {
+        "titre": "Une intrigue inédite",
+        "texte": "Intitulée Shadow Rising, cette aventure réunira à nouveau l'équipe 7 et explorera la période précédant l'accession de Naruto au rang de Hokage."
+      },
+      {
+        "titre": "Six mois de parution",
+        "texte": "La publication débutera en 2027 dans le Weekly Shonen Jump pour une série limitée d'environ six mois dessinée par l'auteur d'origine."
+      },
+      {
+        "titre": "Le retour de Kishimoto",
+        "texte": "Malgré la fatigue accumulée après quinze ans de dessin et des douleurs physiques, Masashi Kishimoto s'est laissé convaincre de replonger dans son univers."
+      }
+    ],
+    "a_retenir": "Naruto reprend du service en manga dès 2027 pour une aventure centrée sur l'équipe 7",
+    "voix": {
+      "couverture": "Masashi Kishimoto reprend officiellement Naruto avec un tout nouveau manga.",
+      "points": [
+        "Baptisé Shadow Rising, ce récit suivra l'équipe sept juste avant que Naruto devienne Hokage.",
+        "La parution débutera en deux mille vingt-sept pour environ six mois dans le magazine.",
+        "Kishimoto revient au dessin malgré des douleurs physiques et plusieurs années d'absence."
+      ],
+      "retenir": "L'équipe sept fera son grand retour en manga dès deux mille vingt-sept."
+    },
+    "prononciation": {
+      "Shadow Rising": "Chadowe Raïzingue"
+    },
+    "legende": "Masashi Kishimoto va reprendre le dessin de Naruto ! L'auteur a profité de la Jump Festa pour dévoiler les premiers détails d'un manga inédit baptisé Naruto: Shadow Rising, prévu pour 2027 dans le Weekly Shonen Jump.\n\nCette mini-série d'environ six mois suivra Naruto, Sasuke et Sakura lors d'une mission inédite se déroulant juste avant que le héros ne devienne Hokage. L'occasion de percer de nouveaux secrets sur le premier Hokage.\n\nAprès douze ans d'absence sur sa série phare, le créateur admet avoir vieilli et ressentir des douleurs à la main, mais promet de tout donner pour ce retour aux sources.\n\nTu as hâte de découvrir cette nouvelle aventure de l'équipe 7 ?\n\nSources : IGN, Polygon\n\n#checkpointfr #jeuxvideo #gaming #naruto #narutoshippuden #masashikishimoto #shonenjump #mangafr #otakufr",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/naruto-shadow-rising-2027/"
+      }
+    ],
+    "score_tri": 0.65,
+    "creneau": "actu",
+    "redige_le": "2026-12-20T13:24:12+00:00",
+    "alertes": []
+  }
+]
