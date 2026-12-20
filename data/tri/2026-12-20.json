@@ -315,5 +315,54 @@
     ],
     "propose_le": "2026-12-20T17:57:58+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "everything",
+      "knights",
+      "old",
+      "remake",
+      "republic"
+    ],
+    "titre": "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
+    "score": 1.92,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-20T18:02:48+00:00",
+    "mots_cles": [
+      "old",
+      "republic",
+      "knights",
+      "everything",
+      "remake"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Star Wars: Knights of the Old Republic Remake also takes notes from KOTOR 2, not just the OG RPG",
+        "lien": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/",
+        "resume": "\"We're looking at everything that was expanded around the original\"",
+        "publie_le": "2026-12-20T18:02:48+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "When EVERYTHING about your game is a secret",
+        "lien": "https://www.polygon.com/video/when-everything-about-your-game-is-a-secret/",
+        "resume": "Ben Starr and Alix Regan share a moment from when they realized they were playing a character in the Knights of the Old Republic remake.",
+        "publie_le": "2026-12-20T12:08:17+00:00"
+      }
+    ],
+    "propose_le": "2026-12-20T18:46:16+00:00",
+    "creneau": "actu_soir"
   }
 ]

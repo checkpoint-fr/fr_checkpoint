@@ -353,5 +353,66 @@
       "message_id": 941,
       "envoye_le": "2026-12-20T18:04:39+00:00"
     }
+  },
+  {
+    "sujet_id": "4077532df6dc",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "KOTOR Remake : le jeu pioche aussi dans le deuxième opus",
+    "sous_titre": "Saber Interactive modernise le classique de BioWare en s'inspirant également de la suite signée Obsidian",
+    "points": [
+      {
+        "titre": "L'influence de KOTOR 2",
+        "texte": "Les directeurs du jeu expliquent analyser les choix et les évolutions de KOTOR 2 pour intégrer certains de ses éléments au sein du remake."
+      },
+      {
+        "titre": "Un gameplay totalement repensé",
+        "texte": "Saber Interactive abandonne les affrontements inspirés des règles de Donjons et Dragons au profit d'un système de combat remis au goût du jour."
+      },
+      {
+        "titre": "Le retour des voix historiques",
+        "texte": "Tous les acteurs vocaux d'origine encore vivants sont de retour pour incarner à nouveau les compagnons et figures emblématiques de l'aventure."
+      }
+    ],
+    "a_retenir": "Une refonte ambitieuse qui respecte l'histoire d'origine tout en révisant le gameplay et le contexte de certaines scènes",
+    "voix": {
+      "couverture": "Le remake de Star Wars KOTOR s'inspire aussi du deuxième épisode culte.",
+      "points": [
+        "Saber Interactive pioche de petites idées dans le KOTOR 2 d'Obsidian pour enrichir l'aventure.",
+        "Le système de combat classique inspiré de Donjons et Dragons laisse place à une formule modernisée.",
+        "Tout le casting vocal d'origine encore vivant reprend son rôle dans cette nouvelle version."
+      ],
+      "retenir": "Une relecture fidèle qui promet de moderniser en profondeur ce monument du jeu de rôle."
+    },
+    "prononciation": {
+      "Knights of the Old Republic": "Naïts of ze Old Ripublik",
+      "KOTOR": "Ko-tor",
+      "Obsidian": "Obzidiane",
+      "Saber Interactive": "Seïbeur Intéractive"
+    },
+    "legende": "Le remake de Star Wars: Knights of the Old Republic ne se contente pas de dépoussiérer le jeu original de BioWare.\n\nEn interview, les directeurs du projet chez Saber Interactive ont confié qu'ils analysaient aussi les réussites de KOTOR 2 pour y piocher quelques améliorations bienvenues. L'histoire et les personnages principaux restent les mêmes, avec le retour des voix d'origine, mais certains événements seront recontextualisés.\n\nLe plus gros changement concerne les combats : adieu le tour par tour issu des règles de Donjons et Dragons, place à une formule modernisée.\n\nTu préfères cette modernisation ou tu voulais le système tactique d'époque ?\n\nSources : GamesRadar, Polygon\n\n#checkpointfr #jeuxvideo #gaming #kotor #kotorremake #starwars #saberinteractive #bioware #obsidian #rpg",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-also-takes-notes-from-kotor-2-not-just-the-original-bioware-rpg/"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/video/when-everything-about-your-game-is-a-secret/"
+      }
+    ],
+    "score_tri": 1.92,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-20T18:46:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.6,
+    "voix_off": true,
+    "video": "data/videos/4077532df6dc.mp4",
+    "telegram": {
+      "message_id": 946,
+      "envoye_le": "2026-12-20T18:47:35+00:00"
+    }
   }
 ]
