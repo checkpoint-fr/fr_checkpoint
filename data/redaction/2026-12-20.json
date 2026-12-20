@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "9ca859417855",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le créateur secret du hit Megabonk enfin démasqué",
@@ -67,7 +67,7 @@
   },
   {
     "sujet_id": "b0c7e3c7f133",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "BioShock Remake : Ken Levine met les choses au clair",
