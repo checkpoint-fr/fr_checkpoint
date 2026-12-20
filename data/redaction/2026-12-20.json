@@ -174,5 +174,184 @@
     "creneau": "actu",
     "redige_le": "2026-12-20T13:24:12+00:00",
     "alertes": []
+  },
+  {
+    "sujet_id": "bd1f63a0e7dc",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "GTA VI : les meilleures planques pour s'enrichir",
+    "sous_titre": "D'après le Journal du Geek, six planques permettraient d'empocher plus de 200 000 dollars dans Leonida",
+    "points": [
+      {
+        "titre": "Le coffre secret de Tallaloko",
+        "texte": "Dans la cabane d'Evergreen, aucun garde en vue. Entre le code 7304 à l'étage pour dévaliser un coffre contenant 67 000 dollars de bijoux."
+      },
+      {
+        "titre": "Le repaire du gang San4san",
+        "texte": "Au nord de Vice City, cette planque gardée rapporte 39 000 dollars de butin, dont deux armes légendaires et une voiture en or négociable 22 100 dollars."
+      },
+      {
+        "titre": "L'embuscade de Grassrivers",
+        "texte": "Une infiltration délicate mais payante : tu y trouveras un fusil à pompe légendaire et un véhicule Vapid à 30 000 dollars, pour 45 000 dollars au total."
+      }
+    ],
+    "a_retenir": "Au total, six planques permettraient de cumuler plus de 200 000 dollars dès tes débuts",
+    "voix": {
+      "couverture": "Envie de devenir riche dans GTA VI ? Voici les meilleures planques du jeu.",
+      "points": [
+        "À Tallaloko, entre le code sept trois zéro quatre pour rafler un coffre sans combat.",
+        "Au nord de Vice City, la planque d'un gang te rapporte une voiture en or très rentable.",
+        "Dans Grassrivers, joue discret pour voler un fusil à pompe rare et un gros véhicule."
+      ],
+      "retenir": "Au total, plus de deux cent mille dollars sont à récupérer discrètement."
+    },
+    "prononciation": {
+      "Vice City": "Vaïsse Siti",
+      "Grassrivers": "Grasse-raïveurze"
+    },
+    "legende": "Besoin d'argent pour financer tes activités dans GTA VI ? Selon un guide partagé par le Journal du Geek, six planques disséminées dans l'État de Leonida permettraient d'empocher plus de 200 000 dollars de butin.\n\nCertains lieux demandent de jouer la carte de l'infiltration. Au nord de Vice City ou dans la région de Grassrivers, il faudrait neutraliser des membres de gangs pour mettre la main sur des drogues, du cash et des véhicules de valeur, comme une berline dorée ou un tout-terrain Vapid.\n\nD'autres spots s'avéreraient bien plus calmes. Dans la cabane d'Evergreen à Tallaloko, aucun garde ne surveille les lieux : il suffirait de crocheter l'entrée puis de composer le code 7304 à l'étage pour rafler 67 000 dollars de bijoux dans un coffre.\n\nTu as hâte de partir explorer la carte de Leonida à la recherche de ces trésors cachés ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #ViceCity #PS5 #XboxSeriesX #MondeOuvert #ActionAventure",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/20/gta-6-6-planques-qui-rapportent-gros-jusqua-200-000-dollars/"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-20T17:57:58+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.4,
+    "voix_off": true,
+    "video": "data/videos/bd1f63a0e7dc.mp4",
+    "telegram": {
+      "message_id": 937,
+      "envoye_le": "2026-12-20T18:04:34+00:00"
+    }
+  },
+  {
+    "sujet_id": "d3ede365e347",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "GTA VI : l'easter egg des toilettes qui booste ton perso",
+    "sous_titre": "Une quête secrète et insolite permet de débloquer une amélioration permanente",
+    "points": [
+      {
+        "titre": "Un QR Code dans les Keys",
+        "texte": "Sur une aire de repos au sud des Keys, des toilettes abritent une affiche avec un QR Code. En le scannant, un mystérieux contact te donne rendez-vous dans un fast-food de Vice City."
+      },
+      {
+        "titre": "La théorie du Dr Merle",
+        "texte": "Tu y rencontres le Dr Merle, persuadé que l'État clone les gens via leurs excréments. Pour prouver son complot, il a avalé un traceur GPS que tu dois ensuite pister."
+      },
+      {
+        "titre": "Infiltration sous haute tension",
+        "texte": "La piste mène à une station d'épuration. Après avoir neutralisé quelques gardes et activé les commandes, tu accèdes à une salle souterraine toxique abritant une chasse d'eau géante."
+      },
+      {
+        "titre": "Un boost d'endurance à la clé",
+        "texte": "Coincé et recherché, tu dois tirer la chasse pour évacuer Merle puis sauter dedans pour fuir. Cette traversée des égouts t'octroie un boost permanent d'endurance."
+      }
+    ],
+    "a_retenir": "Plonger dans les égouts de Vice City permet d'obtenir un bonus d'endurance définitif",
+    "voix": {
+      "couverture": "Dans GTA VI, ces toilettes publiques te réservent une récompense totalement folle.",
+      "points": [
+        "Dans le sud des Keys, scanner un QR Code dans des toilettes lance une mystérieuse quête.",
+        "Tu rencontres le Dr Merle, un complotiste qui veut pister ses propres rejets.",
+        "La traque mène à une station d'épuration abritant une gigantesque chasse d'eau.",
+        "En plongeant dedans pour fuir, tu débloques un boost permanent d'endurance."
+      ],
+      "retenir": "Une escapade dans les égouts qui rend ton personnage bien plus endurant."
+    },
+    "prononciation": {
+      "Keys": "Keez",
+      "QR Code": "Kyou R Code"
+    },
+    "legende": "Les secrets de Vice City s'annoncent complètement déjantés. Dans GTA VI, une quête particulièrement loufoque te demande de suivre une piste très spéciale pour débloquer une amélioration permanente.\n\nEn scannant un QR Code caché dans des toilettes publiques au sud des Keys, tu fais la rencontre du Dr Merle. Ce conspirationniste t'entraîne dans une infiltration de station d'épuration qui se termine dans une cuvette géante.\n\nEn empruntant cette issue de secours insolite à travers les égouts, ton personnage repart avec un boost définitif d'endurance.\n\nTu valides ce genre de mission totalement barrée dans GTA VI ?\n\nSources : Journal du Geek\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #ViceCity #Leonida #EasterEgg #OpenWorld",
+    "sources": [
+      {
+        "nom": "Journal du Geek",
+        "lien": "https://www.journaldugeek.com/2026/12/20/gta-6-ne-passez-pas-a-cote-de-ces-toilettes-ils-vont-vous-rapporter-gros/"
+      }
+    ],
+    "score_tri": 0.87,
+    "creneau": "gta6",
+    "redige_le": "2026-12-20T17:57:58+00:00",
+    "alertes": [
+      "point 1 texte : 181/180 car.",
+      "point 3 texte : 181/180 car."
+    ],
+    "defauts_voix": [],
+    "duree": 31.8,
+    "voix_off": true,
+    "video": "data/videos/d3ede365e347.mp4",
+    "telegram": {
+      "message_id": 939,
+      "envoye_le": "2026-12-20T18:04:36+00:00"
+    }
+  },
+  {
+    "sujet_id": "bb55a9b5d323",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "GTA VI a relancé toute l'industrie selon Ken Levine",
+    "sous_titre": "Le créateur de BioShock salue l'immersion et l'ambition folle du titre de Rockstar",
+    "points": [
+      {
+        "titre": "Une vraie claque nouvelle génération",
+        "texte": "Pour Ken Levine, cette génération peinait à impressionner. GTA VI est le premier jeu récent à lui faire ressentir un vrai saut technologique."
+      },
+      {
+        "titre": "L'audace malgré les milliards",
+        "texte": "Innover sur des blockbusters AAA reste risqué financièrement. Levine admire Rockstar pour avoir tenté d'énormes paris tout en réussissant parfaitement l'atterrissage."
+      },
+      {
+        "titre": "Rockstar joue dans sa propre ligue",
+        "texte": "Selon lui, au-delà du budget immense, gérer autant de développeurs sur un projet d'une telle échelle relève d'un talent unique au monde."
+      },
+      {
+        "titre": "Judas vise désormais 2027",
+        "texte": "Après le nouveau trailer diffusé aux Game Awards, le créateur a aussi confirmé l'objectif de sortie pour son propre FPS narratif : 2027."
+      }
+    ],
+    "a_retenir": "Pour le papa de BioShock, GTA VI prouve enfin ce dont la génération actuelle est capable",
+    "voix": {
+      "couverture": "Le créateur de BioShock l'affirme : GTA VI a totalement réveillé l'industrie.",
+      "points": [
+        "Ken Levine trouve que cette génération manquait d'ambition jusqu'à la claque visuelle de GTA VI.",
+        "Innover sur un jeu aussi cher était un risque immense que Rockstar a parfaitement maîtrisé.",
+        "Pour lui, personne d'autre dans le monde ne sait orchestrer des projets de cette ampleur.",
+        "Le créateur en a profité pour caler la sortie de son jeu Judas en 2027."
+      ],
+      "retenir": "GTA VI reste le modèle absolu de la nouvelle génération pour l'industrie."
+    },
+    "prononciation": {
+      "BioShock": "Baïo-chock",
+      "Judas": "Djou-dasse",
+      "Ken Levine": "Kènn Leuvine"
+    },
+    "legende": "Ken Levine s'incline devant GTA VI 👏\n\nEn marge des Game Awards, le papa de BioShock s'est confié au micro d'IGN. Pour lui, le blockbuster de Rockstar redonne une véritable étincelle à toute l'industrie du jeu vidéo.\n\nIl explique que nos consoles actuelles peinaient jusque-là à offrir une expérience vraiment nouvelle génération. Gérer de tels budgets tout en prenant des risques majeurs relève de l'exploit, et il avoue être bluffé par la maîtrise du studio.\n\nAu passage, Ken Levine a glissé que son prochain projet très attendu, Judas, vise désormais l'année 2027.\n\nEt toi, tu as ressenti cette claque nouvelle génération manette en mains ?\n\nSources : IGN\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #kenlevine #judas #bioshock #taketwo #ps5 #xbox",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine"
+      }
+    ],
+    "score_tri": 0.85,
+    "creneau": "gta6",
+    "redige_le": "2026-12-20T17:57:58+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.3,
+    "voix_off": true,
+    "video": "data/videos/bb55a9b5d323.mp4",
+    "telegram": {
+      "message_id": 941,
+      "envoye_le": "2026-12-20T18:04:39+00:00"
+    }
   }
 ]
