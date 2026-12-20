@@ -177,7 +177,7 @@
   },
   {
     "sujet_id": "bd1f63a0e7dc",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI : les meilleures planques pour s'enrichir",
@@ -232,7 +232,7 @@
   },
   {
     "sujet_id": "d3ede365e347",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "GTA VI : l'easter egg des toilettes qui booste ton perso",
@@ -295,7 +295,7 @@
   },
   {
     "sujet_id": "bb55a9b5d323",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI a relancé toute l'industrie selon Ken Levine",
