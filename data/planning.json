@@ -1,13 +1,4 @@
 {
-  "2026-12-13": {
-    "actu": {
-      "recherche": "2026-12-13T09:30:22+00:00",
-      "publication": "aucun sujet",
-      "cloture": "aucun sujet"
-    },
-    "gta6": {},
-    "actu_soir": {}
-  },
   "2026-12-14": {
     "actu": {},
     "gta6": {},
@@ -103,5 +94,10 @@
       "cloture": "2026-12-20T22:31:07+00:00",
       "publication": "aucun"
     }
+  },
+  "2026-12-21": {
+    "actu": {},
+    "gta6": {},
+    "actu_soir": {}
   }
 }
