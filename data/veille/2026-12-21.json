@@ -1,5 +1,269 @@
 [
   {
+    "id": "4edb8f02d4c08f3d",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "The Exorcist: Martyrs trailer arrives online, promising unholy horrors for Scarlett Johansson",
+    "lien": "https://www.gamesradar.com/entertainment/horror-movies/new-trailer-for-mike-flanagans-the-exorcist-martyrs-all-but-confirms-its-a-direct-sequel-to-the-exorcist-3/",
+    "resume": "It's not a reboot... it's a sequel to the best Exorcist sequel",
+    "publie_le": "2026-12-21T18:36:19+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "615c34f9c19895e7",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Ahsoka Season 2 Officially Gets New Extended Clip With Uncut Saber Battle",
+    "lien": "https://www.polygon.com/ahsoka-season-2-first-look-lightsaber-battle/",
+    "resume": "Disney just dropped a first look at Ahsoka season 2 featuring an extended lightsaber duel.",
+    "publie_le": "2026-12-21T18:33:57+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "60db69013a295664",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "'Avengers: Doomsday' Has a Surprising Link to One of the MCU’s Most Overlooked Series",
+    "lien": "https://www.polygon.com/avengers-doomday-latverian-witches-hazaareth-ironheart-mephisto-connection/",
+    "resume": "We may have already met the source of Doom’s magical powers",
+    "publie_le": "2026-12-21T18:30:20+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "aa4b86da3655daed",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Doom Developer Officially Reveals It Almost Took Over an Iconic Franchise",
+    "lien": "https://www.polygon.com/doom-id-software-perfect-dark-reboot/",
+    "resume": "Perfect Dark reboot was explored at Doom developer id Software, though it didn’t get far",
+    "publie_le": "2026-12-21T18:25:16+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "e92f6329ab7ee4b2",
+    "source": "Eurogamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Mass Effect Universe gameplay continues to trickle out, two months after developer BioWare's demise",
+    "lien": "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
+    "resume": "Mass Effect Universe may have been cancelled alongside the sudden shutdown of developer BioWare, but we're still being treated to brief, unfinished looks at what could've been. Read more",
+    "publie_le": "2026-12-21T18:10:20+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "09a98ddd7cb9387a",
+    "source": "Xbox Wire",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "2026 XBOX Console Experience Wrap Up | Official XBOX Podcast",
+    "lien": "https://news.xbox.com/en-us/2026/12/21/2026-xbox-console-experience-wrap-up-official-xbox-podcast/",
+    "resume": "On this episode of the Official XBOX Podcast, we’re sitting down with Jason Beaumont of the XBOX Experiences Team to go over all of the big updates to the console experience from this past year. TRANSCRIPT SPEAKER 1: Games in this podcast range from E to M.[ XBOX Sound ]JOSH STEIN: Hey, everybody.Welcome to the […] The post 2026 XBOX Console Experience Wrap Up | Official XBOX Podcast appeared…",
+    "publie_le": "2026-12-21T18:05:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "666844b91e640135",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Test : Planet Zoo 2 : La gestion de zoo qui veut satisfaire ses vétérans avant tout",
+    "lien": "https://www.gamekult.com/jeux/planet-zoo-2-3050888892/test.html",
+    "resume": "Après une première itération réussie, mais perfectible, Frontier Developments remet le couvert avec Planet Zoo 2. Le souci, c’est que le studio a créé de nouveaux problèmes tout en améliorant son concept, mais a surtout fait le choix de se dédier avant tout à ses fans les plus fervents, avec tous les obstacles que cela implique.",
+    "publie_le": "2026-12-21T18:00:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "6f9a554c02389dbe",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Quote of the Day from Star Wars: KOTOR director: Game dev \"takes forever, it feels like eternity\"",
+    "lien": "https://www.gamesradar.com/games/rpg/quote-of-the-day-from-star-wars-kotor-director-game-dev-takes-forever-it-feels-like-eternity/",
+    "resume": "\"No matter how short the span of time\"",
+    "publie_le": "2026-12-21T18:00:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "4e071b1111ac98cc",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "After Palworld 1.0, Pocketpair faces a new task: not being \"a company that's only doing Palworld\"",
+    "lien": "https://www.gamesradar.com/games/survival/after-palworld-1-0-pocketpair-faces-another-gigantic-challenge-we-do-not-want-to-be-a-company-thats-only-doing-palworld-forever/",
+    "resume": "Year in Review 2026 | Palworld will continue, but Pocketpair has to decide how",
+    "publie_le": "2026-12-21T18:00:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "44b3f72f8b4ff711",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+    "lien": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+    "resume": "Larkspur Interactive will announce its debut title next year.",
+    "publie_le": "2026-12-21T17:49:40+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "88bcc00467487c4b",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+    "lien": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+    "resume": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
+    "publie_le": "2026-12-21T17:45:38+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "4269ac3a0dc7ed51",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "'The Pitt' Season 3's Official Trailer Addresses The Show's Biggest Cliffhanger",
+    "lien": "https://www.polygon.com/the-pitt-season-3-trailer-when-does-it-come-out-noah-wyle-cast-hbo/",
+    "resume": "Dr. Robby faces some old and new challenges in The Pitt S3 according to a new, nail-biting HBO trailer",
+    "publie_le": "2026-12-21T17:43:24+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "7623754e6db58a42",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
+    "lien": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
+    "resume": "Now do it with a 90s Windows computer.",
+    "publie_le": "2026-12-21T17:35:59+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "3cba4a19e962da19",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Scarlett Johansson's Horror Revival Looks Like a Supernatural Spin on Hannibal",
+    "lien": "https://www.polygon.com/the-exorcist-martyrs-2027-new-trailer-mike-flanagan-scarlett-johansson/",
+    "resume": "Scarlett Johansson investigates a serial killer whose work goes back a generation",
+    "publie_le": "2026-12-21T17:33:30+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "a08239281cdacf91",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "007 First Light 2 won't involve Robert Pattinson's Bond no matter what \"an amazing choice\" he is",
+    "lien": "https://www.gamesradar.com/games/action/007-first-light-sequel-wont-involve-robert-pattinsons-james-bond-no-matter-what-an-amazing-choice-the-batman-and-twilight-star-is-says-io-interactive-boss/",
+    "resume": "Denis Villeneuve's new movie is in another world",
+    "publie_le": "2026-12-21T17:28:24+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "864df12ec12f156b",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "7 essential Christmas board games for the perfect family games night",
+    "lien": "https://www.gamesradar.com/games/board-games/7-essential-christmas-board-games-for-the-perfect-family-games-night/",
+    "resume": "If you're tracking down new Christmas board games that everyone in the family should enjoy, try these options from our resident tabletop expert",
+    "publie_le": "2026-12-21T17:28:09+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "79ef5e3009b46c84",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "GTA 6 is the first \"truly next-gen\" game for PS5 and Xbox Series X, says BioShock creator",
+    "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/",
+    "resume": "\"if you don't take risks, then the consumer doesn't care\"",
+    "publie_le": "2026-12-21T17:28:08+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "4b085980b5b42875",
+    "source": "Rock Paper Shotgun",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
+    "lien": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
+    "resume": "To look at Retro Rail: Japan!, you might think this lo-fi train simulator would be a charming, cosy way of exploring the Japanese countryside. After all, with only four buttons – speed up, slow down, emergency brake, and honk the horn – driving a train down a straight track between the stations of a local service must be simple, right? Well, my friend, if you have designs on S-ranking the Okitama…",
+    "publie_le": "2026-12-21T17:20:50+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "4a9890bf957d212a",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Tom Holland Says Test Screenings Nearly Led to 'Horrendous' Spider-Man: Brand New Day",
+    "lien": "https://www.polygon.com/spider-man-brand-new-day-test-screenings-tom-holland/",
+    "resume": "In a recent podcast, Tom Holland said that Spider-Man: Brand New Day received several cuts in response to test screening feedback.",
+    "publie_le": "2026-12-21T17:15:28+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "1d1357691944271b",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "KOTOR Remake ne sera pas intégré à l'univers officiel Star Wars et sera raconté \"comme une légende\"",
+    "lien": "https://www.gamekult.com/actualite/kotor-remake-ne-sera-pas-integre-a-l-univers-officiel-star-wars-et-sera-raconte-comme-une-legende-3050873612.html",
+    "resume": "Voilà, c'est dit : la refonte de Star Wars : Knights of the Old Republic ne fera pas partie du canon moderne de la Guerre des Étoiles. La confirmation nous vient d'Uros Banjesevic, l'un des directeurs du jeu, lors d'une interview à StarWars.com.",
+    "publie_le": "2026-12-21T17:14:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "bd6ea25137ef284e",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Henry Cavill Has a True Rival in Who’s the Nerdiest Superman",
+    "lien": "https://www.polygon.com/superman-favorite-games-david-corenswet-star-wars-mass-effect/",
+    "resume": "Superman star David Corenswet reveals his favorite video games, including Mass Effect and more",
+    "publie_le": "2026-12-21T17:12:23+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "0d5a665f80b7d583",
+    "source": "Journal du Geek",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "GTA 6 : comment ramener les véhicules de Randy dans un état parfait et empocher tous les bonus d’argent ?",
+    "lien": "https://www.journaldugeek.com/2026/12/21/gta-6-comment-ramener-les-vehicules-de-randy-dans-un-etat-parfait-et-empocher-tous-les-bonus-dargent/",
+    "resume": "Une astuce très simple mais terriblement efficace permet de remporter un maximum d'argent en ramenant les véhicules à Randy en parfait état !",
+    "publie_le": "2026-12-21T17:00:51+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "f7971c7e9c3381c0",
+    "source": "PC Gamer",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
+    "lien": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
+    "resume": "Sapporo City is where Crypton Future Media, the company that created Miku, is headquartered.",
+    "publie_le": "2026-12-21T17:00:46+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "e62c8193f8be5b34",
+    "source": "PlayStation Blog",
+    "type": "officiel",
+    "langue": "en",
+    "titre": "Tagah Joins Avatar Legends: The Fighting Game on PS5",
+    "lien": "https://blog.playstation.com/2026/12/21/tagah-joins-avatar-legends-the-fighting-game-on-ps5/",
+    "resume": "After 5,000 years, Tagah breaks free and joins Avatar Legends: The Fighting Game in Patch 5.0, out today on PlayStation 5! Meet Tagah Tagah makes his fighting game debut after his big-screen introduction in Avatar Aang: The Last Airbender. Born a nonbender, he earned his airbending powers from Avatar Sonam’s staff thousands of years ago […]",
+    "publie_le": "2026-12-21T17:00:40+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
     "id": "5dbf89456e2fc867",
     "source": "Polygon",
     "type": "presse",
@@ -99,6 +363,17 @@
     "collecte_le": "2026-12-21T17:01:06+00:00"
   },
   {
+    "id": "40abc8b05b9cfeca",
+    "source": "JV",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "« Si quelqu’un t’attaque, il devra en assumer les conséquences » : le PDG de Mundfish nous dévoile les secrets d’Atomic Heart: The CUBE",
+    "lien": "https://www.jeuxvideo.com/news/2121131/si-quelqu-un-t-attaque-il-devra-en-assumer-les-consequences-le-pdg-de-mundfish-nous-devoile-les-secrets-d-atomic-heart-the-cube.htm",
+    "resume": "À l’occasion des Game Awards à Los Angeles, nous avons pu approcher le très ambitieux nouveau projet de Mundfish. Au programme : près de trois heures de prise en main sur un compte totalement vierge suivies d’un entretien sans filtre avec le PDG du studio, Rob Bagratuni.",
+    "publie_le": "2026-12-21T16:15:09+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
     "id": "e5c83a1f3a9b5ae2",
     "source": "Polygon",
     "type": "presse",
@@ -141,6 +416,17 @@
     "resume": "ActuGaming.net Esoteric Ebb : Ce mélange entre Disco Elysium et Donjons & Dragons aura bien droit à une traduction française Esoteric Ebb a beau avoir été l’un des jeux les plus plébiscités de l’année, il […] L'article Esoteric Ebb : Ce mélange entre Disco Elysium et Donjons & Dragons aura bien droit à une traduction française est disponible sur ActuGaming.net",
     "publie_le": "2026-12-21T16:02:26+00:00",
     "collecte_le": "2026-12-21T17:01:06+00:00"
+  },
+  {
+    "id": "abd74b3cd414eb23",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Doom Devs Did Indeed Briefly Explore a Perfect Dark Game Idea",
+    "lien": "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
+    "resume": "Doom developer and legendary first-person shooter studio id Software has now shipped three fan-loved and critically acclaimed Doom games over the past decade, from Doom in 2016 to Doom Eternal in 2020 to Doom: The Dark Ages in 2025. Recently, the studio confirmed that in the wake of shipping the new Slaughter Mode as part of the Revelations expansion for The Dark Ages, it has started work on…",
+    "publie_le": "2026-12-21T16:00:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
   },
   {
     "id": "45bfb7fb9d1c77e4",
@@ -231,6 +517,17 @@
     "collecte_le": "2026-12-21T17:01:06+00:00"
   },
   {
+    "id": "caaf303e049ec971",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Wuthering Waves 4.0 Let Me Fly a Mechsuit, Explore the Bottom of the Sea, and Roll Lots and Lots of Dice | IGN Preview",
+    "lien": "https://www.ign.com/articles/wuthering-waves-40-let-me-fly-a-mechsuit-explore-the-bottom-of-the-sea-and-roll-lots-and-lots-of-dice-ign-preview",
+    "resume": "Wuthering Waves’s newest update comes with the Strider Mechsuit. If you’ve ever played Anthem (RIP), it’s kind of like that. Your character is wearing Iron Man armor, and you can zoom around, skim the surface of the water (the cute seaside town I started in provided a perfect opportunity for me to test this out), take on the world with a combination of rockets and swords, and generally soar the…",
+    "publie_le": "2026-12-21T15:30:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
     "id": "a4bc0206640334f7",
     "source": "PC Gamer",
     "type": "presse",
@@ -297,6 +594,17 @@
     "collecte_le": "2026-12-21T17:01:06+00:00"
   },
   {
+    "id": "c158f0ebcac95a40",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "BioShock Creator Ken Levine 'Wasn't Stunned' Microsoft Discarded Arkane Studios",
+    "lien": "https://www.ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
+    "resume": "Following the new release-window trailer for Judas at this year's Game Awards, I had a chance to talk to legendary game director Ken Levine, whose career has been built on immersive sims like BioShock, BioShock Infinite, System Shock 2, and Thief – a resume he hopes to build on with his \"narrative Lego\" concept for Judas. As it had been a while since I last had the privilege of speaking to him, I…",
+    "publie_le": "2026-12-21T15:05:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
     "id": "757c8b0c98d0375e",
     "source": "ActuGaming",
     "type": "presse",
@@ -361,6 +669,39 @@
     "resume": "According to Greek Historian Herodotus, after a storm destroyed the pontoon bridges his army was using to invade Greece, Xerxes I ordered his men to whip the ocean 300 times. As I watch a wave roll over the top of my fortress in sandbox physics game Sandcastle, smoothing down the crisp edges of its crenellations, I can't help but sympathise with the Persian king. The sea, after all, is a big blue…",
     "publie_le": "2026-12-21T15:00:00+00:00",
     "collecte_le": "2026-12-21T17:01:06+00:00"
+  },
+  {
+    "id": "00faa49dcbf22d2a",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Artificial Review",
+    "lien": "https://www.ign.com/articles/artificial-movie-review",
+    "resume": "Artificial review: It’s the end of the world and ChatGPT feels fine.",
+    "publie_le": "2026-12-21T15:00:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "033424393542e452",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "I’ll Be Playing GTA 6 for Years – It’s the Latest Single-Player ‘Forever’ Game",
+    "lien": "https://www.ign.com/articles/ill-be-playing-gta-6-for-years-its-the-latest-single-player-forever-game",
+    "resume": "GTA 6 is the latest single-player game that can last \"forever\", joining the likes of Elden Ring, Baldur's Gate 3, and Zelda: Tears of the Kingdom.",
+    "publie_le": "2026-12-21T15:00:00+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
+  },
+  {
+    "id": "e41846d4dd639333",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Astartes 2 Shows the Immense Scale of a Space Hulk in a Way Warhammer 40,000 Never Has Before",
+    "lien": "https://www.ign.com/articles/astartes-2-shows-the-immense-scale-of-a-space-hulk-in-a-way-warhammer-40000-never-has-before",
+    "resume": "Astartes 2 — perhaps the most-anticipated Warhammer 40,000 animation ever — has finally dropped, and in it we get our best look at the immense scale of a Space Hulk like never before.",
+    "publie_le": "2026-12-21T14:56:25+00:00",
+    "collecte_le": "2026-12-21T18:46:14+00:00"
   },
   {
     "id": "1a30b44c660f39cd",

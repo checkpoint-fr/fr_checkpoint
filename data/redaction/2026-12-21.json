@@ -133,5 +133,175 @@
       "message_id": 955,
       "envoye_le": "2026-12-21T17:07:17+00:00"
     }
+  },
+  {
+    "sujet_id": "d99a81ff55f6",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "PS5 : Sony n'aura pas à rembourser les joueurs",
+    "sous_titre": "Un juge américain rejette le recours collectif lié aux hausses de prix causées par les taxes",
+    "points": [
+      {
+        "titre": "Plainte rejetée en justice",
+        "texte": "Le juge Charles Breyer a rejeté la plainte collective qui exigeait que Sony partage avec ses clients les remboursements de taxes douanières perçus de l'État américain."
+      },
+      {
+        "titre": "508 millions conservés",
+        "texte": "Après l'invalidation des taxes douanières par la Cour suprême, Sony a touché 508 millions de dollars sans reverser le moindre centime aux acheteurs de PS5."
+      },
+      {
+        "titre": "Xbox et Nintendo concernés",
+        "texte": "Une action similaire contre Microsoft a été abandonnée par le plaignant, tandis que la procédure visant Nintendo reste pour l'instant en suspens."
+      }
+    ],
+    "a_retenir": "Les joueurs ayant payé leur console au prix fort ne toucheront aucun dédommagement de Sony.",
+    "voix": {
+      "couverture": "Sony ne remboursera pas les joueurs après l'annulation des taxes américaines.",
+      "points": [
+        "Un juge américain vient de rejeter la plainte collective déposée contre le constructeur.",
+        "Sony garde donc les cinq cent huit millions de dollars reversés par le gouvernement américain.",
+        "Microsoft et Nintendo étaient aussi visés par des plaintes similaires concernant ces taxes."
+      ],
+      "retenir": "Les constructeurs gardent les consoles au prix fort et conservent l'argent des remboursements."
+    },
+    "prononciation": {},
+    "legende": "Mauvaise nouvelle pour les joueurs qui espéraient récupérer une partie de leur argent aux États-Unis.\n\nAprès l'invalidation par la Cour suprême des taxes douanières imposées en 2025, Sony a récupéré 508 millions de dollars auprès du gouvernement fédéral. Malgré la hausse tarifaire appliquée aux PS5, le constructeur a conservé l'intégralité de cette somme. Le juge fédéral Charles Breyer vient de rejeter la plainte collective des consommateurs, estimant que Sony ne leur devait rien.\n\nDu côté de la concurrence, une procédure identique contre Xbox a été abandonnée volontairement par le plaignant, tandis que l'action visant Nintendo suit encore son cours.\n\nTrouves-tu normal que les constructeurs gardent ces remboursements sans dédommager les joueurs ?\n\nSources : GamesRadar, VGC, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #ps5 #playstation #sony #playstation5 #xbox #nintendo #hardware",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/sony-doesnt-owe-customers-any-tariff-refunds-judge-rules-in-playstation-lawsuit/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling"
+      }
+    ],
+    "score_tri": 2.69,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-21T18:46:22+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.8,
+    "voix_off": true,
+    "video": "data/videos/d99a81ff55f6.mp4",
+    "telegram": {
+      "message_id": 960,
+      "envoye_le": "2026-12-21T18:55:13+00:00"
+    }
+  },
+  {
+    "sujet_id": "cf565be27f30",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Capcom veut relancer Onimusha plus régulièrement",
+    "sous_titre": "Le succès de Way of the Sword donne des idées au studio pour l'avenir de la licence",
+    "points": [
+      {
+        "titre": "Deux millions de ventes",
+        "texte": "Onimusha: Way of the Sword a atteint deux millions de ventes, offrant des bases solides pour le futur de la franchise."
+      },
+      {
+        "titre": "Des sorties plus fréquentes",
+        "texte": "Le producteur Akihito Kadowaki souhaite des sorties régulières, que ce soit via des jeux, des films ou des animés."
+      },
+      {
+        "titre": "Pas de suite confirmée",
+        "texte": "Rien n'est encore en préparation mais l'équipe espère ne plus devoir attendre aussi longtemps pour les prochains projets."
+      }
+    ],
+    "a_retenir": "Capcom espère enchaîner plus rapidement pour les futurs projets de la licence Onimusha.",
+    "voix": {
+      "couverture": "Capcom veut relancer Onimusha plus régulièrement à l'avenir",
+      "points": [
+        "Le jeu a dépassé les deux millions de ventes et offre de solides bases pour la suite",
+        "Le producteur souhaite des sorties régulières en jeux, en films ou en animés",
+        "Aucune suite n'est officialisée pour le moment mais l'équipe veut éviter de trop longs délais"
+      ],
+      "retenir": "La franchise Onimusha pourrait enfin faire un retour en force dans les prochaines années"
+    },
+    "prononciation": {
+      "Onimusha": "Onimoucha",
+      "Way of the Sword": "Wé of ze Sorde"
+    },
+    "legende": "Bonne nouvelle pour les fans de samouraïs, Capcom aimerait faire revenir Onimusha sur le devant de la scène de manière beaucoup plus régulière. Après le succès de Onimusha: Way of the Sword et ses deux millions de ventes, l'équipe espère ne plus laisser passer autant de temps entre chaque sortie. Entre jeux, films ou animés, la franchise pourrait bien s'installer durablement dans le paysage vidéoludique. Et toi, tu as aimé le dernier épisode ?\n\nSources : ActuGaming, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #Onimusha #Capcom #Switch2 #PC #PlayStation #Xbox #Action",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/capcom-ne-veut-pas-vous-faire-attendre-20-ans-avant-le-prochain-jeu-onimusha-843556/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk"
+      }
+    ],
+    "score_tri": 2.11,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-21T18:46:22+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.5,
+    "voix_off": true,
+    "video": "data/videos/cf565be27f30.mp4",
+    "telegram": {
+      "message_id": 962,
+      "envoye_le": "2026-12-21T18:55:15+00:00"
+    }
+  },
+  {
+    "sujet_id": "f040f55f2ef3",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Tom Holland balance sur les coupes de Spider-Man: Brand New Day",
+    "sous_titre": "Les retours des tests spectateurs ont failli gâcher le film selon l'acteur",
+    "points": [
+      {
+        "titre": "Un premier montage parfait",
+        "texte": "Le premier montage de Spider-Man: Brand New Day a récolté une ovation debout des patrons de Sony et Marvel."
+      },
+      {
+        "titre": "Des modifications cauchemardesques",
+        "texte": "Suite aux projections tests, le film a été remonté et cette version a été qualifiée d'horrible par Tom Holland."
+      },
+      {
+        "titre": "Douze versions différentes",
+        "texte": "Le réalisateur Destin Cretton a préféré écouter les spectateurs, menant à dix ou douze modifications du long-métrage."
+      }
+    ],
+    "a_retenir": "Le film a cartonné avec plus de deux milliards et demi de dollars récoltés au box-office mondial.",
+    "voix": {
+      "couverture": "Les projections tests de Spider-Man: Brand New Day ont failli tout gâcher selon Tom Holland.",
+      "points": [
+        "Le tout premier montage avait pourtant conquis les patrons de Sony et de Marvel.",
+        "Les modifications demandées par le public ont ensuite donné une version jugée horrible.",
+        "Le réalisateur a finalement supervisé jusqu'à douze versions différentes du film."
+      ],
+      "retenir": "Un choix payant puisque le film a cartonné avec plus de deux milliards et demi de dollars."
+    },
+    "prononciation": {
+      "Spider-Man: Brand New Day": "Spaïdeur-Manne Brand Niou Dé",
+      "Destin Cretton": "Destine Crétonne"
+    },
+    "legende": "Tu savais que Spider-Man: Brand New Day aurait pu être totalement différent ? Invité sur la chaîne de son frère Sam, Tom Holland a révélé que les retours des projections tests avaient bien failli ruiner le long-métrage. Si le premier montage avait conquis les pontes de Sony et de Marvel, les nombreux changements imposés par la suite lui ont fait passer un sale quart d'heure.\n\nHeureusement, le réalisateur Destin Cretton a su intégrer les bonnes idées du public à travers une dizaine de versions différentes. Un pari payant puisque le film s'est imposé comme un carton monumental au cinéma en engrangeant plus de deux milliards et demi de dollars à travers le monde.\n\nEt toi, tu aurais aimé voir le tout premier montage du film ?\n\nSources : Polygon, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #SpiderMan #TomHolland #Marvel #Sony #Disney #Cinema #MarvelStudios",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/spider-man-brand-new-day-test-screenings-tom-holland/"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/marvel-movies/tom-holland-says-spider-man-brand-new-day-went-through-10-12-different-edits-after-test-screenings-and-the-results-were-horrendous/"
+      }
+    ],
+    "score_tri": 1.83,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-21T18:46:22+00:00",
+    "alertes": []
   }
 ]

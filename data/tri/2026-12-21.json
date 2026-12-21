@@ -154,5 +154,177 @@
     ],
     "propose_le": "2026-12-21T17:01:13+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "customers",
+      "doesn",
+      "government",
+      "judge",
+      "lawsuit",
+      "refunds",
+      "rules",
+      "sony",
+      "tariff"
+    ],
+    "titre": "Sony doesn't owe customers any tariff refunds, judge rules in PlayStation lawsuit",
+    "score": 2.69,
+    "nb_sources": 3,
+    "sources": [
+      "Eurogamer",
+      "GamesRadar",
+      "VGC"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-21T16:54:41+00:00",
+    "mots_cles": [
+      "rules",
+      "doesn",
+      "customers",
+      "government",
+      "judge",
+      "lawsuit",
+      "tariff",
+      "refunds"
+    ],
+    "articles": [
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Sony doesn't owe customers any tariff refunds, judge rules in PlayStation lawsuit",
+        "lien": "https://www.gamesradar.com/games/sony-doesnt-owe-customers-any-tariff-refunds-judge-rules-in-playstation-lawsuit/",
+        "resume": "A similar Xbox suit is on its last legs as the plaintiff has dismissed his claims",
+        "publie_le": "2026-12-21T16:54:41+00:00"
+      },
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Sony doesn’t have to pay back PlayStation customers for tariff refunds from the US government, judge rules",
+        "lien": "https://www.videogameschronicle.com/news/sony-doesnt-have-to-pay-back-playstation-customers-for-tariff-refunds-from-the-us-government-judge-rules/",
+        "resume": "A lawsuit argued that Sony should have to pay back the difference after Trump's tariffs were struck down",
+        "publie_le": "2026-12-21T10:34:52+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Judge says consumers aren't owed US tariff refunds, dismissing lawsuit and ruling in Sony's favour",
+        "lien": "https://www.eurogamer.net/sony-playstation-us-tariff-refunds-case-judge-ruling",
+        "resume": "Sony has won in the lawsuit brought against it by consumers requesting it pass on tariff refunds it received from the US government. Read more",
+        "publie_le": "2026-12-21T09:29:10+00:00"
+      }
+    ],
+    "propose_le": "2026-12-21T18:46:21+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "20",
+      "capcom",
+      "onimusha",
+      "sword",
+      "way"
+    ],
+    "titre": "Capcom ne veut pas vous faire attendre 20 ans avant le prochain jeu Onimusha",
+    "score": 2.11,
+    "nb_sources": 2,
+    "sources": [
+      "ActuGaming",
+      "Eurogamer"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-21T15:50:06+00:00",
+    "mots_cles": [
+      "onimusha",
+      "sword",
+      "capcom",
+      "20",
+      "way"
+    ],
+    "articles": [
+      {
+        "source": "ActuGaming",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Capcom ne veut pas vous faire attendre 20 ans avant le prochain jeu Onimusha",
+        "lien": "https://www.actugaming.net/capcom-ne-veut-pas-vous-faire-attendre-20-ans-avant-le-prochain-jeu-onimusha-843556/",
+        "resume": "ActuGaming.net Capcom ne veut pas vous faire attendre 20 ans avant le prochain jeu Onimusha Avec ses deux millions de ventes, Onimusha: Way of the Sword semble avoir posé des […] L'article Capcom ne veut pas vous faire attendre 20 ans avant le prochain jeu Onimusha est disponible sur ActuGaming.net",
+        "publie_le": "2026-12-21T15:50:06+00:00"
+      },
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Capcom wants more Onimusha, and if it does do a sequel to Way of the Sword, hopes it won't take another six years to make",
+        "lien": "https://www.eurogamer.net/capcom-onimusha-way-of-the-sword-sequel-releases-talk",
+        "resume": "There were 20 years between the release of Onimusha: Way of the Sword and its most recent mainline predecessor, Onimusha: Dawn of Dreams. It's a gap so large the series was considered dormant, until Capcom surprised everyone with Way of the Sword's reveal in 2024 . Read more",
+        "publie_le": "2026-12-21T13:59:10+00:00"
+      }
+    ],
+    "propose_le": "2026-12-21T18:46:21+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "brand",
+      "day",
+      "holland",
+      "horrendous",
+      "man",
+      "says",
+      "screening",
+      "spider",
+      "tom"
+    ],
+    "titre": "Tom Holland Says Test Screenings Nearly Led to 'Horrendous' Spider-Man: Brand New Day",
+    "score": 1.83,
+    "nb_sources": 2,
+    "sources": [
+      "GamesRadar",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-21T17:15:28+00:00",
+    "mots_cles": [
+      "holland",
+      "brand",
+      "tom",
+      "screening",
+      "horrendous",
+      "day",
+      "spider",
+      "man"
+    ],
+    "articles": [
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Tom Holland Says Test Screenings Nearly Led to 'Horrendous' Spider-Man: Brand New Day",
+        "lien": "https://www.polygon.com/spider-man-brand-new-day-test-screenings-tom-holland/",
+        "resume": "In a recent podcast, Tom Holland said that Spider-Man: Brand New Day received several cuts in response to test screening feedback.",
+        "publie_le": "2026-12-21T17:15:28+00:00"
+      },
+      {
+        "source": "GamesRadar",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Tom Holland says Spider-Man: Brand New Day test screening edits were \"horrendous\"",
+        "lien": "https://www.gamesradar.com/entertainment/marvel-movies/tom-holland-says-spider-man-brand-new-day-went-through-10-12-different-edits-after-test-screenings-and-the-results-were-horrendous/",
+        "resume": "Spider-Man: Brand New Day could have been much worse",
+        "publie_le": "2026-12-21T12:01:58+00:00"
+      }
+    ],
+    "propose_le": "2026-12-21T18:46:21+00:00",
+    "creneau": "actu_soir"
   }
 ]
