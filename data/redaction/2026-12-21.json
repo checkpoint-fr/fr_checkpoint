@@ -1,0 +1,137 @@
+[
+  {
+    "sujet_id": "5e0e329722e1",
+    "statut": "ecarte",
+    "motif": "réponse de l'IA incomplète",
+    "statut_info": "rumeur",
+    "accroche": "La police de GTA VI a un gros problème",
+    "sous_titre": "Les joueurs en ont assez de voir les forces de l'ordre ignorer les PNJ ennemis",
+    "points": [],
+    "a_retenir": "Les joueurs demandent à Rockstar de corriger ce comportement jugé injuste.",
+    "voix": {
+      "couverture": "Dans GTA VI, les joueurs trouvent que la police ne fait pas du tout son travail.",
+      "points": [
+        "Des extraits montrent les policiers ignorer les gangs qui tirent sur Jason et Lucia.",
+        "Même pendant les courses, les forces de l'ordre ciblent uniquement le joueur et pas les rivaux.",
+        "Les joueurs espèrent qu'il s'agit d'un bug que Rockstar va corriger rapidement."
+      ],
+      "retenir": "La communauté demande à Rockstar de revoir le comportement des policiers dans le jeu."
+    },
+    "prononciation": {},
+    "legende": "La police de GTA VI fait beaucoup parler d'elle auprès de la communauté. Selon plusieurs clips partagés sur Reddit, les forces de l'ordre de Vice City semblent ignorer totalement les criminels et les PNJ hostiles pour s'en prendre uniquement à Jason et Lucia. Certains joueurs racontent même avoir vu des policiers rouler aux côtés de membres de gangs armés sans réagir, ou cibler uniquement le joueur lors de courses poursuites. Une situation frustrante qui pousse les fans à espérer un correctif rapide de la part de Rockstar pour rééquilibrer le comportement des autorités dans le jeu. Et toi, tu as remarqué ce souci avec la police en jouant ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #ViceCity #JasonetLucia #Leonida #actualite",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-plead-with-rockstar-please-make-the-cops-do-their-job/"
+      }
+    ],
+    "score_tri": 0.98,
+    "creneau": "gta6",
+    "redige_le": "2026-12-21T17:01:13+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "a90c663c39c4",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Trouver la moto Avarus Monarque dans GTA VI",
+    "sous_titre": "Nos conseils pour récupérer ce véhicule unique et survivre aux bikers.",
+    "points": [
+      {
+        "titre": "Une moto unique à dénicher",
+        "texte": "L'Avarus Monarque fait partie des véhicules remarquables à récupérer lors d'une opportunité de cambriolage dans GTA VI."
+      },
+      {
+        "titre": "Affronter les bikers",
+        "texte": "Prépare-toi à faire face à une horde de bikers particulièrement énervés pour espérer mettre la main sur le deux-roues."
+      },
+      {
+        "titre": "Faciliter la récupération",
+        "texte": "Suis nos indications pour trouver l'emplacement exact de ce modèle unique et réussir ton coup sans encombre."
+      }
+    ],
+    "a_retenir": "Sois prêt à affronter les bikers pour récupérer l'Avarus Monarque dans GTA VI.",
+    "voix": {
+      "couverture": "Tu veux récupérer la moto Avarus Monarque dans GTA VI ?",
+      "points": [
+        "Ce modèle unique se cache dans une opportunité de cambriolage.",
+        "Prépare-toi à affronter une horde de bikers très énervés.",
+        "Suis bien nos indications pour réussir ton coup facilement."
+      ],
+      "retenir": "Sois prêt à te battre pour ajouter cette moto à ta collection."
+    },
+    "prononciation": {},
+    "legende": "Tu cherches à mettre la main sur l'Avarus Monarque dans GTA VI ? Ce véhicule unique se cache au milieu d'une opportunité de cambriolage.\n\nMais attention, il va falloir te battre contre une horde de bikers énervés pour réussir à repartir avec ton magot. On t'explique comment dénicher cette moto sans te faire surprendre par les ennemis.\n\nEt toi, tu as déjà repéré les meilleurs véhicules du jeu ?\n\nSources : JV\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #Rockstar #JeuxVideo #ActualiteGaming #PlayStation5 #XboxSeriesX #Action",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2121299/avarus-monarque-gta-6-ou-trouver-cette-moto-unique.htm"
+      }
+    ],
+    "score_tri": 0.91,
+    "creneau": "gta6",
+    "redige_le": "2026-12-21T17:01:13+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 21.2,
+    "voix_off": true,
+    "video": "data/videos/a90c663c39c4.mp4",
+    "telegram": {
+      "message_id": 953,
+      "envoye_le": "2026-12-21T17:07:16+00:00"
+    }
+  },
+  {
+    "sujet_id": "2f61435409aa",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Sauver la députée Fitzroy dans GTA VI",
+    "sous_titre": "Découvre l'impact de ce choix crucial lors de la mission Protective Custody.",
+    "points": [
+      {
+        "titre": "La mission du grand final",
+        "texte": "Vers la fin du chapitre 5, Jason se retrouve en prison et doit s'évader avec la députée Fitzroy après l'attaque de Mendez."
+      },
+      {
+        "titre": "Faire le bon choix",
+        "texte": "Durant la fusillade, tu dois abattre rapidement les policiers pour empêcher qu'ils n'achèvent Fitzroy sous tes yeux."
+      },
+      {
+        "titre": "Quelles conséquences ?",
+        "texte": "Sauver ou laisser mourir la députée modifie uniquement la cinématique finale de Jason, sans impacter ta fin de jeu."
+      }
+    ],
+    "a_retenir": "Ton choix change la cinématique avec Jason, mais pas ton profil criminel ni la fin globale.",
+    "voix": {
+      "couverture": "Tu te demandes si tu dois sauver la députée Fitzroy dans GTA VI ?",
+      "points": [
+        "Dans la mission Protective Custody du chapitre cinq, Jason et Fitzroy s'évadent de prison.",
+        "Tu dois éliminer les policiers à temps pour empêcher qu'ils n'achèvent la députée blessée.",
+        "Sauver Fitzroy change seulement sa dernière cinématique avec Jason, sans bloquer la suite."
+      ],
+      "retenir": "Ton choix modifie juste une cinématique, sans impacter ton aventure."
+    },
+    "prononciation": {},
+    "legende": "Tu te demandes si tu dois sauver la députée Fitzroy dans GTA VI ? Lors de la mission Protective Custody du chapitre 5, Jason traverse une épreuve difficile en prison aux côtés de Fitzroy. Face aux hommes de Mendez, tu disposes d'un court instant pour agir et éliminer les assaillants avant qu'ils ne l'éliminent.\n\nSache que si tu fais le choix de la laisser mourir ou de la sauver, cela change seulement la toute dernière interaction entre Jason et elle. Ton profil criminel reste intact et la suite de l'aventure ne change pas d'un pouce.\n\nEt toi, tu as choisi de la sauver lors de ton passage en prison ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #Leonida #JasonEtLucia #ActuGaming #PlayStation5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-deputy-fitzroy-save-should-you-protective-custody/"
+      }
+    ],
+    "score_tri": 0.89,
+    "creneau": "gta6",
+    "redige_le": "2026-12-21T17:01:13+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.5,
+    "voix_off": true,
+    "video": "data/videos/2f61435409aa.mp4",
+    "telegram": {
+      "message_id": 955,
+      "envoye_le": "2026-12-21T17:07:17+00:00"
+    }
+  }
+]
