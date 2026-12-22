@@ -136,7 +136,7 @@
   },
   {
     "sujet_id": "d99a81ff55f6",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "PS5 : Sony n'aura pas à rembourser les joueurs",
@@ -196,7 +196,7 @@
   },
   {
     "sujet_id": "cf565be27f30",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Capcom veut relancer Onimusha plus régulièrement",

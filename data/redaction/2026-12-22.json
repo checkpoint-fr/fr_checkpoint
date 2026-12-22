@@ -1,0 +1,344 @@
+[
+  {
+    "sujet_id": "2f6e488a53f1",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "GTA VI annonce de nouveaux produits dérivés",
+    "sous_titre": "Rockstar s'associe à Sideshow Collectibles pour lancer des figurines officielles",
+    "points": [
+      {
+        "titre": "Des figurines de collection",
+        "texte": "Rockstar a officialisé un partenariat avec Sideshow Collectibles pour concevoir des figurines articulées tirées de GTA VI."
+      },
+      {
+        "titre": "Un précédent avec Claude",
+        "texte": "Les deux entreprises avaient déjà collaboré pour le dixième anniversaire de GTA III en sortant une figurine à l'échelle un sixième."
+      },
+      {
+        "titre": "Le multijoueur et le PC attendus",
+        "texte": "Malgré cette annonce de merchandising, Rockstar n'a encore rien officialisé concernant le mode multijoueur ou l'arrivée du jeu sur PC."
+      }
+    ],
+    "a_retenir": "Rockstar mise sur le merchandising avec Sideshow, tandis que les annonces PC et multijoueur se font toujours attendre",
+    "voix": {
+      "couverture": "GTA VI s'offre une gamme de figurines officielles avec Sideshow Collectibles.",
+      "points": [
+        "Rockstar annonce un partenariat pour créer des figurines articulées dédiées au titre.",
+        "Le fabricant avait déjà produit une figurine de Claude pour les dix ans du troisième épisode.",
+        "Les joueurs attendent surtout des nouvelles officielles concernant le multijoueur et la version PC."
+      ],
+      "retenir": "Les produits dérivés arrivent, mais les infos majeures restent pour l'instant secrètes."
+    },
+    "prononciation": {
+      "Sideshow Collectibles": "Saïdecho Kolèktibeulz",
+      "Sideshow": "Saïdecho"
+    },
+    "legende": "De nouvelles figurines officielles débarquent pour GTA VI ! 🎮\n\nRockstar s'associe avec Sideshow Collectibles pour lancer une gamme de figurines inspirées du jeu. Les deux marques avaient déjà travaillé ensemble à l'époque pour fêter les dix ans de GTA III avec une statuette de Claude.\n\nPendant ce temps, les joueurs surveillent toujours la moindre nouvelle concernant la version PC et le multijoueur, pour lesquels le studio n'a encore fait aucune annonce officielle. ⏳\n\nTu collectionnes ce genre de figurines chez toi ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #sideshowcollectibles #figurine #actionfigure #sideshow",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/"
+      }
+    ],
+    "score_tri": 0.9,
+    "creneau": "gta6",
+    "redige_le": "2026-12-22T20:52:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.1,
+    "voix_off": true,
+    "video": "data/videos/2f6e488a53f1.mp4",
+    "telegram": {
+      "message_id": 967,
+      "envoye_le": "2026-12-22T20:57:16+00:00"
+    }
+  },
+  {
+    "sujet_id": "8fb85dd00b75",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Fable : un lancement ambitieux prévu pour 2027",
+    "sous_titre": "IGN analyse le retour d'Albion et son positionnement stratégique juste après GTA VI.",
+    "points": [
+      {
+        "titre": "Une sortie visée début 2027",
+        "texte": "D'après IGN, le reboot de Fable arriverait en février 2027, seulement 96 jours après la déferlante de GTA VI."
+      },
+      {
+        "titre": "Un monde très simulé",
+        "texte": "Le titre mise sur une approche ambitieuse en simulant une population entière de PNJ avec leurs propres goûts et aversions."
+      },
+      {
+        "titre": "Playground Games aux commandes",
+        "texte": "L'équipe derrière la saga Forza Horizon doit prouver sa capacité à faire revivre une aventure solo culte pour Xbox."
+      }
+    ],
+    "a_retenir": "Fable prépare son grand retour pour février 2027 avec la promesse d'un monde vivant et réactif.",
+    "voix": {
+      "couverture": "Fable prépare enfin son grand retour et la barre s'annonce très haute !",
+      "points": [
+        "Selon IGN, le reboot de Fable viserait une sortie en février 2027, juste après GTA VI.",
+        "Le jeu promet une simulation poussée avec des habitants réagissant selon leurs propres affinités.",
+        "Playground Games, le studio de Forza Horizon, relève le défi d'adapter ce classique sur Xbox."
+      ],
+      "retenir": "Reste à voir si Albion saura marquer une toute nouvelle génération de joueurs."
+    },
+    "prononciation": {
+      "Fable": "Fébeul",
+      "Playground Games": "Pley-graounde Guêmz"
+    },
+    "legende": "Le grand retour d'Albion commence à se préciser. Selon une analyse publiée par IGN, le reboot très attendu de Fable pourrait débarquer dès février 2027, quelques mois à peine après l'ouragan GTA VI.\n\nAux commandes du projet, on retrouve le studio Playground Games, jusqu'ici réputé pour la franchise Forza Horizon. Leur objectif est clair : réinventer cette aventure solo culte grâce à une simulation poussée de ses habitants, chacun ayant ses propres affinités pour rendre l'univers plus vivant que jamais.\n\nAprès des années d'attente, ce retour s'annonce comme l'un des rendez-vous majeurs de la génération Xbox.\n\nEt toi, tu crois au retour en force de Fable ?\n\nSources : IGN\n\n#checkpointfr #jeuxvideo #gaming #fable #fablereboot #playgroundgames #xbox #xboxseries #actionrpg #openworld",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-return"
+      }
+    ],
+    "score_tri": 0.85,
+    "creneau": "gta6",
+    "redige_le": "2026-12-22T20:52:52+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 31.7,
+    "voix_off": true,
+    "video": "data/videos/8fb85dd00b75.mp4",
+    "telegram": {
+      "message_id": 969,
+      "envoye_le": "2026-12-22T20:57:18+00:00"
+    }
+  },
+  {
+    "sujet_id": "aa848f8df226",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La derniere planque de GTA VI se devoile",
+    "sous_titre": "Rockstar detaille le penthouse de Jason et Lucia dans le chapitre 5 du jeu",
+    "points": [
+      {
+        "titre": "Un penthouse immense",
+        "texte": "Au cours du chapitre 5, les joueurs obtiennent la plus grande planque jamais vue dans la saga, equipee d'un helicoptere et de supercars."
+      },
+      {
+        "titre": "Le prix de la liberte",
+        "texte": "Malgré ce luxe incroyable, les personnages se retrouvent coinces et prives de liberte jusqu'a la fin de leur mission avec leur bienfaiteur."
+      },
+      {
+        "titre": "Un contraste voulu",
+        "texte": "Rob Nelson explique que Rockstar a voulu briser le sentiment de puissance habituel pour creer une tension narrative forte."
+      }
+    ],
+    "a_retenir": "Une fois l'histoire terminee, les joueurs peuvent retrouver leur partie precedente et profiter librement de tous ces joujoux.",
+    "voix": {
+      "couverture": "Rockstar se confie sur la planque finale de GTA VI",
+      "points": [
+        "Le chapitre 5 propose le plus grand penthouse jamais vu dans la franchise",
+        "Vehicules de luxe et helicoptere sont de la partie mais la liberte en moins",
+        "Le studio a voulu inverser la sensation de puissance habituelle du joueur"
+      ],
+      "retenir": "Une fois l'aventure bouclee, il sera possible de retrouver ses joujoux librement"
+    },
+    "prononciation": {},
+    "legende": "Rockstar vient de donner de nouveaux details sur la planque finale de GTA VI et les choix narratifs du studio. Dans le chapitre 5, Jason et Lucia emménagent dans un penthouse ultra luxueux offrant une vue imprenable sur Vice City, avec garage rempli de supercars et hélicoptère.\n\nMais derrière ce décor de rêve se cache un piège : les personnages y sont prisonniers en attendant de boucler leur mission. Un choix artistique assumé pour casser la puissance habituelle du joueur.\n\nEt toi, hâte de découvrir cette planque ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #Rockstar #ViceCity #JasonetLucia #PS5 #XboxSeriesX #OpenWorld",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom/"
+      }
+    ],
+    "score_tri": 0.83,
+    "creneau": "gta6",
+    "redige_le": "2026-12-22T20:52:52+00:00",
+    "alertes": [
+      "a_retenir : 125/120 car."
+    ],
+    "defauts_voix": [],
+    "duree": 24.7,
+    "voix_off": true,
+    "video": "data/videos/aa848f8df226.mp4",
+    "telegram": {
+      "message_id": 971,
+      "envoye_le": "2026-12-22T20:57:20+00:00"
+    }
+  },
+  {
+    "sujet_id": "dee5279233f5",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "Le film The Legend of Zelda se dévoile enfin",
+    "sous_titre": "Nintendo a diffusé la toute première bande-annonce de son adaptation au cinéma",
+    "points": [
+      {
+        "titre": "Un premier aperçu officiel",
+        "texte": "Nintendo a révélé la bande-annonce du film en prises de vues réelles The Legend of Zelda, dont la sortie en salles est prévue pour le 30 avril."
+      },
+      {
+        "titre": "Le casting dévoilé",
+        "texte": "Aux côtés de Link et Zelda, Uli Latukefu incarne Ganondorf, Dichen Lachman joue Impa et Simon Helberg prête ses traits à Terry."
+      },
+      {
+        "titre": "L'hommage à Sam Neill",
+        "texte": "Shigeru Miyamoto a salué la mémoire de l'acteur Sam Neill, disparu en juillet, qui tient ici l'un de ses derniers rôles à l'écran en interprétant le Roi Rhoam."
+      }
+    ],
+    "a_retenir": "The Legend of Zelda sortira au cinéma le 30 avril avec un hommage appuyé à Sam Neill.",
+    "voix": {
+      "couverture": "Le tout premier trailer du film Zelda vient enfin d'être dévoilé.",
+      "points": [
+        "Nintendo a diffusé les premières images de son adaptation en prises de vues réelles au cinéma.",
+        "On y découvre le casting complet avec Ganondorf, Impa ou encore le marchand Terry.",
+        "Shigeru Miyamoto a tenu à rendre un hommage émouvant au regretté Sam Neill, qui joue le Roi Rhoam."
+      ],
+      "retenir": "Le film The Legend of Zelda est attendu en salles le trente avril."
+    },
+    "prononciation": {
+      "trailer": "treyleur",
+      "Sam Neill": "Sam Nille",
+      "Rhoam": "Rome"
+    },
+    "legende": "La première bande-annonce du film The Legend of Zelda vient d'être partagée par Nintendo lors d'un Nintendo Direct spécial. 🎬\n\nLe réalisateur Wes Ball propose un monde inspiré à la fois de Breath of the Wild et d'Ocarina of Time, avec la Triforce et l'Épée de légende au centre de l'intrigue.\n\nShigeru Miyamoto a également tenu à rendre un hommage appuyé à l'acteur Sam Neill, décédé en juillet dernier, qui incarne le Roi Rhoam dans ce qui sera l'une de ses ultimes apparitions à l'écran.\n\nQue penses-tu des premières images de ce film en live-action ?\n\nSources : IGN, GamesRadar, Eurogamer\n\n#checkpointfr #jeuxvideo #gaming #thelegendofzelda #zelda #nintendo #shigerumiyamoto #samneill #zeldateam",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/sam-neill-legend-of-zelda-direct-tribute"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/live-action-movies/nintendo-pays-tribute-to-the-late-sam-neill-after-the-legend-of-zelda-movie-trailer-drops/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
+      }
+    ],
+    "score_tri": 2.26,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-22T20:57:27+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "4f8c74ce2390",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Forza Horizon 6 dévoile sa gigantesque extension",
+    "sous_titre": "Playground Games met le cap sur l'île d'Okinawa avec Racers Paradise dès janvier 2027",
+    "points": [
+      {
+        "titre": "La plus vaste carte du studio",
+        "texte": "Direction Okinawa et sa ville Naha. L'extension propose des plages, de la jungle, des dunes et des passages où l'on roule directement dans la mer peu profonde."
+      },
+      {
+        "titre": "Des bruitages insolites",
+        "texte": "Pour coller à la culture locale, l'équipe audio a écrasé de vrais ananas sur des carrosseries. Le jeu intègre aussi des routes musicales et du reggae."
+      },
+      {
+        "titre": "Sortie fin janvier sur toutes les plateformes",
+        "texte": "Racers Paradise arrive le 21 janvier 2027 sur Xbox Series, PC et PS5 à 29,99 euros avec 10 véhicules inédits. Elle sera incluse dans l'édition Premium."
+      }
+    ],
+    "a_retenir": "Forza Horizon 6 s'offre sa plus grande extension à Okinawa dès le 21 janvier 2027",
+    "voix": {
+      "couverture": "Forza Horizon 6 met le cap sur les plages japonaises avec sa première extension.",
+      "points": [
+        "L'archipel d'Okinawa proposera la plus vaste carte jamais créée pour une extension par le studio.",
+        "L'équipe audio est allée jusqu'à écraser de vrais ananas sur les voitures pour les sons.",
+        "Le contenu arrive le vingt-et-un janvier deux mille vingt-sept au prix de trente euros."
+      ],
+      "retenir": "Rendez-vous en janvier pour rouler les pieds dans l'eau à Okinawa."
+    },
+    "prononciation": {
+      "Racers Paradise": "Reïceurs Paradaillece"
+    },
+    "legende": "Forza Horizon 6 prépare déjà sa première grande virée sous les tropiques 🌴\n\nPlayground Games a levé le voile sur Racers Paradise, une extension ambitieuse qui t'emmène sur l'archipel d'Okinawa. Au programme : la plus grande carte jamais conçue pour un DLC de la série, des traversées les roues dans l'eau, mais aussi des routes musicales et dix nouveaux bolides.\n\nLe studio a même poussé le sens du détail en écrasant de véritables ananas sur des carrosseries pour enregistrer les bruitages du décor. Le tout sera disponible le 21 janvier 2027 au prix de 29,99 euros sur consoles et PC.\n\nTu as hâte d'aller rouler sur les plages japonaises ?\n\nSources : Gamekult, JV\n\n#checkpointfr #jeuxvideo #gaming #forzahorizon6 #forzahorizon #playgroundgames #xboxseries #ps5 #jeudecourse",
+    "sources": [
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/forza-horizon-6-l-extension-racers-paradise-mettra-a-l-honneur-les-plages-le-reggae-et-les-ananas-ecrases-3050873640.html"
+      },
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2120946/forza-horizon-6-tous-les-details-qui-nous-hypent-pour-l-extension-du-meilleur-jeu-de-course-open-world.htm"
+      }
+    ],
+    "score_tri": 1.65,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-22T20:57:27+00:00",
+    "alertes": [
+      "point 3 titre : 45/40 car."
+    ],
+    "defauts_voix": [],
+    "duree": 28.0,
+    "voix_off": true,
+    "video": "data/videos/4f8c74ce2390.mp4",
+    "telegram": {
+      "message_id": 976,
+      "envoye_le": "2026-12-22T21:03:14+00:00"
+    }
+  },
+  {
+    "sujet_id": "8b939c3ba4bd",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le film The Legend of Zelda se montre dans une premiere bande-annonce",
+    "sous_titre": "Nintendo dévoile les premières images du film en live-action prévu pour le mois d'avril",
+    "points": [
+      {
+        "titre": "Une forte inspiration Breath of the Wild",
+        "texte": "La bande-annonce confirme que le long-métrage s'inspire largement de Breath of the Wild, avec aussi des clins d'œil à Ocarina of Time et Tears of the Kingdom."
+      },
+      {
+        "titre": "Des clins d'œil iconiques",
+        "texte": "On y aperçoit notamment la fameuse lune de sang ainsi qu'un appareil accroché à la poitrine de Link qui rappelle le réceptacle d'endurance."
+      },
+      {
+        "titre": "Aux commandes du projet",
+        "texte": "Ce film en live-action est réalisé par Wes Ball, connu pour son travail sur Le Labyrinthe, et sa sortie est attendue en avril."
+      }
+    ],
+    "a_retenir": "Le premier film The Legend of Zelda s'annonce très proche de l'univers de Breath of the Wild.",
+    "voix": {
+      "couverture": "Le film The Legend of Zelda se montre enfin dans une première bande-annonce.",
+      "points": [
+        "Le long-métrage s'inspire clairement de Breath of the Wild.",
+        "On y aperçoit la lune de sang et des références précises.",
+        "Le film est réalisé par Wes Ball et sortira en avril."
+      ],
+      "retenir": "Cette première adaptation promet de replonger les joueurs dans Hyrule."
+    },
+    "prononciation": {
+      "The Legend of Zelda": "The Légende of Zel-da",
+      "Breath of the Wild": "Bresfe of ze Waïlde",
+      "Ocarina of Time": "Ocarina of Time",
+      "Tears of the Kingdom": "Tirs of ze Kingdome",
+      "Wes Ball": "Wesse Balle"
+    },
+    "legende": "Le tout premier aperçu du film The Legend of Zelda vient enfin d'être dévoilé par Nintendo ! Cette adaptation en live-action, réalisée par Wes Ball, puise clairement son inspiration dans l'univers de Breath of the Wild. Entre paysages familiers, lune de sang menaçante et références visuelles bien cachées, les fans ont de quoi décrypter les images.\n\nPrévu pour le mois d'avril, ce projet intrigue autant qu'il divise la communauté. Attends-tu cette adaptation au tournant ou as-tu peur du résultat sur grand écran ? Dis-le-nous dans les commentaires !\n\nEt toi, tu iras voir le film au cinéma ?\n\nSources : Polygon, VGC\n\n#checkpointfr #jeuxvideo #gaming #Zelda #Nintendo #TheLegendOfZelda #Film #BreathOfTheWild #LiveAction",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/the-legend-of-zelda-movie-trailer-breakdown/"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/"
+      }
+    ],
+    "score_tri": 1.55,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-22T20:57:27+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 23.9,
+    "voix_off": true,
+    "video": "data/videos/8b939c3ba4bd.mp4",
+    "telegram": {
+      "message_id": 978,
+      "envoye_le": "2026-12-22T21:03:16+00:00"
+    }
+  }
+]
