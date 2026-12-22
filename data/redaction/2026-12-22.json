@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "2f6e488a53f1",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "GTA VI annonce de nouveaux produits dérivés",
@@ -56,7 +56,7 @@
   },
   {
     "sujet_id": "8fb85dd00b75",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Fable : un lancement ambitieux prévu pour 2027",
@@ -111,7 +111,7 @@
   },
   {
     "sujet_id": "aa848f8df226",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La derniere planque de GTA VI se devoile",
