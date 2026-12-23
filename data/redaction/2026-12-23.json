@@ -34,7 +34,7 @@
   },
   {
     "sujet_id": "541098081784",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Un étrange mystère dévoilé dans GTA VI",
@@ -89,7 +89,7 @@
   },
   {
     "sujet_id": "47b1e46b579c",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Panne Xbox : 13 millions de joueurs privés de GTA VI",
