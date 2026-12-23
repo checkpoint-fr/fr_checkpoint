@@ -1,0 +1,347 @@
+[
+  {
+    "sujet_id": "b2e71fe97b39",
+    "statut": "ecarte",
+    "motif": "réponse de l'IA incomplète",
+    "statut_info": "rumeur",
+    "accroche": "Les developpeurs impressionnes par les PNJ de GTA VI",
+    "sous_titre": "Selon plusieurs professionnels du secteur, les passants du jeu marquent une vraie revolution",
+    "points": [],
+    "a_retenir": "Les PNJ de GTA VI redéfinissent les standards du jeu vidéo d'après plusieurs développeurs.",
+    "voix": {
+      "couverture": "Les développeurs sont bluffés par les PNJ de GTA VI.",
+      "points": [
+        "Les passants ressemblent à de vraies personnes selon des professionnels.",
+        "L'intelligence artificielle réagit à la moindre de vos actions.",
+        "La technique du monde ouvert pousse les graphismes très loin."
+      ],
+      "retenir": "Le réalisme des habitants redéfinit totalement les standards actuels."
+    },
+    "prononciation": {
+      "Jason": "Djiçonne"
+    },
+    "legende": "Les professionnels du jeu vidéo n'en reviennent pas face aux détails des passants dans GTA VI ! D'après plusieurs retours de développeurs interrogés par des médias, les personnages non-joueurs de Leonida se comportent comme de vrais humains avec une variété impressionnante.\n\nContrairement à d'autres jeux où les habitants font office de simple décor, ici, chaque habitant réagit à tes faits et gestes. Mettre un masque et un chapeau dans une bijouterie attira par exemple immédiatement l'attention d'un agent de sécurité selon leurs témoignages.\n\nEt toi, que penses-tu de cette avancée pour les jeux en monde ouvert ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #Rockstar #Leonida #PlayStation5 #XboxSeriesX #OpenWorld",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable/"
+      }
+    ],
+    "score_tri": 0.96,
+    "creneau": "gta6",
+    "redige_le": "2026-12-23T20:44:30+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "541098081784",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Un étrange mystère dévoilé dans GTA VI",
+    "sous_titre": "Polygon partage les détails d'une énigme autour de quatre statues de chevaux",
+    "points": [
+      {
+        "titre": "L'énigme des quatre chevaux",
+        "texte": "D'après Polygon, une enquête mènerait au Monument de la suprématie de Leonida, situé au nord de Port Gellhorn, entouré de quatre statues de chevaux ornées de symboles."
+      },
+      {
+        "titre": "Un culte secret à débusquer",
+        "texte": "L'investigation impliquerait de déchiffrer des symboles, de photographier des écrans en jeu et de visiter une supérette à Watson Bay pour trouver le repaire d'une secte."
+      },
+      {
+        "titre": "Une récompense à la clé",
+        "texte": "Selon le média, résoudre ce jeu de piste permettrait d'obtenir un bonus tout en ouvrant la voie vers un mystère encore plus vaste dans l'État de Leonida."
+      }
+    ],
+    "a_retenir": "Une quête secrète pleine de symboles et de cultes attendrait les joueurs dans GTA VI",
+    "voix": {
+      "couverture": "Un premier mystère majeur de GTA VI vient d'être détaillé en ligne.",
+      "points": [
+        "Selon Polygon, une quête secrète tournerait autour de quatre statues de chevaux à Port Gellhorn.",
+        "Il faudrait déchiffrer des symboles et fouiller des ordinateurs pour démasquer une étrange secte.",
+        "Cette enquête rapporterait une récompense spéciale et cacherait une énigme encore plus vaste."
+      ],
+      "retenir": "Les secrets les plus sombres de Leonida commencent déjà à se dévoiler."
+    },
+    "prononciation": {
+      "Port Gellhorn": "Port Guell-horne",
+      "Leonida": "Léonnida"
+    },
+    "legende": "Les mystères emblématiques de Rockstar seraient bien de retour dans GTA VI.\n\nSelon un guide partagé par Polygon, une quête baptisée le mystère des quatre chevaux pousserait les joueurs à explorer le Monument de la suprématie de Leonida, au nord de Port Gellhorn. Entre symboles cryptiques, indices dissimulés sur des ordinateurs et culte secret, cette piste conduirait vers une récompense encore mystérieuse.\n\nCe type d'énigme ne serait en réalité que la partie visible d'un secret bien plus étendu disséminé sur la carte.\n\nTu aimes passer du temps à résoudre ces secrets dans les mondes ouverts ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #GTA #RockstarGames #Leonida #PortGellhorn #OpenWorld",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-23T20:44:30+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.4,
+    "voix_off": true,
+    "video": "data/videos/541098081784.mp4",
+    "telegram": {
+      "message_id": 983,
+      "envoye_le": "2026-12-23T20:48:18+00:00"
+    }
+  },
+  {
+    "sujet_id": "47b1e46b579c",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Panne Xbox : 13 millions de joueurs privés de GTA VI",
+    "sous_titre": "Une coupure mondiale des serveurs a bloqué l'accès à plusieurs jeux majeurs juste avant Noël",
+    "points": [
+      {
+        "titre": "Une panne mondiale chez Xbox",
+        "texte": "À quelques jours des fêtes de Noël, un incident technique majeur sur les serveurs de Microsoft a touché environ 13 millions d'utilisateurs à travers le monde."
+      },
+      {
+        "titre": "Des jeux majeurs inaccessibles",
+        "texte": "Les joueurs se sont retrouvés dans l'impossibilité de lancer leurs titres favoris, notamment des succès comme GTA VI ou Minecraft."
+      },
+      {
+        "titre": "Le tout-dématérialisé en question",
+        "texte": "Même si le problème a été corrigé depuis, cette coupure remet en avant les risques et les inconvénients d'un écosystème entièrement numérique."
+      }
+    ],
+    "a_retenir": "Un rappel brutal des limites du jeu dématérialisé quand les serveurs tombent en panne",
+    "voix": {
+      "couverture": "Treize millions de joueurs privés de GTA VI juste avant Noël.",
+      "points": [
+        "Une panne mondiale majeure sur les serveurs Xbox a frappé des millions de consoles en même temps.",
+        "Impossible de lancer tes parties sur de gros jeux, comme Minecraft ou GTA VI.",
+        "Le souci est réglé, mais cela rappelle les gros dangers du tout-dématérialisé."
+      ],
+      "retenir": "Sans serveurs en ligne, nos jeux numériques ne répondent plus de rien."
+    },
+    "prononciation": {
+      "Minecraft": "Maïne-crafte"
+    },
+    "legende": "Imagine te poser devant ta console et ne pouvoir lancer aucun jeu… C'est la mésaventure vécue par treize millions d'utilisateurs Xbox.\n\nUne panne majeure a complètement paralysé les serveurs de Microsoft juste avant Noël. Résultat : impossible de profiter de titres pourtant très attendus comme GTA VI, ou de lancer Minecraft. \n\nMême si la situation est rentrée dans l'ordre, cet incident relance forcément le débat sur les dérives du tout-numérique et la dépendance permanente aux connexions réseau.\n\nEt toi, tu as déjà été bloqué par une panne de ce genre ?\n\nSources : JV\n\n#checkpointfr #jeuxvideo #gaming #xbox #gtavi #minecraft #microsoft #panne #dematerialise #consoles",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2121483/13-millions-de-joueurs-ne-pouvaient-plus-jouer-a-gta-6-cette-panne-illustre-ce-qui-deplait-le-plus-aux-consommateurs-dans-l-industrie-du-jeu-video.htm"
+      }
+    ],
+    "score_tri": 0.91,
+    "creneau": "gta6",
+    "redige_le": "2026-12-23T20:44:30+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.5,
+    "voix_off": true,
+    "video": "data/videos/47b1e46b579c.mp4",
+    "telegram": {
+      "message_id": 985,
+      "envoye_le": "2026-12-23T20:48:20+00:00"
+    }
+  },
+  {
+    "sujet_id": "fdb534c747cd",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Silksong annonce déjà son prochain DLC gratuit",
+    "sous_titre": "À peine l'extension Sea of Sorrow sortie, Team Cherry dévoile Steelslayer avec de nouveaux boss.",
+    "points": [
+      {
+        "titre": "Une 2e extension gratuite",
+        "texte": "Moins de deux semaines après le lancement de Sea of Sorrow, le studio australien confirme que Steelslayer arrivera en 2027 et sera totalement gratuit pour tout le monde."
+      },
+      {
+        "titre": "Hornet traquée par trois assassins",
+        "texte": "L'extension apportera de nouveaux affrontements mortels de boss, de la musique inédite signée Christopher Larkin et de nouveaux outils pour agrandir l'arsenal d'Hornet."
+      },
+      {
+        "titre": "Le retour d'une promesse Kickstarter",
+        "texte": "Le chef du commando d'acier, Steel Assassin Sharpe, est un personnage imaginé dès 2017 par un contributeur du financement participatif du premier Hollow Knight."
+      }
+    ],
+    "a_retenir": "Team Cherry continue d'enrichir l'aventure d'Hornet sans réclamer le moindre centime en plus.",
+    "voix": {
+      "couverture": "Silksong annonce déjà son prochain gros DLC gratuit Steelslayer pour 2027.",
+      "points": [
+        "Deux semaines après Sea of Sorrow, Team Cherry prépare une nouvelle aventure totalement offerte.",
+        "Hornet affrontera trois assassins redoutables avec de nouveaux boss et des outils inédits.",
+        "Le boss Sharpe, imaginé lors du financement participatif original, mènera cette escouade mortelle."
+      ],
+      "retenir": "Team Cherry gâte encore les joueurs sans leur demander un seul centime supplémentaire."
+    },
+    "prononciation": {
+      "Silksong": "Silk-songue",
+      "Steelslayer": "Stil-sléyeur",
+      "Sea of Sorrow": "Si ov Soro",
+      "Team Cherry": "Time Tchéry",
+      "Sharpe": "Charpe"
+    },
+    "legende": "À peine le temps de digérer Sea of Sorrow que Team Cherry frappe déjà fort ! Le studio vient d'officialiser Steelslayer, la deuxième extension de Hollow Knight: Silksong, prévue pour 2027. Et comme la précédente, elle sera totalement gratuite pour tous les joueurs.\n\nAu programme : un trio d'assassins métalliques aux trousses d'Hornet, de nouveaux boss redoutables, des pièces d'équipement supplémentaires et une bande-son inédite signée Christopher Larkin. L'ennemi principal, Steel Assassin Sharpe, avait d'ailleurs été imaginé lors du Kickstarter du tout premier jeu.\n\nTu as déjà bouclé l'extension Sea of Sorrow, ou tu prends encore ton temps ?\n\nSources : Eurogamer, PC Gamer, Gamekult, Rock Paper Shotgun\n\n#checkpointfr #jeuxvideo #gaming #hollowknightsilksong #silksong #hollowknight #teamcherry #steelslayer #metroidvania #hornet #indiegame",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer"
+      },
+      {
+        "nom": "PC Gamer",
+        "lien": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/apres-les-pirates-de-sea-of-sorrow-hollow-knight-silksong-accueillera-les-assassins-de-steelslayer-en-2027-3050873643.html"
+      },
+      {
+        "nom": "Rock Paper Shotgun",
+        "lien": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins"
+      }
+    ],
+    "score_tri": 4.03,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-23T20:48:27+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.9,
+    "voix_off": true,
+    "video": "data/videos/fdb534c747cd.mp4",
+    "telegram": {
+      "message_id": 990,
+      "envoye_le": "2026-12-23T20:50:07+00:00"
+    }
+  },
+  {
+    "sujet_id": "dc19ec4bb98d",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Un remake pour Star Wars KOTOR 2 déjà envisagé",
+    "sous_titre": "Le patron de Saber Interactive estime que le projet a de très fortes chances de voir le jour",
+    "points": [
+      {
+        "titre": "Une suite logique pour Saber",
+        "texte": "Matt Karch, PDG de Saber Interactive, juge ce remake très probable vu le temps, l'argent et l'énergie déjà investis sur le premier KOTOR."
+      },
+      {
+        "titre": "Déjà présent sur les plannings",
+        "texte": "Lucasfilm Games avait mentionné en mars que le projet restait techniquement sur sa feuille de route, sous le nom de code Juliet."
+      },
+      {
+        "titre": "Un œil tourné vers Mass Effect",
+        "texte": "Le studio a aussi discuté en interne de relancer la saga Mass Effect, à condition d'impliquer des spécialistes de la franchise de BioWare."
+      }
+    ],
+    "a_retenir": "Alors que le premier KOTOR n'a pas encore de date, son successeur semble déjà en très bonne voie.",
+    "voix": {
+      "couverture": "Le remake de KOTOR 2 pourrait bien devenir réalité après le premier jeu.",
+      "points": [
+        "Le patron de Saber Interactive juge ce projet plus que probable vu le travail déjà investi.",
+        "Le jeu était déjà mentionné sur la feuille de route de Lucasfilm Games sous un nom de code.",
+        "Le studio admet aussi avoir discuté en interne d'une reprise possible de Mass Effect."
+      ],
+      "retenir": "Reste maintenant à obtenir une date de sortie pour le premier volet."
+    },
+    "prononciation": {
+      "Saber Interactive": "Sébeur Intéractiv",
+      "Game File": "Guème Faïle",
+      "Lucasfilm Games": "Loucasse-filme Guèmze",
+      "Mass Effect": "Masse Éfecte"
+    },
+    "legende": "Après des années d'attente autour du remake de Star Wars: Knights of the Old Republic, son successeur pointe déjà le bout de son nez.\n\nDans une interview accordée au média Game File, le patron de Saber Interactive, Matt Karch, a déclaré qu'un remake de Star Wars KOTOR 2 était la suite la plus logique après les efforts déployés sur le premier volet. Il estime même que les chances de le voir aboutir sont particulièrement élevées.\n\nLe studio ne s'arrête pas là : des discussions internes ont également eu lieu sur l'idée de faire revivre Mass Effect, avec l'aide d'anciens experts de la licence.\n\nTu préfères rejouer à KOTOR 2 avec des graphismes modernes ou voir un nouveau Mass Effect ?\n\nSources : GamesRadar, Eurogamer, IGN, VGC\n\n#checkpointfr #jeuxvideo #gaming #StarWarsKOTOR #KOTOR2 #SaberInteractive #LucasfilmGames #BioWare #MassEffect #StarWars",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/action-rpg/star-wars-kotor-2-remake-much-more-likely-than-not-says-saber-ceo-it-would-be-a-very-very-logical-next-move-for-us/"
+      },
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/saber-star-wars-kotor-2-remake-more-likely"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/new-mass-effect-game-saber-interactive"
+      },
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/news/star-wars-kotor-remake-publisher-saber-open-to-mass-effect-revival/"
+      }
+    ],
+    "score_tri": 3.72,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-23T20:48:27+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 25.9,
+    "voix_off": true,
+    "video": "data/videos/dc19ec4bb98d.mp4",
+    "telegram": {
+      "message_id": 992,
+      "envoye_le": "2026-12-23T20:50:30+00:00"
+    }
+  },
+  {
+    "sujet_id": "c86f0c6171a0",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Resident Evil Requiem : du vrai survival horror pour son DLC",
+    "sous_titre": "Capcom dévoile les détails d'Echoes of Spencer, attendu en mars prochain.",
+    "points": [
+      {
+        "titre": "L'horreur reste la priorité",
+        "texte": "Après une bande-annonce très musclée, le producteur Masato Kumazawa rassure : l'extension garde l'essence du survival horror et ne bascule pas dans l'action pure."
+      },
+      {
+        "titre": "Un nouveau protagoniste",
+        "texte": "Tu incarnes Canine, un membre plus jeune de l'escouade Hound Wolf de Chris Redfield, envoyé chercher Oswell E. Spencer entre les événements de Village et Requiem."
+      },
+      {
+        "titre": "Isolé dans Raccoon City",
+        "texte": "Séparé de son unité, Canine se retrouve sans arme dans les ruines de la ville, forçant le joueur à adopter une approche très prudente."
+      },
+      {
+        "titre": "Sortie calée en mars",
+        "texte": "Dévoilée lors des Game Awards 2026, l'extension Echoes of Spencer a ouvert ses précommandes et débarque au mois de mars prochain."
+      }
+    ],
+    "a_retenir": "Capcom promet une aventure sous tension où la vulnérabilité prime sur la force brute.",
+    "voix": {
+      "couverture": "Le prochain contenu de Resident Evil Requiem ne sera pas un jeu de tir.",
+      "points": [
+        "Le producteur assure que la survie et l'angoisse restent au cœur de cette extension.",
+        "Tu y incarnes Canine, un agent moins expérimenté de l'escouade de Chris Redfield.",
+        "Isolé et sans arme dans Raccoon City, la prudence sera ta seule chance de survie.",
+        "Déjà disponible en précommande, ce chapitre inédit arrive dès le mois de mars prochain."
+      ],
+      "retenir": "Prépare-toi à trembler de nouveau dans les ruines de Raccoon City."
+    },
+    "prononciation": {
+      "Canine": "Kénaïne",
+      "Raccoon City": "Rakoune Siti"
+    },
+    "legende": "Tu avais peur que le prochain Resident Evil bascule trop dans l'action ? Capcom tient à te rassurer.\n\nLe producteur Masato Kumazawa s'est confié sur l'extension Echoes of Spencer pour Resident Evil Requiem. Même si le trailer dévoilé aux Game Awards semblait très dynamique, la peur sera bel et bien au centre de l'expérience.\n\nTu découvriras l'histoire de Canine, un membre de l'escouade Hound Wolf envoyé sur les traces de Spencer entre les événements de Village et Requiem. Isolé et sans arme au cœur de Raccoon City, ce soldat plus prudent et moins expérimenté que Chris ou Leon devra faire face à l'inconnu.\n\nLe rendez-vous est pris pour mars prochain. Tu as hâte d'explorer à nouveau les ruines de Raccoon City ?\n\nSources : GamesRadar, PlayStation Blog\n\n#checkpointfr #jeuxvideo #gaming #ResidentEvil #ResidentEvilRequiem #EchoesOfSpencer #Capcom #SurvivalHorror #PlayStation5 #HoundWolfSquad",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-lead-says-survival-horror-remains-at-the-heart-of-echoes-of-spencer-despite-starring-one-of-chris-redfields-special-forces-operatives/"
+      },
+      {
+        "nom": "PlayStation Blog",
+        "lien": "https://blog.playstation.com/2026/12/22/inside-echoes-of-spencer-with-resident-evil-requiems-producer-pre-orders-live-today/"
+      }
+    ],
+    "score_tri": 2.9,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-23T20:48:27+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.2,
+    "voix_off": true,
+    "video": "data/videos/c86f0c6171a0.mp4",
+    "telegram": {
+      "message_id": 994,
+      "envoye_le": "2026-12-23T20:50:32+00:00"
+    }
+  }
+]
