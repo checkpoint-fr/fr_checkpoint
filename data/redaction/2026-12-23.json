@@ -143,7 +143,7 @@
   },
   {
     "sujet_id": "fdb534c747cd",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Silksong annonce déjà son prochain DLC gratuit",
@@ -213,7 +213,7 @@
   },
   {
     "sujet_id": "dc19ec4bb98d",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Un remake pour Star Wars KOTOR 2 déjà envisagé",
@@ -282,7 +282,7 @@
   },
   {
     "sujet_id": "c86f0c6171a0",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Resident Evil Requiem : du vrai survival horror pour son DLC",
