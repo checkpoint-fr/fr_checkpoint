@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "4f5e168592ea",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Le créateur de Fable totalement bluffé par GTA VI",
@@ -55,7 +55,7 @@
   },
   {
     "sujet_id": "831b3dd195ce",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Ce détail insolite adoré par le patron de GTA VI",
@@ -111,7 +111,7 @@
   },
   {
     "sujet_id": "b22d05753859",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "GTA VI et ses 5 chapitres gratuits, la vérité sur la rumeur",
