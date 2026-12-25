@@ -32,7 +32,7 @@
   },
   {
     "sujet_id": "1c4af864acbe",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Les pépites indépendantes qui ont marqué l'année",
@@ -89,7 +89,7 @@
   },
   {
     "sujet_id": "e2b2a69e97ef",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Tu as GTA VI au pied du sapin ?",
