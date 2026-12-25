@@ -1,0 +1,180 @@
+[
+  {
+    "sujet_id": "d6b7b8127973",
+    "statut": "ecarte",
+    "motif": "réponse de l'IA incomplète",
+    "statut_info": "officiel",
+    "accroche": "Tout savoir sur les chapitres de GTA VI",
+    "sous_titre": "Un guide complet se dévoile pour aborder au mieux chaque chapitre du jeu de Rockstar",
+    "points": [],
+    "a_retenir": "Découvre les astuces pour progresser efficacement dans GTA VI sans te faire spoiler",
+    "voix": {
+      "couverture": "Prêt à tout casser dans GTA VI ? Voici comment aborder les chapitres.",
+      "points": [
+        "Le jeu propose cinq chapitres avec une aventure colossale.",
+        "Le prologue te donne rapidement accès à une grande zone de la carte.",
+        "Il te faudra bien équilibrer exploration et missions pour t'en sortir."
+      ],
+      "retenir": "Suis ces conseils pour profiter de GTA VI à fond et sans spoiler."
+    },
+    "prononciation": {},
+    "legende": "Le géant de Rockstar se livre un peu plus à travers de précieux conseils pour ta partie. Entre exploration du monde ouvert, gestion des missions de chaque chapitre et astuces pour gagner de l'argent, tu sauras tout pour aborder l'aventure sereinement. Le jeu propose une immense carte à explorer avec des zones comme Key Lento et Grassrivers dès les premières heures. Et toi, comment comptes-tu te lancer dans l'aventure GTA VI dès sa sortie ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #Rockstar #PlayStation #Xbox #PC #Action",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-all-chapters-guide/"
+      }
+    ],
+    "score_tri": 0.68,
+    "creneau": "gta6",
+    "redige_le": "2026-12-25T20:36:00+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "1c4af864acbe",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Les pépites indépendantes qui ont marqué l'année",
+    "sous_titre": "Metroidvania, jeux cozy et nostalgie : sélection des créations indés les plus mémorables",
+    "points": [
+      {
+        "titre": "Metroidvania et expériences cozy",
+        "texte": "Les univers reposants et le metroidvania continuent de dominer la scène indépendante, mêlant formules classiques maîtrisées et concepts bien plus originaux."
+      },
+      {
+        "titre": "Kyle Thompson enchaîne les succès",
+        "texte": "Après Islets et Crypt Custodian, le créateur revient avec Well Dweller, une aventure 2D où un oiseau armé d'une allumette doit secourir les siens d'une sinistre reine."
+      },
+      {
+        "titre": "La scène francophone brille",
+        "texte": "Parmi les autres productions indépendantes notables, des créations comme Cairn et Sovereign Tower tirent leur épingle du jeu dans les bilans de fin d'année."
+      }
+    ],
+    "a_retenir": "Face aux grosses productions, la scène indépendante prouve encore toute sa créativité.",
+    "voix": {
+      "couverture": "Tu cherches des pépites indés à rattraper d'urgence ? Regarde ça.",
+      "points": [
+        "Le genre metroidvania et les jeux cozy ont encore régalé tout le monde cette année.",
+        "Kyle Thompson signe Well Dweller, un jeu d'action deux D où un oiseau affronte un sinistre royaume.",
+        "D'autres titres indépendants comme Cairn ou Sovereign Tower méritent clairement toute ton attention."
+      ],
+      "retenir": "Les jeux indépendants prouvent encore qu'ils n'ont rien à envier aux plus grands."
+    },
+    "prononciation": {
+      "Well Dweller": "Ouèl Douéleur",
+      "Kyle Thompson": "Kaïle Tompsone",
+      "Cairn": "Kairne",
+      "Sovereign Tower": "Sovrinn Taoueur"
+    },
+    "legende": "Entre les grosses sorties et les mastodontes du secteur, les créateurs indépendants ont encore proposé de superbes aventures. Metroidvania inspirés, expériences cozy réconfortantes ou retours nostalgiques : le catalogue a été particulièrement généreux.\n\nLe développeur Kyle Thompson a notamment enchaîné un nouveau succès avec Well Dweller, un metroidvania en deux dimensions mettant en scène un petit oiseau armé d'une allumette. D'autres titres comme Cairn et Sovereign Tower ont également su marquer les esprits par leur proposition originale.\n\nEt toi, quel jeu indépendant t'a le plus marqué récemment ?\n\nSources : ActuGaming\n\n#checkpointfr #jeuxvideo #gaming #welldweller #kylethompson #cairn #sovereigntower #metroidvania #indiegame #jeuindependant",
+    "sources": [
+      {
+        "nom": "ActuGaming",
+        "lien": "https://www.actugaming.net/24-jeux-independants-qui-ont-marque-2026-843001/"
+      }
+    ],
+    "score_tri": 0.54,
+    "creneau": "gta6",
+    "redige_le": "2026-12-25T20:36:00+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.8,
+    "voix_off": true,
+    "video": "data/videos/1c4af864acbe.mp4",
+    "telegram": {
+      "message_id": 1012,
+      "envoye_le": "2026-12-25T20:44:34+00:00"
+    }
+  },
+  {
+    "sujet_id": "e2b2a69e97ef",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Tu as GTA VI au pied du sapin ?",
+    "sous_titre": "Voici les elements essentiels a connaitre pour bien debuter dans Leonida",
+    "points": [
+      {
+        "titre": "Un monde immense",
+        "texte": "Le nouveau jeu de Rockstar propose une richesse sans pareille et une immersion renforcee dans la region de Leonida."
+      },
+      {
+        "titre": "Attention aux missions",
+        "texte": "Certaines missions du chapitre un peuvent disparaitre definitivement si tu ne fais pas attention."
+      },
+      {
+        "titre": "Ne rate rien",
+        "texte": "Un trophrophe est tres facile a louper des les premieres heures de jeu, alors ouvre l'œil."
+      }
+    ],
+    "a_retenir": "Prepare-toi bien pour profiter pleinement de ton aventure dans ce nouveau mastodonte.",
+    "voix": {
+      "couverture": "Tu as recu GTA VI sous le sapin ?",
+      "points": [
+        "Le mastodonte de Rockstar te plonge dans un monde d'une richesse incroyable.",
+        "Attention, des missions du chapitre un peuvent disparaitre definitivement.",
+        "Un trophee est tres facile a louper des le debut de ton aventure."
+      ],
+      "retenir": "Prepare-toi bien pour profiter a fond de ton arrivee a Leonida."
+    },
+    "prononciation": {},
+    "legende": "Tu as recu GTA VI pour Noel et tu te sens un peu perdu face a son immensite ? C'est tout a fait normal pour un debut dans la region de Leonida !\n\nEntre les missions du chapitre un qui peuvent disparaitre et les trophees faciles a louper des les premieres heures, mieux vaut savoir ou tu mets les pieds avant de lancer ta partie.\n\nPrends le temps de bien regler tes parametres et de decouvrir les raccourcis pour devenir un vrai Leonidien.\n\nEt toi, tu as deja commence ton aventure ?\n\nSources : Gameblog\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #Leonida #PlayStation #Xbox #PC #ActionOpenWorld",
+    "sources": [
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/gta-6-choses-avant-demarrer-729187?utm_source=RSS"
+      }
+    ],
+    "score_tri": 0.47,
+    "creneau": "gta6",
+    "redige_le": "2026-12-25T20:36:00+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 21.8,
+    "voix_off": true,
+    "video": "data/videos/e2b2a69e97ef.mp4",
+    "telegram": {
+      "message_id": 1014,
+      "envoye_le": "2026-12-25T20:44:35+00:00"
+    }
+  },
+  {
+    "sujet_id": "3e6a2d1d532b",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "officiel",
+    "accroche": "La série Harry Potter débarque sur HBO",
+    "sous_titre": "Les deux premiers épisodes de la nouvelle adaptation sont disponibles",
+    "points": [
+      {
+        "titre": "Une série télévisée",
+        "texte": "HBO diffuse les premiers épisodes de son adaptation du premier tome de Harry Potter."
+      }
+    ],
+    "a_retenir": "Ce sujet traite d'une série télévisée sans lien direct avec le jeu vidéo",
+    "voix": {
+      "couverture": "La nouvelle série Harry Potter arrive sur les écrans.",
+      "points": [
+        "HBO diffuse les deux premiers épisodes de sa nouvelle série télévisée."
+      ],
+      "retenir": "Une adaptation télévisée sans rapport avec l'actualité des jeux vidéo."
+    },
+    "prononciation": {},
+    "legende": "La série Harry Potter vient de débuter sur HBO Max avec ses deux premiers épisodes.\n\nCe sujet est hors de notre ligne éditoriale dédiée aux jeux vidéo.\n\nTu comptes regarder cette nouvelle série ?\n\nSources : IGN, GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #harrypotter #hbo #hbomax #serie",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2"
+      },
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/entertainment/fantasy-shows/48-differences-we-spotted-between-harry-potter-episodes-1-and-2-show-and-the-movie/"
+      }
+    ],
+    "score_tri": 1.02,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-25T20:44:50+00:00",
+    "alertes": []
+  }
+]
