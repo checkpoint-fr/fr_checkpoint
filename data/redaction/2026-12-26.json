@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "9125ee69b8f6",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "GTA VI est l'arme ultime contre l'intelligence artificielle",
@@ -53,7 +53,7 @@
   },
   {
     "sujet_id": "2dae678c710a",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "2026 s'annonce vraiment décevante pour le jeu vidéo",
@@ -107,7 +107,7 @@
   },
   {
     "sujet_id": "07f54c09cc98",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Les premiers secrets et missions cachées de GTA VI",
