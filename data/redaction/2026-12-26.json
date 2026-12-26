@@ -1,0 +1,163 @@
+[
+  {
+    "sujet_id": "9125ee69b8f6",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "GTA VI est l'arme ultime contre l'intelligence artificielle",
+    "sous_titre": "Seize développeurs estiment que le jeu prouve la supériorité du travail humain",
+    "points": [
+      {
+        "titre": "Un pied de nez aux outils génératifs",
+        "texte": "D'après des professionnels du secteur, le jeu montre qu'on n'a pas besoin d'automatisation pour créer une œuvre majeure."
+      },
+      {
+        "titre": "Le triomphe de l'humain et du temps",
+        "texte": "Le succès repose sur l'art et le savoir-faire de milliers de personnes impliquées sur une longue période."
+      },
+      {
+        "titre": "Une vision unique et risquée",
+        "texte": "Les créateurs saluent aussi un titre qui respecte les joueurs en les laissant explorer sans guide."
+      }
+    ],
+    "a_retenir": "GTA VI prouve que la vraie créativité demande du temps, de l'argent et surtout des humains.",
+    "voix": {
+      "couverture": "GTA VI est la preuve ultime que l'intelligence artificielle ne remplacera jamais l'humain.",
+      "points": [
+        "Seize développeurs saluent un titre façonné sans outils génératifs.",
+        "Le succès repose sur le savoir-fait de milliers de personnes.",
+        "Le jeu prouve que la vraie créativité demande du temps et des moyens."
+      ],
+      "retenir": "Un projet titanesque qui redonne toute sa valeur au travail des créateurs."
+    },
+    "prononciation": {},
+    "legende": "Pour de nombreux développeurs à travers l'industrie, GTA VI représente bien plus qu'un simple blockbuster : c'est la preuve éclatante que la créativité humaine reste irremplaçable.\n\nDans des propos recueillis par la presse, seize créateurs estiment que ce projet monumental rejette l'idée d'une production confiée à des outils automatisés. Selon eux, la force du jeu vient entièrement du talent et de l'investissement de milliers de personnes sur le long terme.\n\nIls espèrent que ce succès encouragera à mieux respecter et soutenir les équipes qui façonnent nos jeux préférés.\n\nEt toi, tu penses que l'humain peut toujours faire la différence face aux nouvelles technologies ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #RockstarGames #SamBarlow #NewBlood #RomeroGames #Industrie #Developpeurs #Actualite",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/"
+      }
+    ],
+    "score_tri": 0.89,
+    "creneau": "gta6",
+    "redige_le": "2026-12-26T18:57:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.9,
+    "voix_off": true,
+    "video": "data/videos/9125ee69b8f6.mp4",
+    "telegram": {
+      "message_id": 1022,
+      "envoye_le": "2026-12-26T19:11:55+00:00"
+    }
+  },
+  {
+    "sujet_id": "2dae678c710a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "2026 s'annonce vraiment décevante pour le jeu vidéo",
+    "sous_titre": "Malgré GTA VI, l'année peine à rivaliser avec les grands âges d'or.",
+    "points": [
+      {
+        "titre": "Un catalogue contrasté",
+        "texte": "Sur le papier, l'année 2026 vend du rêve avec des retours et des projets très attendus."
+      },
+      {
+        "titre": "L'ombre de GTA VI",
+        "texte": "Le titre de Rockstar écrase tout sur son passage et masque la réalité du reste du catalogue."
+      },
+      {
+        "titre": "Une comparaison difficile",
+        "texte": "En regardant de plus près les cérémonies, ce millésime manque cruellement de profondeur."
+      }
+    ],
+    "a_retenir": "Une année marquée par un géant, mais un bilan global en deçà des attentes.",
+    "voix": {
+      "couverture": "Est ce que deux mille vingt six sera vraiment une année décevante pour le jeu vidéo ?",
+      "points": [
+        "Entre GTA VI et le retour d'Ocarina of Time, le programme vend du rêve.",
+        "Le jeu de Rockstar écrase tout et masque la réalité du catalogue.",
+        "Aux Game Awards, ce millésime peine à rivaliser avec les meilleurs âges d'or."
+      ],
+      "retenir": "Une année marquée par un géant, mais un bilan global en deçà des attentes."
+    },
+    "prononciation": {
+      "Ocarina of Time": "Okarina of Taïm"
+    },
+    "legende": "On pouvait s'attendre à une année légendaire, mais 2026 laisse un petit goût d'inachevé. Entre la déferlante GTA VI et le retour de classiques comme Ocarina of Time, le programme fait envie. Pourtant, quand on regarde la liste des nommés aux Game Awards, le soufflé retombe un peu. Est-ce vraiment un si grand cru ou juste une année portée par un seul mastodonte ? Dis-nous tout dans les commentaires !\n\nSources : JV\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #Nintendo #TheGameAwards #JeuVideo #Actualite",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2121700/malgre-gta-6-et-ocarina-of-time-2026-n-est-pas-un-si-grand-cru-du-jeu-video.htm"
+      }
+    ],
+    "score_tri": 0.8,
+    "creneau": "gta6",
+    "redige_le": "2026-12-26T18:57:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.4,
+    "voix_off": true,
+    "video": "data/videos/2dae678c710a.mp4",
+    "telegram": {
+      "message_id": 1024,
+      "envoye_le": "2026-12-26T19:11:56+00:00"
+    }
+  },
+  {
+    "sujet_id": "07f54c09cc98",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Les premiers secrets et missions cachées de GTA VI",
+    "sous_titre": "Un guide dévoile des quêtes insolites, des extraterrestres et des missions secrètes dans Leonida",
+    "points": [
+      {
+        "titre": "Des enlèvements extraterrestres",
+        "texte": "À Port Gellhorn, en pleine nuit, trouver une voiture abandonnée avec les phares allumés permet de lancer une séquence avec des extraterrestres."
+      },
+      {
+        "titre": "Une arrestation pas comme les autres",
+        "texte": "À Capri, se faire arrêter par la police avec un ou deux étoiles seulement déclenche une chaîne de missions secrètes pour explorer la face cachée de la ville."
+      },
+      {
+        "titre": "Privilégier le mode solo",
+        "texte": "Beaucoup de ces missions secrètes et quêtes de marginaux se déclenchent plus facilement en incarnant seul Jason ou Lucia."
+      }
+    ],
+    "a_retenir": "Leonida cache des secrets loufoques et des quêtes inédites à découvrir en solo dans GTA VI.",
+    "voix": {
+      "couverture": "Découvre les premiers secrets et les missions cachées de GTA VI dans Leonida.",
+      "points": [
+        "Tu pourras te faire enlever par des extraterrestres en trouvant une voiture abandonnée à Port Gellhorn.",
+        "Te faire arrêter avec un ou deux indices de recherche à Capri lance une mission secrète inédite.",
+        "Il est recommandé de jouer en solo avec Jason ou Lucia pour déclencher ces quêtes plus facilement."
+      ],
+      "retenir": "Leonida va regorger de secrets loufoques à découvrir dès la sortie."
+    },
+    "prononciation": {
+      "Jason": "Djiçonne",
+      "Lucia": "Loutchia"
+    },
+    "legende": "Des détails commencent à fuiter sur les missions cachées et les secrets les plus fous que l'on pourra découvrir dans le monde ouvert de Leonida.\n\nEntre des rencontres extraterrestres nocturnes et des enquêtes secrètes déclenchées après une simple arrestation par les forces de l'ordre, Rockstar semble avoir gardé de belles surprises pour les joueurs les plus curieux.\n\nEt toi, tu as hâte d'explorer tous les recoins de la carte ? 🔥\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #Rockstar #PlayStation #Xbox #PC #OpenWorld #Action",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/"
+      }
+    ],
+    "score_tri": 0.75,
+    "creneau": "gta6",
+    "redige_le": "2026-12-26T18:57:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 30.3,
+    "voix_off": true,
+    "video": "data/videos/07f54c09cc98.mp4",
+    "telegram": {
+      "message_id": 1026,
+      "envoye_le": "2026-12-26T19:11:58+00:00"
+    }
+  }
+]
