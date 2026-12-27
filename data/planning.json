@@ -102,7 +102,14 @@
   },
   "2026-12-27": {
     "actu": {},
-    "gta6": {},
-    "actu_soir": {}
+    "gta6": {
+      "recherche": "2026-12-27T19:22:32+00:00",
+      "rappel": "2026-12-27T19:22:32+00:00"
+    },
+    "actu_soir": {
+      "recherche": "2026-12-27T19:22:38+00:00",
+      "publication": "aucun sujet",
+      "cloture": "aucun sujet"
+    }
   }
 }

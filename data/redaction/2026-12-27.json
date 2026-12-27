@@ -1,0 +1,88 @@
+[
+  {
+    "sujet_id": "bb310dbb16c1",
+    "statut": "ecarte",
+    "motif": "hors sujet (pas du jeu vidéo)",
+    "statut_info": "rumeur",
+    "accroche": "Articles et listes sur les alternatives",
+    "sous_titre": "Ce sujet ne concerne pas une actualité du jeu vidéo.",
+    "points": [
+      {
+        "titre": "Contenu non pertinent",
+        "texte": "Il s'agit d'un article de conseils et de recommandations de jeux."
+      }
+    ],
+    "a_retenir": "Aucune actualité à retenir.",
+    "voix": {
+      "couverture": "Ce sujet n'est pas une actualité.",
+      "points": [
+        "Ce sujet ne présente aucune information ou annonce récente."
+      ],
+      "retenir": "Pas d'actualité."
+    },
+    "prononciation": {},
+    "legende": "Ce contenu ne constitue pas une actualité.\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/"
+      }
+    ],
+    "score_tri": 0.74,
+    "creneau": "gta6",
+    "redige_le": "2026-12-27T19:12:32+00:00",
+    "alertes": []
+  },
+  {
+    "sujet_id": "7167b7b47aab",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Que nous réserve GTA VI Online ?",
+    "sous_titre": "Le mode multijoueur du prochain jeu de Rockstar fait déjà saliver les joueurs avec le role play.",
+    "points": [
+      {
+        "titre": "L'influence de FiveM",
+        "texte": "Rockstar a racheté FiveM, la plus grosse plateforme de serveurs et de RP, ouvrant la porte à des fonctionnalités natives inédites."
+      },
+      {
+        "titre": "Des rôles plus poussés",
+        "texte": "Les joueurs espèrent gérer des commerces, des affaires illégales ou proposer des services comme receleur et livreur."
+      },
+      {
+        "titre": "Une liberté totale",
+        "texte": "L'enjeu est de proposer un mode immersif tout en gardant une liberté pour ceux qui veulent juste jouer sans se prendre la tête."
+      }
+    ],
+    "a_retenir": "GTA VI Online promet de repousser les limites du multijoueur grâce au role play et au rachat de FiveM.",
+    "voix": {
+      "couverture": "Que nous réserve vraiment le futur GTA VI Online ?",
+      "points": [
+        "Le rachat de FiveM par Rockstar laisse espérer des outils de role play directement intégrés.",
+        "Les joueurs rêvent de gérer des commerces et des affaires illégales de manière plus poussée.",
+        "Le défi sera de garder une totale liberté pour tous les types de joueurs."
+      ],
+      "retenir": "GTA VI Online pourrait bien révolutionner le multijoueur sur notre génération."
+    },
+    "prononciation": {},
+    "legende": "Le mode solo de GTA VI n'est pas le seul attendu au tournant par les joueurs. Le futur mode multijoueur fait déjà l'objet de nombreuses discussions et d'attentes monumentales. Avec le rachat de FiveM par Rockstar, les fans espèrent voir débarquer un mode role play intégré directement au jeu de base.\n\nL'idée serait de pousser l'immersion encore plus loin en proposant de vrais rôles, des commerces à gérer et des interactions inédites entre joueurs bien au-delà des simples affrontements. Reste à savoir comment le studio va équilibrer tout cela pour satisfaire autant les fans de RP que ceux qui cherchent simplement à s'amuser entre amis.\n\nEt toi, tu attends quoi de ce futur GTA VI Online ?\n\nSources : Gameblog\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #GTAOnline #FiveM #Roleplay #PS5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/story/gta-6-online-ce-quon-attend-729166?utm_source=RSS"
+      }
+    ],
+    "score_tri": 0.54,
+    "creneau": "gta6",
+    "redige_le": "2026-12-27T19:12:32+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.8,
+    "voix_off": true,
+    "video": "data/videos/7167b7b47aab.mp4",
+    "telegram": {
+      "message_id": 1034,
+      "envoye_le": "2026-12-27T19:22:31+00:00"
+    }
+  }
+]
