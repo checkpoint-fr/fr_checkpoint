@@ -153,5 +153,167 @@
     ],
     "propose_le": "2026-12-28T17:53:28+00:00",
     "creneau": "gta6"
+  },
+  {
+    "signature": [
+      "knights",
+      "kotor",
+      "old",
+      "remake",
+      "republic",
+      "star",
+      "wars"
+    ],
+    "titre": "Baldur's Gate 3 et Star Wars KOTOR ont un point commun indéniable, mais le remake prend une voie totalement différente !",
+    "score": 2.16,
+    "nb_sources": 2,
+    "sources": [
+      "JV",
+      "Polygon"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-28T16:15:08+00:00",
+    "mots_cles": [
+      "knights",
+      "kotor",
+      "old",
+      "republic",
+      "remake",
+      "wars",
+      "star"
+    ],
+    "articles": [
+      {
+        "source": "JV",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Baldur's Gate 3 et Star Wars KOTOR ont un point commun indéniable, mais le remake prend une voie totalement différente !",
+        "lien": "https://www.jeuxvideo.com/news/2121680/baldur-s-gate-3-et-star-wars-kotor-ont-un-point-commun-indeniable-mais-le-remake-prend-une-voie-totalement-differente.htm",
+        "resume": "Le remake de Star Wars : Knights of the Old Republic a refait surface début décembre lors des Game Awards. Mais avant de se laisser séduire par le côté obscur de cette nouvelle version, il convient de se rappeler que le jeu d'origine repose sur un système bien connu des joueurs de Baldur's Gate 3.",
+        "publie_le": "2026-12-28T16:15:08+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Saber Interactive Shows Interest in Reviving Mass Effect After KOTOR",
+        "lien": "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/",
+        "resume": "The studio in charge of the Star Wars: Knights of the Old Republic remake is looking at another BioWare IP for its next project.",
+        "publie_le": "2026-12-28T12:41:17+00:00"
+      }
+    ],
+    "propose_le": "2026-12-28T18:45:32+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "0",
+      "3",
+      "hashino",
+      "jrpg",
+      "katsura",
+      "metaphor",
+      "persona",
+      "refantazio"
+    ],
+    "titre": "Katsura Hashino (Persona, Metaphor : ReFantazio) dirige un nouveau projet qu'il présente comme représentant du \"JRPG 3.0\"",
+    "score": 1.67,
+    "nb_sources": 2,
+    "sources": [
+      "Gameblog",
+      "Gamekult"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-28T15:37:00+00:00",
+    "mots_cles": [
+      "katsura",
+      "hashino",
+      "0",
+      "jrpg",
+      "metaphor",
+      "persona",
+      "refantazio",
+      "3"
+    ],
+    "articles": [
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Katsura Hashino (Persona, Metaphor : ReFantazio) dirige un nouveau projet qu'il présente comme représentant du \"JRPG 3.0\"",
+        "lien": "https://www.gamekult.com/actualite/katsura-hashino-persona-metaphor-refantazio-dirige-un-nouveau-projet-qu-il-presente-comme-representant-du-jrpg-3-0-3050873674.html",
+        "resume": "Nous avons déjà abordé ceci au cours de notre compte-rendu des divers retours de créateurs nippons quant à leurs ambitions et projets à venir au cours de l'année prochaine, mais il nous semblait important d'apporter un petit coup d'éclairage particulier à la déclaration de Katsura Hashino, le directeur des Persona 3 à 5 (et de Metaphor ReFantazio), jamais avare en superlatifs lorsqu'il s'agit de…",
+        "publie_le": "2026-12-28T15:37:00+00:00"
+      },
+      {
+        "source": "Gameblog",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "« Nous espérons proposer dès maintenant le JRPG de demain » Après Persona 5 et Metaphor, cette légende du jeu vidéo prépare le JRPG 3.0",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/katsura-hashino-nouveau-jeu-jrpg-persona-729275?utm_source=RSS",
+        "resume": "Katsura Hashino, le papa de Persona et Metaphor: ReFantazio, nous promet que son prochain jeu sera un vrai JRPG 3.0. Il veut bousculer et faire évoluer le genre.",
+        "publie_le": "2026-12-28T10:55:59+00:00"
+      }
+    ],
+    "propose_le": "2026-12-28T18:45:32+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "away",
+      "boxes",
+      "fans",
+      "own",
+      "policy",
+      "tells",
+      "throw"
+    ],
+    "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+    "score": 1.42,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "IGN"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-28T12:51:00+00:00",
+    "mots_cles": [
+      "boxes",
+      "tells",
+      "throw",
+      "away",
+      "policy",
+      "own",
+      "fans"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
+        "lien": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
+        "resume": "PlayStation UK has found itself corrected by its own returns policy after telling fans it's okay to throw away their PS5 boxes. Read more",
+        "publie_le": "2026-12-28T12:51:00+00:00"
+      },
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+        "lien": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+        "resume": "PlayStation is being publicly mocked yet again after one of its official accounts told players it's OK to throw away their PS5 console's box despite Sony's own return policy suggesting the opposite.",
+        "publie_le": "2026-12-28T08:13:52+00:00"
+      }
+    ],
+    "propose_le": "2026-12-28T18:45:32+00:00",
+    "creneau": "actu_soir"
   }
 ]

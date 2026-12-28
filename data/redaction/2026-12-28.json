@@ -158,5 +158,183 @@
       "message_id": 1046,
       "envoye_le": "2026-12-28T18:00:05+00:00"
     }
+  },
+  {
+    "sujet_id": "7f16e14a1554",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "Saber Interactive vise Mass Effect apres KOTOR",
+    "sous_titre": "Le studio responsable du remake veut reprendre la celebre franchise de BioWare",
+    "points": [
+      {
+        "titre": "Le remake de Star Wars KOTOR",
+        "texte": "Saber Interactive a repris le developpement du remake de Star Wars : Knights of the Old Republic, qui a recemment fait surface aux Game Awards."
+      },
+      {
+        "titre": "Un interet prononce pour Mass Effect",
+        "texte": "Le PDG de Saber, Matt Karch, a revele que le studio a discute en interne de l'envie de recuperer la licence Mass Effect suite a la fermeture de BioWare."
+      },
+      {
+        "titre": "Un projet complexe face a Electronic Arts",
+        "texte": "Recuperer cette licence s'annonce difficile, car Electronic Arts refuse generalement de vendre ses proprietes intellectuelles selon l'equipe."
+      }
+    ],
+    "a_retenir": "Saber Interactive reve de sauver Mass Effect, mais Electronic Arts bloque l'acces a ses licences.",
+    "voix": {
+      "couverture": "Saber Interactive vise deja Mass Effect pour son prochain projet",
+      "points": [
+        "Le studio s'occupe actuellement du remake de Star Wars Knights of the Old Republic.",
+        "Le PDG a revele que le studio a discute en interne pour recuperer la franchise Mass Effect.",
+        "Mais Electronic Arts refuse generalement de vendre ses licences."
+      ],
+      "retenir": "Saber reve de reprendre la saga, mais rien n'est fait avec Electronic Arts."
+    },
+    "prononciation": {
+      "Star Wars Knights of the Old Republic": "Star Wors Naïts of ze Old Républic",
+      "Saber Interactive": "Sébeur Interactive",
+      "Mass Effect": "Mace Effeckte"
+    },
+    "legende": "Le studio Saber Interactive ne compte pas s'arreter en chemin. Apres avoir repris en main le remake de Star Wars : Knights of the Old Republic, les equipes s'interessent deja a une autre franchise culte de BioWare : Mass Effect. \n\nSuite a la fermeture de BioWare par Electronic Arts, l'avenir de la saga semble compromis. Le PDG de Saber Interactive a admis en interro que le studio adorerait recuperer cette licence au fort impact culturel, en s'entourant eventuellement des anciens developeurs.\n\nCependant, obtenir les droits d'Electronic Arts s'annonce tres complique, l'editeur ayant l'habitude de conserver ses licences sans les ceder. Les fans restent neanmoins optimistes pour l'avenir de la saga.\n\nEt toi, tu aimerais voir Saber Interactive reprendre Mass Effect ?\n\nSources : JV, Polygon\n\n#checkpointfr #jeuxvideo #gaming #MassEffect #StarWarsKOTOR #SaberInteractive #BioWare #ElectronicArts #RPG #PC #Console",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2121680/baldur-s-gate-3-et-star-wars-kotor-ont-un-point-commun-indeniable-mais-le-remake-prend-une-voie-totalement-differente.htm"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/saber-interactive-mass-effect-revival-kotor-remake-devs/"
+      }
+    ],
+    "score_tri": 2.16,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-28T18:45:32+00:00",
+    "alertes": [
+      "point 3 titre : 41/40 car."
+    ],
+    "defauts_voix": [],
+    "duree": 26.9,
+    "voix_off": true,
+    "video": "data/videos/7f16e14a1554.mp4",
+    "telegram": {
+      "message_id": 1051,
+      "envoye_le": "2026-12-28T18:52:44+00:00"
+    }
+  },
+  {
+    "sujet_id": "f346b8e42ddc",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Le créateur de Persona prépare le JRPG 3.0",
+    "sous_titre": "Katsura Hashino annonce travailler sur un nouveau jeu de rôle très ambitieux",
+    "points": [
+      {
+        "titre": "Un cap générationnel",
+        "texte": "Pour Katsura Hashino, après les débuts du genre puis l'essor de la mise en scène, son prochain titre a pour but d'inaugurer l'ère du JRPG 3.0."
+      },
+      {
+        "titre": "Viser un public plus large",
+        "texte": "Le réalisateur de Metaphor: ReFantazio souhaite conserver les forces des productions Atlus tout en séduisant de nouveaux joueurs à travers le monde."
+      },
+      {
+        "titre": "Une révélation lointaine",
+        "texte": "Hashino supervise plusieurs projets en parallèle, mais prévient déjà que l'officialisation détaillée de ce RPG n'arrivera pas tout de suite."
+      }
+    ],
+    "a_retenir": "Après Persona et Metaphor, Katsura Hashino veut réinventer la formule du jeu de rôle japonais.",
+    "voix": {
+      "couverture": "Le papa de Persona prépare une révolution pour le jeu de rôle japonais.",
+      "points": [
+        "Katsura Hashino veut franchir un cap et définir une toute nouvelle génération de jeux.",
+        "L'objectif est d'étendre la formule originale du studio Atlus à un public encore plus large.",
+        "Le créateur travaille sur plusieurs projets et précise que l'annonce officielle se fera attendre."
+      ],
+      "retenir": "Reste à voir comment Hashino compte réinventer le genre après Metaphor: ReFantazio."
+    },
+    "prononciation": {
+      "Metaphor: ReFantazio": "Métaphore Réfantazio"
+    },
+    "legende": "Katsura Hashino ne manque jamais d'ambition. Le réalisateur acclamé de Persona 3, 4 et 5, ainsi que du récent Metaphor: ReFantazio, vient de donner des nouvelles de son avenir dans les colonnes du magazine Famitsu.\n\nLe créateur japonais explique vouloir franchir un vrai cap. En qualifiant les débuts du jeu de rôle japonais de version 1.0 et les titres plus narratifs de 2.0, il affirme désormais viser le JRPG 3.0. L'objectif avoué est de garder l'ADN singulier d'Atlus tout en touchant une audience encore plus large.\n\nIl faudra toutefois faire preuve de patience, car l'annonce officielle de cette nouvelle aventure n'est pas prévue pour tout de suite.\n\nFais-tu confiance à Hashino pour moderniser la formule ?\n\nSources : Gamekult, Gameblog\n\n#checkpointfr #jeuxvideo #gaming #persona #persona5 #metaphorrefantazio #atlus #jrpg #katsurahashino #rpg",
+    "sources": [
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/katsura-hashino-persona-metaphor-refantazio-dirige-un-nouveau-projet-qu-il-presente-comme-representant-du-jrpg-3-0-3050873674.html"
+      },
+      {
+        "nom": "Gameblog",
+        "lien": "https://www.gameblog.fr/jeu-video/ed/news/katsura-hashino-nouveau-jeu-jrpg-persona-729275?utm_source=RSS"
+      }
+    ],
+    "score_tri": 1.67,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-28T18:45:32+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 27.5,
+    "voix_off": true,
+    "video": "data/videos/f346b8e42ddc.mp4",
+    "telegram": {
+      "message_id": 1053,
+      "envoye_le": "2026-12-28T18:52:45+00:00"
+    }
+  },
+  {
+    "sujet_id": "4192e8407224",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "PlayStation te conseille de jeter ton carton de PS5, mais c'est un piège",
+    "sous_titre": "La branche britannique a commis une belle boulette juste après Noël",
+    "points": [
+      {
+        "titre": "Un conseil maladroit",
+        "texte": "Le compte officiel britannique a tweeté qu'il était totalement possible de jeter l'emballage carton de sa nouvelle PS5 reçue pour les fêtes."
+      },
+      {
+        "titre": "La politique officielle dit l'inverse",
+        "texte": "Une note communautaire a vite rappelé que les retours sur la boutique de la marque exigent impérativement le packaging et les manuels d'origine."
+      },
+      {
+        "titre": "Les joueurs ne pardonnent rien",
+        "texte": "Le message a dépassé deux millions de vues, moqué par des internautes qui y voient une nouvelle gaffe de communication de la part de l'entreprise."
+      }
+    ],
+    "a_retenir": "Garde précieusement ton carton si tu dois renvoyer ta console neuve",
+    "voix": {
+      "couverture": "Ne jette surtout pas le carton de ta nouvelle console.",
+      "points": [
+        "PlayStation a conseillé de mettre la boîte de sa PS5 à la poubelle après les fêtes.",
+        "Le problème, c'est que leur propre service client exige l'emballage d'origine pour tout retour.",
+        "Une note communautaire a immédiatement épinglé le message devant plus de deux millions d'utilisateurs."
+      ],
+      "retenir": "Garde bien ton carton au cas où tu aurais un souci."
+    },
+    "prononciation": {},
+    "legende": "Belle boulette de Noël pour la communication de Sony ! 📦\n\nLe compte officiel de la marque au Royaume-Uni a tranquillement suggéré aux joueurs de jeter le carton de leur nouvelle PS5. Problème : leurs propres conditions de vente imposent de renvoyer le produit dans son emballage d'origine complet en cas de retour.\n\nLes internautes n'ont pas tardé à corriger le tir avec une note communautaire bien sentie, cumulant plus de deux millions de vues. Un conseil à ne surtout pas suivre si tu n'es pas encore sûr de garder ta machine.\n\nEt toi, tu gardes toujours les cartons de tes consoles ou tu jettes tout de suite ?\n\nSources : Eurogamer, IGN\n\n#checkpointfr #jeuxvideo #gaming #ps5 #playstation5 #sony #playstationuk #actugaming #consoles",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
+      },
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite"
+      }
+    ],
+    "score_tri": 1.42,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-28T18:45:32+00:00",
+    "alertes": [
+      "accroche : 72/70 car."
+    ],
+    "defauts_voix": [],
+    "duree": 24.9,
+    "voix_off": true,
+    "video": "data/videos/4192e8407224.mp4",
+    "telegram": {
+      "message_id": 1055,
+      "envoye_le": "2026-12-28T18:52:47+00:00"
+    }
   }
 ]

@@ -1,5 +1,60 @@
 [
   {
+    "id": "1d2376185ba6f7a7",
+    "source": "Polygon",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline",
+    "lien": "https://www.polygon.com/daredevil-born-again-season-3-mcu-timeline-avengers-doomsday/",
+    "resume": "Polygon has confirmation when Daredevil: Born Again season 3 will take place on the MCU timeline.",
+    "publie_le": "2026-12-28T18:40:59+00:00",
+    "collecte_le": "2026-12-28T18:45:26+00:00"
+  },
+  {
+    "id": "b89f1b3b255e3f0a",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "KOTOR 2 lead calls the Star Wars RPG's release \"miserable\" because it was \"an unfinished product\"",
+    "lien": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-2-lead-disregards-lucasfilm-praise-because-releasing-an-unfinished-product-that-makes-a-lot-of-money-is-not-a-victory/",
+    "resume": "The Force wasn't quite with the RPG",
+    "publie_le": "2026-12-28T18:31:26+00:00",
+    "collecte_le": "2026-12-28T18:45:26+00:00"
+  },
+  {
+    "id": "d79d7261e20764ca",
+    "source": "Gamekult",
+    "type": "presse",
+    "langue": "fr",
+    "titre": "Raiden I•II•DX Collection a été annoncé sans date de sortie ni plateforme, mais vous n'avez pas besoin d'attendre",
+    "lien": "https://www.gamekult.com/actualite/raiden-i-ii-dx-collection-a-ete-annonce-sans-date-de-sortie-ni-plateforme-mais-vous-n-avez-pas-besoin-d-attendre-3050873675.html",
+    "resume": "Série emblématique du shoot'em up militaire-SF des années 90, Raiden reviendra à ses origines avec une compilation incluant Raiden (1990), Raiden II (1993) et Raiden DX (1994).",
+    "publie_le": "2026-12-28T18:05:00+00:00",
+    "collecte_le": "2026-12-28T18:45:26+00:00"
+  },
+  {
+    "id": "e6df03c7baef7a25",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "In a year full of roguelike deckbuilders, Slay the Spire 2 is the only one that has the sauce",
+    "lien": "https://www.gamesradar.com/games/roguelike/in-a-year-full-of-roguelike-deckbuilders-slay-the-spire-2-is-the-only-one-that-has-the-sauce/",
+    "resume": "Year in Review 2026 | Believe in the heart of the cards",
+    "publie_le": "2026-12-28T18:00:00+00:00",
+    "collecte_le": "2026-12-28T18:45:26+00:00"
+  },
+  {
+    "id": "111c8fb7fb8865fd",
+    "source": "GamesRadar",
+    "type": "presse",
+    "langue": "en",
+    "titre": "Stellar Blade and Dispatch Switch 2 publisher says \"We actually never considered the Game-Key Card\"",
+    "lien": "https://www.gamesradar.com/platforms/nintendo-switch-2/stellar-blade-and-dispatch-switch-2-publisher-says-we-actually-never-considered-the-game-key-card/",
+    "resume": "PM Studios CEO Michael Yum says \"I was able to convince\" developers to go full physical",
+    "publie_le": "2026-12-28T17:53:06+00:00",
+    "collecte_le": "2026-12-28T18:45:26+00:00"
+  },
+  {
     "id": "c32225c97db93741",
     "source": "Polygon",
     "type": "presse",
@@ -86,6 +141,17 @@
     "resume": "This article originally appeared in XBOX – The 25th Anniversary Magazine. You can see the original article, and so much more, right here. A ship arriving at the docks at Seyda Neen. A cell in the Imperial Prison. “You’re finally awake.” If you’ve spent any time in Tamriel, you don’t just remember these opening moments. […] The post The Elder Scrolls: A Legacy of Innovation appeared first on XBOX…",
     "publie_le": "2026-12-28T17:00:00+00:00",
     "collecte_le": "2026-12-28T17:53:20+00:00"
+  },
+  {
+    "id": "c3dc27b494ed2ac9",
+    "source": "IGN",
+    "type": "presse",
+    "langue": "en",
+    "titre": "What to Expect from PlayStation in 2027",
+    "lien": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
+    "resume": "God of War Laufey, Final Fantasy 7 Revelation, and every other game coming to PS5. Here's what to Expect from PlayStation in 2027.",
+    "publie_le": "2026-12-28T17:00:00+00:00",
+    "collecte_le": "2026-12-28T18:45:26+00:00"
   },
   {
     "id": "4ffe5e82b8dda869",
