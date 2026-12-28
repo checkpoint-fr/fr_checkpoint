@@ -1,0 +1,162 @@
+[
+  {
+    "sujet_id": "3d6730888aa4",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "La fin de GTA VI inspirée par les défauts de GTA IV",
+    "sous_titre": "Rockstar voulait éviter le sentiment de purgatoire après la fin du jeu.",
+    "points": [
+      {
+        "titre": "Le retour de GTA IV",
+        "texte": "Rob Nelson de Rockstar a rejoué à GTA IV pendant le développement pour trouver de l'inspiration."
+      },
+      {
+        "titre": "Éviter le purgatoire",
+        "texte": "Il trouvait que replonger dans le monde après la fin donnait un sentiment de vide total."
+      },
+      {
+        "titre": "Le choix pour Jason et Lucia",
+        "texte": "Le jeu replace le joueur juste avant la mission finale pour éviter des fins trop complexes."
+      }
+    ],
+    "a_retenir": "Rockstar a ajusté l'après-jeu pour que Jason et Lucia évitent un destin incohérent.",
+    "voix": {
+      "couverture": "Pourquoi l'après-jeu de GTA VI a changé grâce à GTA IV",
+      "points": [
+        "Rob Nelson a rejoué au quatrième épisode pour nourrir sa réflexion.",
+        "Il voulait éviter le sentiment de vide ressenti une fois l'aventure terminée.",
+        "Le jeu replace le joueur avant la mission finale pour garder de la cohérence."
+      ],
+      "retenir": "Une décision forte pour respecter l'histoire de Jason et Lucia."
+    },
+    "prononciation": {},
+    "legende": "Le développement de GTA VI a réservé son lot de choix créatifs importants pour les équipes de Rockstar. En rejouant à un ancien épisode pour analyser sa structure, le studio a voulu corriger ce sentiment de vide ressenti une fois l'aventure terminée.\n\nPlutôt que de laisser les personnages dans une situation incohérente après le clap de fin, le choix s'est porté sur un retour juste avant le grand final. Une décision pensée pour coller au mieux aux envies de liberté de Jason et Lucia.\n\nEt toi, tu penses quoi de cette façon de gérer l'après-jeu ?\n\nSources : GamesRadar\n\n#checkpointfr #jeuxvideo #gaming #GTA6 #RockstarGames #ViceCity #JasonEtLucia #ActualiteJeuxVideo #PlayStation5 #XboxSeriesX",
+    "sources": [
+      {
+        "nom": "GamesRadar",
+        "lien": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/"
+      }
+    ],
+    "score_tri": 0.97,
+    "creneau": "gta6",
+    "redige_le": "2026-12-28T17:53:28+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 26.7,
+    "voix_off": true,
+    "video": "data/videos/3d6730888aa4.mp4",
+    "telegram": {
+      "message_id": 1042,
+      "envoye_le": "2026-12-28T18:00:02+00:00"
+    }
+  },
+  {
+    "sujet_id": "15bebaaa952a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Un détail agaçant repéré dans le chapitre 4 de GTA VI",
+    "sous_titre": "Selon Polygon, le passage dans un hôtel de luxe imposerait une lenteur frustrante aux joueurs",
+    "points": [
+      {
+        "titre": "Course interdite dans l'hôtel",
+        "texte": "D'après Polygon, Jason et Lucia logeraient au luxueux Y Hotel sous de fausses identités. Le jeu forcerait les personnages à marcher lentement, sans aucune possibilité de sprinter."
+      },
+      {
+        "titre": "Des allers-retours très lents",
+        "texte": "Rejoindre la salle de sport prendrait deux fois plus de temps qu'avant. Commander une voiture via la tablette en chambre permettrait au moins de se téléporter dehors."
+      },
+      {
+        "titre": "De grosses récompenses matérielles",
+        "texte": "Ce chapitre 4 apporterait tout de même deux voitures de sport rares, des plafonds bancaires rehaussés et la possibilité de voler des véhicules équipés de traceurs avancés."
+      }
+    ],
+    "a_retenir": "Un choix de rythme réaliste de Rockstar qui risque de diviser les joueurs pressés d'en découdre.",
+    "voix": {
+      "couverture": "Dans le chapitre quatre de GTA VI, un détail pourrait bien t'agacer.",
+      "points": [
+        "Selon Polygon, Jason et Lucia ne pourraient pas courir à l'intérieur de leur hôtel de luxe.",
+        "Aller à la salle de sport prendrait deux fois plus de temps, malgré une téléportation possible dehors.",
+        "En compensation, ce chapitre offrirait deux voitures très rares et le vol de véhicules avec traceurs."
+      ],
+      "retenir": "Un réalisme poussé de Rockstar qui risque d'énerver les joueurs les plus pressés."
+    },
+    "prononciation": {
+      "Polygon": "Poligone"
+    },
+    "legende": "Ralentir pour savourer le luxe ou s'agacer de ne pas pouvoir courir ? C'est le dilemme que soulève Polygon au sujet du chapitre 4 de GTA VI.\n\nInstallés dans un hôtel cinq étoiles sous de fausses identités, Jason et Lucia ne pourraient tout simplement plus sprinter à l'intérieur du bâtiment. Pour sortir plus vite, il faudrait utiliser la tablette de la chambre afin de commander une voiture et se téléporter à l'extérieur.\n\nHeureusement, ce chapitre apporterait aussi de sacrés avantages financiers : plafonds bancaires augmentés, deux sportives très rares offertes et de nouvelles options de vol de véhicules.\n\nCe genre de réalisme qui ralentit le jeu, ça te plaît ou ça t'énerve ?\n\nSources : Polygon\n\n#checkpointfr #jeuxvideo #gaming #GTAVI #GTA #RockstarGames #PS5 #XboxSeries #OpenWorld",
+    "sources": [
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/"
+      }
+    ],
+    "score_tri": 0.94,
+    "creneau": "gta6",
+    "redige_le": "2026-12-28T17:53:28+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.4,
+    "voix_off": true,
+    "video": "data/videos/15bebaaa952a.mp4",
+    "telegram": {
+      "message_id": 1044,
+      "envoye_le": "2026-12-28T18:00:03+00:00"
+    }
+  },
+  {
+    "sujet_id": "70eabdbbc079",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "confirme",
+    "accroche": "GTA VI : où dénicher la Pfister Astron facilement",
+    "sous_titre": "Un modèle inspiré de la Porsche Macan peut être récupéré et stocké dans ton garage",
+    "points": [
+      {
+        "titre": "Un SUV inspiré de Porsche",
+        "texte": "La Pfister Astron est un véhicule puissant basé sur la Porsche Macan, disponible sur la carte de GTA VI."
+      },
+      {
+        "titre": "À garder dans ton garage",
+        "texte": "Tu peux croiser ce modèle un peu partout dans le jeu et l'enregistrer directement parmi tes véhicules personnels."
+      },
+      {
+        "titre": "Un emplacement garanti",
+        "texte": "Même si elle circule à divers endroits, une zone précise permet de mettre la main dessus sans tourner en rond."
+      }
+    ],
+    "a_retenir": "La Pfister Astron t'attend sur un spot précis pour garnir ton garage de GTA VI.",
+    "voix": {
+      "couverture": "Voici comment trouver facilement la Pfister Astron dans GTA VI.",
+      "points": [
+        "Ce SUV inspiré de la Porsche Macan est l'un des véhicules à récupérer.",
+        "Tu peux le croiser un peu partout et le stocker directement dans ton garage.",
+        "Un emplacement garanti permet de mettre la main dessus sans chercher pendant des heures."
+      ],
+      "retenir": "Un bolide de plus à ajouter d'urgence à ta collection dans GTA VI."
+    },
+    "prononciation": {
+      "Pfister Astron": "Fisteur Astronne"
+    },
+    "legende": "Envie d'enrichir ton garage avec un bolide inspiré de la Porsche Macan ? Dans GTA VI, la Pfister Astron fait partie des véhicules à ne pas manquer.\n\nCe SUV performant peut être croisé à différents endroits de la carte, mais un point d'apparition précis permet de le trouver sans perdre de temps avant de le garer chez toi.\n\nTu collectionnes déjà toutes les grosses cylindrées dans tes garages ?\n\nSources : JV\n\n#checkpointfr #jeuxvideo #gaming #gtavi #rockstargames #guidejeuxvideo #openworld #ps5 #xboxseries",
+    "sources": [
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2121809/pfister-astron-gta-6-ou-trouver-la-porsche-macan-facilement.htm"
+      }
+    ],
+    "score_tri": 0.92,
+    "creneau": "gta6",
+    "redige_le": "2026-12-28T17:53:28+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 24.8,
+    "voix_off": true,
+    "video": "data/videos/70eabdbbc079.mp4",
+    "telegram": {
+      "message_id": 1046,
+      "envoye_le": "2026-12-28T18:00:05+00:00"
+    }
+  }
+]
