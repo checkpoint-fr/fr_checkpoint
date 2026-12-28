@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "3d6730888aa4",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "La fin de GTA VI inspirée par les défauts de GTA IV",
@@ -53,7 +53,7 @@
   },
   {
     "sujet_id": "15bebaaa952a",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "rumeur",
     "accroche": "Un détail agaçant repéré dans le chapitre 4 de GTA VI",
@@ -107,7 +107,7 @@
   },
   {
     "sujet_id": "70eabdbbc079",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "GTA VI : où dénicher la Pfister Astron facilement",
