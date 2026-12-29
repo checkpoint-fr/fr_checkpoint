@@ -81,7 +81,7 @@
     "defauts_voix": [],
     "duree": 26.8,
     "voix_off": true,
-    "video": "data/videos/1c4af864acbe.mp4",
+    "video": "",
     "telegram": {
       "message_id": 1012,
       "envoye_le": "2026-12-25T20:44:34+00:00"
@@ -133,7 +133,7 @@
     "defauts_voix": [],
     "duree": 21.8,
     "voix_off": true,
-    "video": "data/videos/e2b2a69e97ef.mp4",
+    "video": "",
     "telegram": {
       "message_id": 1014,
       "envoye_le": "2026-12-25T20:44:35+00:00"
