@@ -161,7 +161,7 @@
   },
   {
     "sujet_id": "7f16e14a1554",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "confirme",
     "accroche": "Saber Interactive vise Mass Effect apres KOTOR",
@@ -223,7 +223,7 @@
   },
   {
     "sujet_id": "f346b8e42ddc",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le créateur de Persona prépare le JRPG 3.0",
@@ -281,7 +281,7 @@
   },
   {
     "sujet_id": "4192e8407224",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "PlayStation te conseille de jeter ton carton de PS5, mais c'est un piège",

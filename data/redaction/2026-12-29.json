@@ -1,0 +1,61 @@
+[
+  {
+    "sujet_id": "373619ed2191",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "rumeur",
+    "accroche": "Nouveau Naughty Dog : enfin une sortie en 2027",
+    "sous_titre": "Intergalactic: The Heretic Prophet pourrait arriver plus vite que prévu sur PS5",
+    "points": [
+      {
+        "titre": "Une sortie dans quelques mois",
+        "texte": "Deux ans après son annonce aux Game Awards, des rumeurs évoquent une arrivée du jeu pour 2027 sur PS5."
+      },
+      {
+        "titre": "Le plus gros risque du studio",
+        "texte": "D'après VGC, cette toute nouvelle licence représenterait le plus grand pari créatif de Naughty Dog depuis des décennies."
+      },
+      {
+        "titre": "Sony reste muet",
+        "texte": "Pour le moment, PlayStation n'a partagé aucun calendrier officiel pour cette exclusivité très attendue."
+      }
+    ],
+    "a_retenir": "La nouvelle licence de Naughty Dog viserait 2027 sur PS5 selon les bruits de couloir.",
+    "voix": {
+      "couverture": "Le prochain Naughty Dog pourrait débarquer beaucoup plus vite que prévu sur ta console.",
+      "points": [
+        "Deux ans après son annonce, la rumeur annonce une sortie pour deux mille vingt-sept.",
+        "Selon VGC, ce projet inédit serait leur plus grand pari créatif depuis des décennies.",
+        "Sony garde encore le silence et n'a officialisé aucune date pour cette exclusivité."
+      ],
+      "retenir": "Intergalactic The Heretic Prophet viserait deux mille vingt-sept sur PlayStation cinq."
+    },
+    "prononciation": {
+      "Intergalactic The Heretic Prophet": "Inteur-galaktik Ze Érètik Profète",
+      "Naughty Dog": "Noti Dogue"
+    },
+    "legende": "Le prochain gros projet de Naughty Dog se précise doucement.\n\nDévoilé il y a deux ans lors des Game Awards, Intergalactic: The Heretic Prophet refait surface. Alors que Sony garde le silence sur son calendrier, de nouvelles rumeurs annoncent une sortie sur PS5 d'ici quelques mois, en 2027.\n\nCe titre inédit marquerait d'ailleurs une rupture majeure pour le studio, qui prendrait ici son plus grand risque créatif depuis très longtemps.\n\nTu attends cette nouvelle licence ou tu préférais un retour de leurs anciennes sagas ?\n\nSources : VGC, JV\n\n#checkpointfr #jeuxvideo #gaming #intergalacticthehereticprophet #naughtydog #ps5 #playstation5 #exclusivitéps5 #sonyplaystation",
+    "sources": [
+      {
+        "nom": "VGC",
+        "lien": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/"
+      },
+      {
+        "nom": "JV",
+        "lien": "https://www.jeuxvideo.com/news/2121839/ps5-l-un-des-plus-gros-jeu-de-2027-intergalactic-the-heretic-prophet-doit-sortir-dans-quelques-mois.htm"
+      }
+    ],
+    "score_tri": 1.74,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-29T22:15:16+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.1,
+    "voix_off": true,
+    "video": "data/videos/373619ed2191.mp4",
+    "telegram": {
+      "message_id": 1061,
+      "envoye_le": "2026-12-29T22:15:41+00:00"
+    }
+  }
+]

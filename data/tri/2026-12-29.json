@@ -1,0 +1,54 @@
+[
+  {
+    "signature": [
+      "2027",
+      "dog",
+      "heretic",
+      "intergalactic",
+      "naughty",
+      "prophet"
+    ],
+    "titre": "PS5 : l'un des plus gros jeu de 2027, Intergalactic The Heretic Prophet, doit sortir dans quelques mois",
+    "score": 1.74,
+    "nb_sources": 2,
+    "sources": [
+      "JV",
+      "VGC"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-29T16:00:22+00:00",
+    "mots_cles": [
+      "prophet",
+      "naughty",
+      "dog",
+      "heretic",
+      "intergalactic",
+      "2027"
+    ],
+    "articles": [
+      {
+        "source": "VGC",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Intergalactic: The Heretic Prophet could mark Naughty Dog’s biggest creative risk in decades",
+        "lien": "https://www.videogameschronicle.com/features/intergalactic-the-heretic-prophet/",
+        "resume": "2027 Preview: It'll soon finally be time to see what's next from PlayStation's A1 studio",
+        "publie_le": "2026-12-29T16:00:22+00:00"
+      },
+      {
+        "source": "JV",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "PS5 : l'un des plus gros jeu de 2027, Intergalactic The Heretic Prophet, doit sortir dans quelques mois",
+        "lien": "https://www.jeuxvideo.com/news/2121839/ps5-l-un-des-plus-gros-jeu-de-2027-intergalactic-the-heretic-prophet-doit-sortir-dans-quelques-mois.htm",
+        "resume": "Deux ans après sa révélation surprise aux Game Awards, la nouvelle licence de Naughty Dog refait parler d'elle. Tandis que Sony reste silencieux sur son calendrier officiel, des rumeurs dessinent désormais une fenêtre de sortie bien plus précise pour cette exclusivité PS5 très attendue.",
+        "publie_le": "2026-12-29T15:00:10+00:00"
+      }
+    ],
+    "propose_le": "2026-12-29T22:15:16+00:00",
+    "creneau": "actu_soir"
+  }
+]
