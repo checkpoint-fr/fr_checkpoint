@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "136c2533ea7a",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Warhammer 40,000: Dark Heresy est repoussé",
@@ -61,7 +61,7 @@
   },
   {
     "sujet_id": "979062b9b010",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Les jeux PlayStation Plus de janvier 2027",
