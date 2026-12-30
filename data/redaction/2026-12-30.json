@@ -1,0 +1,125 @@
+[
+  {
+    "sujet_id": "136c2533ea7a",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Warhammer 40,000: Dark Heresy est repoussé",
+    "sous_titre": "Owlcat Games décale la sortie du cRPG d'un mois complet pour peaufiner le jeu.",
+    "points": [
+      {
+        "titre": "Une sortie décalée au 25 février",
+        "texte": "Initialement prévu le 28 janvier, le jeu sortira finalement le 25 février 2027 sur PC, PS5 et Xbox Series X|S, tandis qu'une version Switch 2 est aussi dans les plans."
+      },
+      {
+        "titre": "Besoin de finitions supplémentaires",
+        "texte": "Le studio Owlcat Games souhaite s'accorder un peu plus de temps en cuisine pour garantir le meilleur état possible du titre dès son lancement."
+      },
+      {
+        "titre": "Du changement pour la beta",
+        "texte": "Les Founder's Packs restent en vente jusqu'au 4 février et la bêta fermera ses portes le 11 février afin de laisser l'équipe préparer la sortie."
+      }
+    ],
+    "a_retenir": "Un mois de rab pour peaufiner l'aventure d'inquisition dans le secteur Calixis.",
+    "voix": {
+      "couverture": "Mauvaise nouvelle pour Warhammer 40,000: Dark Heresy qui est repoussé.",
+      "points": [
+        "Le jeu sortira finalement le vingt-cinq février deux mille vingt-sept sur PC, PS5 et Xbox Series.",
+        "Owlcat Games a besoin d'un peu plus de temps pour peaufiner son RPG tactique.",
+        "La bêta est prolongée et se fermera le onze février pour préparer le lancement."
+      ],
+      "retenir": "Un mois de patience en plus pour traquer les hérétiques."
+    },
+    "prononciation": {
+      "Warhammer 40,000: Dark Heresy": "Wourhacheur quarante mille Dark Heresy",
+      "Owlcat Games": "Aoulkate Guemze",
+      "Founder's Packs": "Faounderze Pacque"
+    },
+    "legende": "Mauvaise nouvelle pour les fans de jeux de rôle tactiques : Owlcat Games vient d'annoncer un petit délai pour son prochain titre.\n\nLe studio a préféré repousser la sortie de Warhammer 40,000: Dark Heresy d'un petit mois. Prévu au départ pour le 28 janvier, il débarquera finalement le 25 février 2027 sur PC, PlayStation 5 et Xbox Series. Une version est également attendue plus tard sur la future console de Nintendo.\n\nCette décision s'explique par un besoin de finitions pour proposer la meilleure expérience possible dès le premier jour. Les personnes qui possèdent déjà un Founder's Pack voient d'ailleurs la bêta prolongée jusqu'au 11 février pour en profiter un maximum.\n\nEt toi, tu attendais ce nouveau cRPG pour le début d'année ?\n\nSources : Eurogamer, Gamekult\n\n#checkpointfr #jeuxvideo #gaming #Warhammer40k #DarkHeresy #OwlcatGames #RPG #PC #PS5 #XboxSeries",
+    "sources": [
+      {
+        "nom": "Eurogamer",
+        "lien": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
+      },
+      {
+        "nom": "Gamekult",
+        "lien": "https://www.gamekult.com/actualite/voila-que-warhammer-40-000-dark-heresy-est-repousse-d-un-mois-a-la-fin-fevrier-3050873691.html"
+      }
+    ],
+    "score_tri": 1.95,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-30T21:29:08+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 28.0,
+    "voix_off": true,
+    "video": "data/videos/136c2533ea7a.mp4",
+    "telegram": {
+      "message_id": 1067,
+      "envoye_le": "2026-12-30T21:36:26+00:00"
+    }
+  },
+  {
+    "sujet_id": "979062b9b010",
+    "statut": "a_valider",
+    "motif": "",
+    "statut_info": "officiel",
+    "accroche": "Les jeux PlayStation Plus de janvier 2027",
+    "sous_titre": "Sony dévoile la sélection de quatre jeux offerte aux abonnés pour bien commencer l'année.",
+    "points": [
+      {
+        "titre": "Ghost of Yotei: Legends",
+        "texte": "Retrouve le mode multijoueur coopératif et autonome tiré de l'aventure, jouable sans posséder le jeu de base."
+      },
+      {
+        "titre": "Kena: Bridge of Spirits",
+        "texte": "Explore un jeu d'action et d'aventure coloré avec des combats prenants et de charmantes petites créatures."
+      },
+      {
+        "titre": "Party Animals et Tails of Iron 2",
+        "texte": "Affronte tes amis dans des combats d'animaux loufoques et plonge dans un RPG d'action exigeant."
+      }
+    ],
+    "a_retenir": "Ces quatre jeux seront disponibles pour les abonnés du mardi 5 janvier au lundi 1er février 2027.",
+    "voix": {
+      "couverture": "Découvre les jeux offerts sur le PlayStation Plus pour ce mois de janvier 2027",
+      "points": [
+        "Le mode coopératif Ghost of Yotei Legends arrive en version autonome pour jouer avec tes amis",
+        "Kena: Bridge of Spirits te propose une aventure magique et colorée aux côtés de charmantes petites créatures",
+        "Tu pourras aussi t'amuser sur Party Animals et relever le défi du RPG Tails of Iron 2"
+      ],
+      "retenir": "Ces quatre titres t'attendent du mardi 5 janvier au lundi 1er février"
+    },
+    "prononciation": {
+      "Ghost of Yotei: Legends": "Goste of Yotéï Lédjends",
+      "Kena: Bridge of Spirits": "Kéna Bridg of Spirits",
+      "Party Animals": "Parti Enimals",
+      "Tails of Iron 2: Whiskers of Winter": "Téilz of Ayrone deusse Houiskers of Ouinter",
+      "Ghost of Yotei Legends": "Goste of Yotéï Lédjends",
+      "Tails of Iron 2": "Téilz of Ayrone deusse"
+    },
+    "legende": "Sony vient de révéler la toute première sélection de jeux offerts pour les abonnés PlayStation Plus en ce début d'année 2027. Du multijoueur coopératif avec Ghost of Yotei: Legends en version autonome, de l'aventure poétique avec Kena: Bridge of Spirits, de la baston entre animaux mignons avec Party Animals et du challenge avec Tails of Iron 2: Whiskers of Winter, il y en a pour tous les goûts sur le service.\n\nLes jeux seront accessibles à partir du mardi 5 janvier et tu as jusqu'au lundi 1er février pour les ajouter à ta bibliothèque. N'oublie pas non plus de récupérer ceux de décembre avant qu'ils ne disparaissent.\n\nEt toi, quel jeu de cette sélection t'intéresse le plus ?\n\nSources : IGN, Polygon\n\n#checkpointfr #jeuxvideo #gaming #PlayStationPlus #GhostOfYotei #KenaBridgeOfSpirits #PartyAnimals #TailsOfIron2 #Sony",
+    "sources": [
+      {
+        "nom": "IGN",
+        "lien": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed"
+      },
+      {
+        "nom": "Polygon",
+        "lien": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/"
+      }
+    ],
+    "score_tri": 1.67,
+    "creneau": "actu_soir",
+    "redige_le": "2026-12-30T21:29:08+00:00",
+    "alertes": [],
+    "defauts_voix": [],
+    "duree": 29.8,
+    "voix_off": true,
+    "video": "data/videos/979062b9b010.mp4",
+    "telegram": {
+      "message_id": 1069,
+      "envoye_le": "2026-12-30T21:36:27+00:00"
+    }
+  }
+]

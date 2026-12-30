@@ -1,0 +1,99 @@
+[
+  {
+    "signature": [
+      "000",
+      "40",
+      "dark",
+      "heresy",
+      "owlcat",
+      "warhammer"
+    ],
+    "titre": "Voilà que Warhammer 40,000: Dark Heresy est repoussé d'un mois, à la fin février",
+    "score": 1.95,
+    "nb_sources": 2,
+    "sources": [
+      "Eurogamer",
+      "Gamekult"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-30T17:12:50+00:00",
+    "mots_cles": [
+      "heresy",
+      "owlcat",
+      "warhammer",
+      "dark",
+      "000",
+      "40"
+    ],
+    "articles": [
+      {
+        "source": "Eurogamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+        "lien": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+        "resume": "Owlcat Games has delayed Warhammer 40,000: Dark Heresy by four weeks. Read more",
+        "publie_le": "2026-12-30T17:12:50+00:00"
+      },
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Voilà que Warhammer 40,000: Dark Heresy est repoussé d'un mois, à la fin février",
+        "lien": "https://www.gamekult.com/actualite/voila-que-warhammer-40-000-dark-heresy-est-repousse-d-un-mois-a-la-fin-fevrier-3050873691.html",
+        "resume": "Owlcat Games a annoncé le report de la sortie de Warhammer 40,000 : Dark Heresy, initialement prévue le 28 janvier, au 25 février prochain. Pour rappel, le RPG tactique au tour par tour sortira sur PS5, Xbox Series et PC, avec une version Switch 2 prévue pour plus tard.",
+        "publie_le": "2026-12-30T09:12:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-30T21:29:08+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "2027",
+      "free",
+      "revealed"
+    ],
+    "titre": "First PlayStation Plus Games for 2027 Confirmed",
+    "score": 1.67,
+    "nb_sources": 2,
+    "sources": [
+      "IGN",
+      "Polygon"
+    ],
+    "langues": [
+      "en"
+    ],
+    "dernier_article": "2026-12-30T18:22:09+00:00",
+    "mots_cles": [
+      "free",
+      "revealed",
+      "2027"
+    ],
+    "articles": [
+      {
+        "source": "IGN",
+        "type": "presse",
+        "langue": "en",
+        "titre": "First PlayStation Plus Games for 2027 Confirmed",
+        "lien": "https://www.ign.com/articles/first-playstation-plus-games-for-2027-confirmed",
+        "resume": "PlayStation has revealed the free games coming to PlayStation Plus in January 2027.",
+        "publie_le": "2026-12-30T18:22:09+00:00"
+      },
+      {
+        "source": "Polygon",
+        "type": "presse",
+        "langue": "en",
+        "titre": "PlayStation Plus January 2027 Free Games Lineup Officially Revealed",
+        "lien": "https://www.polygon.com/playstation-plus-january-2027-games-announced-ps4-ps5-free-essential/",
+        "resume": "Sony's free PlayStation Plus Essential games for January 2027 have been announced, and include four wildly different games.",
+        "publie_le": "2026-12-30T17:31:37+00:00"
+      }
+    ],
+    "propose_le": "2026-12-30T21:29:08+00:00",
+    "creneau": "actu_soir"
+  }
+]
