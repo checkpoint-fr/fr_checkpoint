@@ -1,0 +1,107 @@
+[
+  {
+    "signature": [
+      "berger",
+      "domain",
+      "eric",
+      "evil",
+      "queen",
+      "resident"
+    ],
+    "titre": "Queen's Domain : ses créateurs pourraient s'inspirer d'un \"mauvais\" Resident Evil pour leur prochain jeu",
+    "score": 2.38,
+    "nb_sources": 2,
+    "sources": [
+      "Gamekult",
+      "PC Gamer"
+    ],
+    "langues": [
+      "en",
+      "fr"
+    ],
+    "dernier_article": "2026-12-31T20:43:37+00:00",
+    "mots_cles": [
+      "eric",
+      "domain",
+      "queen",
+      "berger",
+      "resident",
+      "evil"
+    ],
+    "articles": [
+      {
+        "source": "PC Gamer",
+        "type": "presse",
+        "langue": "en",
+        "titre": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+        "lien": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+        "resume": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+        "publie_le": "2026-12-31T20:43:37+00:00"
+      },
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Queen's Domain : ses créateurs pourraient s'inspirer d'un \"mauvais\" Resident Evil pour leur prochain jeu",
+        "lien": "https://www.gamekult.com/actualite/queen-s-domain-ses-createurs-pourraient-s-inspirer-d-un-mauvais-resident-evil-pour-leur-prochain-jeu-3050873705.html",
+        "resume": "Eric Berger, l'une des deux moitiés du duo Freshly Baked Games, a déjà une idée pour la suite de Queen's Domain, l'un des succès indépendants sortis de nulle part cette année. Pour l'avenir, il rêve d'un jeu d'action et de survie par les épisodes de Resident Evil les moins révérés, dont Resident Evil 5.",
+        "publie_le": "2026-12-31T11:04:00+00:00"
+      }
+    ],
+    "propose_le": "2026-12-31T21:34:29+00:00",
+    "creneau": "actu_soir"
+  },
+  {
+    "signature": [
+      "1997",
+      "enix",
+      "fantasy",
+      "final",
+      "nomura",
+      "square",
+      "tetsuya"
+    ],
+    "titre": "Avant Final Fantasy VII Remake, Tetsuya Nomura avait déjà essuyé un premier échec de remake du jeu de 1997",
+    "score": 1.54,
+    "nb_sources": 2,
+    "sources": [
+      "Gamekult",
+      "JV"
+    ],
+    "langues": [
+      "fr"
+    ],
+    "dernier_article": "2026-12-31T17:02:00+00:00",
+    "mots_cles": [
+      "tetsuya",
+      "enix",
+      "nomura",
+      "1997",
+      "square",
+      "fantasy",
+      "final"
+    ],
+    "articles": [
+      {
+        "source": "Gamekult",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Avant Final Fantasy VII Remake, Tetsuya Nomura avait déjà essuyé un premier échec de remake du jeu de 1997",
+        "lien": "https://www.gamekult.com/actualite/avant-final-fantasy-vii-remake-tetsuya-nomura-avait-deja-essuye-un-premier-echec-de-remake-du-jeu-de-1997-3050873710.html",
+        "resume": "Première nouvelle : auprès de Game Informer, le directeur créatif de Square Enix raconte qu'une première tentative de remake de Final Fantasy VII a existé plusieurs années avant l'entrée en production de la trilogie telle qu'on la connaît aujourd'hui.",
+        "publie_le": "2026-12-31T17:02:00+00:00"
+      },
+      {
+        "source": "JV",
+        "type": "presse",
+        "langue": "fr",
+        "titre": "Final Fantasy 7 Revelation : 30 ans après, Tetsuya Nomura promet enfin de résoudre ce grand mystère",
+        "lien": "https://www.jeuxvideo.com/news/2121863/final-fantasy-7-revelation-30-ans-apres-tetsuya-nomura-promet-enfin-de-resoudre-ce-grand-mystere.htm",
+        "resume": "Près de trente ans après la sortie du monument de Square Enix en 1997, Tetsuya Nomura confirme que la fin de Final Fantasy 7 Revelation viendra enfin lever le voile sur un « mystère » laissé en suspens dans l'œuvre originale. Un dénouement très attendu qui a été mûrement réfléchi dès le lancement du...",
+        "publie_le": "2026-12-31T07:40:09+00:00"
+      }
+    ],
+    "propose_le": "2026-12-31T21:34:29+00:00",
+    "creneau": "actu_soir"
+  }
+]
