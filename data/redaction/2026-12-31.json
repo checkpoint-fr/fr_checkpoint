@@ -1,7 +1,7 @@
 [
   {
     "sujet_id": "927a0ad00c05",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Pas de suite directe pour la pépite Queen's Domain",
@@ -61,7 +61,7 @@
   },
   {
     "sujet_id": "dda2b7ba16d8",
-    "statut": "a_valider",
+    "statut": "expire",
     "motif": "",
     "statut_info": "officiel",
     "accroche": "Le premier remake de Final Fantasy VII avait été abandonné",
