@@ -87,6 +87,10 @@
   "2027-01-01": {
     "actu": {},
     "gta6": {},
-    "actu_soir": {}
+    "actu_soir": {
+      "recherche": "2027-01-01T22:17:36+00:00",
+      "publication": "aucun sujet",
+      "cloture": "aucun sujet"
+    }
   }
 }
